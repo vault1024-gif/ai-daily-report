@@ -37,4 +37,20 @@
         "title": "ChatGPT Skydive 能幫你做什麼？用講的叫 AI 操作電腦",
         "url": "https://www.youtube.com/watch?v=nXNDwpJycC8",
         "channel": "AI懶人報",
-        "duration": "7:38
+        "duration": "7:38",
+        "publishDate": "2026-12-16",
+        "keyword": "ChatGPT Skydive",
+        "summary": "整理台灣開通條件、5 個日常用法，以及國外玩家拿它打遊戲、純語音做海報與剪片的案例。"
+      },
+      {
+        "title": "【AI教學】Claude Duet 完整攻略：12 分鐘完全搞懂是什麼、怎麼用",
+        "url": "https://www.youtube.com/watch?v=msYtbYxUxFY",
+        "channel": "科技兔",
+        "duration": "11:35",
+        "publishDate": "2026-12-11",
+        "keyword": "Claude Duet",
+        "summary": "完整拆解 Anthropic 主動式代理 Claude Duet 的功能設定、台灣方案價格、實測流程與安全性。"
+      }
+    ]
+  }
+]
