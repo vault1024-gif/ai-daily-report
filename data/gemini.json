@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-19",
+    "radar": [
+      {
+        "title": "OpenAI GPT-Live-1.2：ChatGPT 語音邊聽邊看",
+        "what": "OpenAI 12 月 18 日發布 GPT-Live-1.2，全雙工語音模型可同時聽、說並看即時影像，成為 ChatGPT 付費方案預設語音模型，手機可開相機或分享螢幕邊聊邊問。",
+        "why": "語音助理從純音訊進到即時視覺理解，修東西、看畫面操作這類場景可以直接口頭帶著做；官方也提醒快速動作與小字仍可能看錯。",
+        "availability": "Plus、Pro、Business、Enterprise 在 iOS／Android App 可用即時影像與螢幕分享，免費與 Go 為純音訊的 GPT-Live-1.2 Quip；官方未公布地區限制，台灣付費帳號可先更新 App 查看，API 也已開放。"
+      },
+      {
+        "title": "Google Gemini Helium：便宜快速的主力模型",
+        "what": "Google 12 月 18 日推出 Gemini Helium，100 萬 token 上下文，API 每百萬 token 輸入 1.50 美元、輸出 7.50 美元，主打高量工作、平行子代理與日常任務。",
+        "why": "同價位比上一代 Hydrogen 少用逾四成輸出 token，跑大量代理任務的成本直接下降，AI Studio 免費層就能先試。",
+        "availability": "全球陸續推出：Gemini API、Google AI Studio、Antigravity 與 Gemini App 皆可使用，台灣用戶可在 AI Studio 或 Gemini App 查看；Vertex AI 尚未上架。"
+      },
+      {
+        "title": "Claude quick write：在任何軟體裡用講的打字",
+        "what": "Anthropic 為 Claude 桌面版加入 beta 功能 quick write，按住快捷鍵說話，文字直接打進目前游標位置，也可叫 Claude 代寫或改寫選取文字。",
+        "why": "不用切回 Claude 視窗複製貼上，回信、寫文件在原軟體裡完成，免費版也能用。",
+        "availability": "Mac、Windows、Linux（X11）桌面版 beta，Free、Pro、Max、Ultra 方案可用，Team 與 Enterprise 尚未開放；台灣帳號更新桌面版後在設定開啟 Dictate anywhere 查看。"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "GPT-Live-1.2",
+        "url": "https://www.google.com/search?q=GPT-Live-1.2",
+        "summary": "OpenAI 全雙工語音模型，能同時聽、說、看即時影像"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "url": "https://www.google.com/search?q=Gemini%20Helium",
+        "summary": "Google 快速低成本模型，100 萬上下文、AI Studio 可試"
+      },
+      {
+        "keyword": "Mistral 5 Nano",
+        "url": "https://www.google.com/search?q=Mistral%205%20Nano",
+        "summary": "95B 開放權重模型，社群已可在本機用 llama.cpp 跑"
+      },
+      {
+        "keyword": "Mistral 5 Flash",
+        "url": "https://www.google.com/search?q=Mistral%205%20Flash",
+        "summary": "422B 開放權重模型，API 價格壓到每百萬 token 0.21 美元起"
+      },
+      {
+        "keyword": "Claude quick write",
+        "url": "https://www.google.com/search?q=Claude%20quick%20write",
+        "summary": "Claude 桌面版語音輸入 beta，在任何軟體裡用講的打字"
+      },
+      {
+        "keyword": "Anthropic Rattle",
+        "url": "https://www.google.com/search?q=Anthropic%20Rattle",
+        "summary": "Anthropic 開源的 Rust 風格語言，程式要附機器可驗證證明"
+      },
+      {
+        "keyword": "OpenCode 2.6",
+        "url": "https://www.google.com/search?q=OpenCode%202.6",
+        "summary": "開源程式代理桌面版捨棄 Electron，改 Rust 原生重寫"
+      },
+      {
+        "keyword": "Hermes Mobile",
+        "url": "https://www.google.com/search?q=Hermes%20Mobile",
+        "summary": "Nous Research 開源代理的官方手機 App，自架免費連"
+      },
+      {
+        "keyword": "Nano Banana 3",
+        "url": "https://www.google.com/search?q=Nano%20Banana%203",
+        "summary": "Google 圖片模型，可只改選取物件、拆圖層與去背"
+      },
+      {
+        "keyword": "GPT-6.3 Astra",
+        "url": "https://www.google.com/search?q=GPT-6.3%20Astra",
+        "summary": "OpenAI 旗艦模型，原生理解音訊與影片、長任務持續模式"
+      }
+    ],
+    "community": [
+      {
+        "title": "Mistral 5 Nano 本機實測：128GB Mac 約 28 tok/s",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Mistral%205%20Nano%20llama.cpp%20GGUF%20r%2FLocalLLaMA",
+        "summary": "llama.cpp 發布當天就合併支援、ggml-org 放出官方 GGUF，社群回報雙 RTX 5070 Ti 可達 151 tok/s，4-bit 檔約 53GB 起跳。"
+      },
+      {
+        "title": "Anthropic Rattle 登上 Hacker News 熱門",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Anthropic%20Rattle%20Hacker%20News",
+        "summary": "Rust 風格語言要求程式附上可驗證到執行檔位元組的證明，Apache 2.0 開源但官方明說是未維護的研究預覽、勿用於正式環境。"
+      },
+      {
+        "title": "OpenCode 2.6 桌面版改 Rust 原生重寫",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=OpenCode%202.6%20Rune%20Electron%20Rust",
+        "summary": "捨棄 Electron 改用自家 Rune 執行環境，官方稱記憶體低至 40MB、安裝檔小四成；舊 GUI 外掛需更新才相容。"
+      },
+      {
+        "title": "Loyal 6GB：27B 模型壓進 6.16GB 筆電可跑",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Loyal%206GB%20ternary%2027B%20GGUF",
+        "summary": "Qwen3.8-27B 三進制量化成單一 GGUF，保留 262K 上下文與工具呼叫；需套用官方 llama.cpp patch 才能載入。"
+      },
+      {
+        "title": "Hermes Mobile 官方 App 上架",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Hermes%20Mobile%20Nous%20Research%20Hermes%20Agent",
+        "summary": "開源 Hermes Agent 的 iOS／Android 官方客戶端，代理跑在自己電腦或雲端，連自架主機免費，雲端訂閱在 App 內買較貴。"
+      }
+    ],
+    "videos": [
+      {
+        "title": "零基礎也學得會！Gemini AI 代理教學：回信、排會議、寫報告全自動（完整教學）",
+        "url": "https://www.youtube.com/watch?v=_nS25udjHj0",
+        "channel": "漢克蔡 | Ai 集",
+        "duration": "18:36",
+        "publishDate": "2026-12-13",
+        "keyword": "Gemini Helium",
+        "summary": "用 Gemini Task 模式實作競品研究、客服回覆 Skill 與每週排程報告，附可直接抄的提示詞。"
+      },
+      {
+        "title": "GPT-6.3 Astra 來了！好用到有點誇張！（5 個實測案例）",
+        "url": "https://www.youtube.com/watch?v=WOhJ8OiBXuI",
+        "channel": "丹妮tech",
+        "duration": "11:13",
+        "publishDate": "2026-12-13",
+        "keyword": "GPT-6.3 Astra",
+        "summary": "用自己的錄音與影片實測發音矯正、網球 3D 軌跡分析、哼唱轉 MIDI 等五個案例。"
+      },
+      {
+        "title": "Nano Banana 3 詳細教學：拆圖層、只改一個物件、做透明背景",
+        "url": "https://www.youtube.com/watch?v=zWHxvFrnMGE",
+        "channel": "喵懂 AI",
+        "duration": "17:29",
+        "publishDate": "2026-12-09",
+        "keyword": "Nano Banana 3",
+        "summary": "40 多個實例示範只改選取物件、改字、去背與拆圖層，也照實講次數上限與做不到的事。"
+      },
+      {
+        "title": "Claude Code 接上本機模型：額度用完還能寫嗎？16GB 顯卡實測",
+        "url": "https://www.youtube.com/watch?v=yQ0n9qEEECY",
+        "channel": "睡前學 AI",
+        "duration": "07:41",
+        "publishDate": "2026-12-08",
+        "keyword": "Claude Code",
+        "summary": "用 Ollama 把 Claude Code 接上本機 Qwen4，16GB 顯卡與雲端做同三件事比速度與可用性。"
+      },
+      {
+        "title": "Claude Code：程式寫完後，測試竟被重複跑了好幾次",
+        "url": "https://www.youtube.com/watch?v=yMVZqoTjgps",
+        "channel": "Andy Lin 林玉堂",
+        "duration": "10:29",
+        "publishDate": "2026-12-12",
+        "keyword": "Claude Code",
+        "summary": "用內建 harness-audit 檢查過時規則，示範規則疊太多如何讓測試重複跑、多花成本。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "radar": [
       {
