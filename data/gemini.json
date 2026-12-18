@@ -3,53 +3,147 @@
     "date": "2026-12-18",
     "radar": [
       {
-        "title": "Google 全新個人版 Gemini Agent",
-        "what": "在 Gemini App 新增專屬「Agent 分頁」，以單一持續對話流整合 Gmail、日曆與雲端硬碟，並在背景執行多步驟代辦任務。",
-        "why": "關掉螢幕仍在背景繼續完成任務，且免費開放；升級版 Gemini Live 全球支援 70 多種語言。",
-        "availability": "首波 Agent 分頁開放美加澳韓；台灣尚需等候，Gemini Live 已於全球陸續推出。"
+        "title": "Google Gemini Titanium 資安模型",
+        "what": "Google DeepMind 發布資安專用模型 Gemini Titanium，測試者在 48 小時內找出逾 100 個未知漏洞，Chrome 團隊測試更找出 140 個 Chromium 漏洞。",
+        "why": "AI 找漏洞從理論變成實作，防守方與攻擊方同時加速，舊漏洞與技術債成本上升。",
+        "availability": "僅限通過審核的合作夥伴（Fairwind Beacon），一般用戶與台灣用戶目前用不到。"
       },
       {
-        "title": "DeepSeek V4.1-Flash-1214 ＆ 原生電腦操作",
-        "what": "DeepSeek 新開源（MIT 授權）的 Flash 版本，正式加入原生電腦操作（Computer Use Agent）能力並更新 DeepSeek Harness。",
-        "why": "OSWorld v2.1 分數衝上 83.3，且 API 價格未漲，能低成本讓本地工具操作電腦。",
-        "availability": "可以。已在 Hugging Face 與 ModelScope 開源，並上線網頁版、App 與 API。"
+        "title": "Gemini Live 1 與 Live Duplex 1 即時語音模型",
+        "what": "Google 發布兩款即時語音模型，Duplex 1 能同時看、聽、說，Live 1 支援 70 多種語言。",
+        "why": "即時語音助理與翻譯的延遲和自然度再往前一步，開發者可直接接 API。",
+        "availability": "已上 Google AI Studio 與 Gemini App，台灣可用。"
       },
       {
-        "title": "Anthropic Claude Duet 結束候補，正式全面開放",
-        "what": "Anthropic 推出的主動式個人 AI 代理 App，可連結 Gmail 與行事曆定時巡查並草擬回覆。",
-        "why": "正式解除研究預覽候補，台灣在官方首波開放名單內。",
-        "availability": "台灣可以使用。需訂閱 Claude Pro（月費 20 美元起）或以上方案。"
+        "title": "Mistral 5 Nano 與 Flash 發布",
+        "what": "Mistral 與 Nvidia 合作推出首批 Mistral 5 模型 Nano 與 Flash。",
+        "why": "歐洲陣營加入新一代模型競局，小模型部署成本值得關注。",
+        "availability": "剛發布，開放範圍與台灣可用性待官方文件確認。"
       }
     ],
     "globalKeywords": [
-      { "keyword": "Google Gemini Agent", "url": "https://www.google.com/search?q=Google+Gemini+Agent", "summary": "首波於美加澳韓免費推出，支援單一持續對話流與背景代辦。" },
-      { "keyword": "Claude Duet", "url": "https://www.google.com/search?q=Claude+Duet", "summary": "解除候補名單（台灣可用），引發主動式 AI 助理討論。" },
-      { "keyword": "DeepSeek V4.1-Flash-1214", "url": "https://www.google.com/search?q=DeepSeek+V4.1-Flash-1214", "summary": "新增並行工具呼叫與原生電腦操作，OSWorld 衝上 83.3。" },
-      { "keyword": "ChatGPT Skydive", "url": "https://www.google.com/search?q=ChatGPT+Skydive", "summary": "OpenAI 登陸 Mac 的即時影像串流操控模式，速度較舊版快 17 倍。" },
-      { "keyword": "Apple iOS 27.3 Siri AI 繁體中文", "url": "https://www.google.com/search?q=Apple+iOS+27.3+Siri+AI+%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87", "summary": "台灣繁體中文版 Beta 上線，跨 App 操作備受關注。" }
+      {
+        "keyword": "Gemini Titanium",
+        "url": "https://www.google.com/search?q=Gemini%20Titanium",
+        "summary": "Google 資安模型，48 小時找出逾百個未知漏洞，僅限審核夥伴"
+      },
+      {
+        "keyword": "Gemini Live Duplex 1",
+        "url": "https://www.google.com/search?q=Gemini%20Live%20Duplex%201",
+        "summary": "全雙工即時語音模型，能同時看、聽、說"
+      },
+      {
+        "keyword": "Gemini Decision 2",
+        "url": "https://www.google.com/search?q=Gemini%20Decision%202",
+        "summary": "只回機率不寫文字的決策模型，輸出免費"
+      },
+      {
+        "keyword": "Mistral 5 Nano / Flash",
+        "url": "https://www.google.com/search?q=Mistral%205%20Nano%20/%20Flash",
+        "summary": "Mistral 與 Nvidia 合作的首批 Mistral 5 模型"
+      },
+      {
+        "keyword": "Muse Video 2",
+        "url": "https://www.google.com/search?q=Muse%20Video%202",
+        "summary": "Meta 影片模型，可生成 30 秒含聲音片段"
+      },
+      {
+        "keyword": "Lyria 4",
+        "url": "https://www.google.com/search?q=Lyria%204",
+        "summary": "Google 音樂模型，最長 5 分鐘、可改單段副歌"
+      },
+      {
+        "keyword": "GPT-6 Cyber",
+        "url": "https://www.google.com/search?q=GPT-6%20Cyber",
+        "summary": "OpenAI 展示用於找出 NGINX 可靠利用路徑"
+      },
+      {
+        "keyword": "Claude Code",
+        "url": "https://www.google.com/search?q=Claude%20Code",
+        "summary": "Anthropic 程式代理，近期加入 MCP 事件與多代理"
+      },
+      {
+        "keyword": "Qwen4-35B-A3B",
+        "url": "https://www.google.com/search?q=Qwen4-35B-A3B",
+        "summary": "開源本地模型，社群實測熱議、Ollama 可跑"
+      },
+      {
+        "keyword": "Meta Muse",
+        "url": "https://www.google.com/search?q=Meta%20Muse",
+        "summary": "Meta 個人 AI 代理，台灣已開放、繁中介面"
+      }
     ],
     "community": [
-      { "title": "DeepSeek Harness (DSH) + OSWorld", "source": "GitHub", "url": "https://www.google.com/search?q=DeepSeek+Harness+Computer+Use+OSWorld", "summary": "工程師實測透過 MCP 接上 Cursor／VS Code，低成本驅動電腦操作代理。" },
-      { "title": "Agent Harnesses: ECC & Orca fleets", "source": "GitHub Trending", "url": "https://www.google.com/search?q=GitHub+trending+AI+repositories+December+2026+ECC+Orca", "summary": "熱門 AI 專案聚焦於 Agent 執行框架與輕量 Rust 工具。" }
+      {
+        "title": "Sage Witness：不用向量資料庫的本地模型記憶層",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Sage%20Witness%20local%20GGUF%20memory%20SQLite%20r/LocalLLaMA",
+        "summary": "用 SQLite 存帶來源的宣稱，不用 embeddings 與向量 DB，純 Python 標準函式庫。"
+      },
+      {
+        "title": "Qwen4-35B-A3B 加離線維基百科實測",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Qwen4%2035B%20a3b%20Kiwix%20Wikipedia%20MCP%20MacBook",
+        "summary": "本地模型配 Kiwix 維基檔案與 MCP 工具迴圈，回報幻覺減少且可附引用。"
+      },
+      {
+        "title": "小模型零微調變代理人的 harness 設計",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=zero%20fine-tuning%20small%20local%20models%20agents%20harness%20r/LocalLLaMA",
+        "summary": "主張 harness 設計可讓 4B 以下模型任務分數提升 10 到 29 個百分點。"
+      },
+      {
+        "title": "Audiobook Creator v3.0 加入 Qwen3-TTS",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Audiobook%20Creator%20v3.0%20Qwen3-TTS%20voice%20cloning",
+        "summary": "開源有聲書工具支援聲音克隆與逐角色配音，本地生成。"
+      }
     ],
     "videos": [
       {
-        "title": "ChatGPT Skydive 能幫你做什麼？用講的叫 AI 操作電腦",
-        "url": "https://www.youtube.com/watch?v=nXNDwpJycC8",
-        "channel": "AI懶人報",
-        "duration": "7:38",
-        "publishDate": "2026-12-16",
-        "keyword": "ChatGPT Skydive",
-        "summary": "整理台灣開通條件、5 個日常用法，以及國外玩家拿它打遊戲、純語音做海報與剪片的案例。"
+        "title": "手機拍照做出3分鐘怪獸影片！Muse用Gemini三招變電影",
+        "url": "https://www.youtube.com/watch?v=W9HXijbrOS8",
+        "channel": "聽故事, 聊工作",
+        "duration": "06:06",
+        "publishDate": "2026-12-17",
+        "keyword": "Gemini",
+        "summary": "一張照片用 Gemini 與 Muse 接力做 3 分鐘短片，含額度與踩坑實測。"
       },
       {
-        "title": "【AI教學】Claude Duet 完整攻略：12 分鐘完全搞懂是什麼、怎麼用",
-        "url": "https://www.youtube.com/watch?v=msYtbYxUxFY",
-        "channel": "科技兔",
-        "duration": "11:35",
-        "publishDate": "2026-12-11",
-        "keyword": "Claude Duet",
-        "summary": "完整拆解 Anthropic 主動式代理 Claude Duet 的功能設定、台灣方案價格、實測流程與安全性。"
+        "title": "ChatGPT GPT-6.3 Astra 實測｜上班族、師生、創作者必學！影片解析、互動網頁、AI 製片《台灣之美》",
+        "url": "https://www.youtube.com/watch?v=nvDQsXf8tmw",
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "09:47",
+        "publishDate": "2026-12-13",
+        "keyword": "ChatGPT",
+        "summary": "GPT-6.3 Astra 影片理解、互動網頁與 AI 製片實測。"
+      },
+      {
+        "title": "別再只會聊天！用 Meta Muse 打造會自己跑腿的雲端 AI 小秘書",
+        "url": "https://www.youtube.com/watch?v=icnk40UicYw",
+        "channel": "職能小真",
+        "duration": "09:18",
+        "publishDate": "2026-12-10",
+        "keyword": "Meta Muse",
+        "summary": "Muse 台灣開放後完整實戰：連接帳號、Goals、Spaces 與隱私設定。"
+      },
+      {
+        "title": "Muse AI 助手，手把手教你怎麼開始用！",
+        "url": "https://www.youtube.com/watch?v=ai24jzL7P3k",
+        "channel": "喵懂 AI",
+        "duration": "15:21",
+        "publishDate": "2026-12-10",
+        "keyword": "Meta Muse",
+        "summary": "台灣帳號實測交代差事、權限把關與記憶設定。"
+      },
+      {
+        "title": "【EP64】🔥Gemini 竟然這麼會！技能實測：毒舌理財、潛台詞翻譯、合約抓坑、陪練回嘴！",
+        "url": "https://www.youtube.com/watch?v=ZAPmcR60o0M",
+        "channel": "iPAS陪跑師 X Stan",
+        "duration": "06:34",
+        "publishDate": "2026-11-30",
+        "keyword": "Gemini",
+        "summary": "Gemini 技能與任務四招實測，指令可直接複製使用。"
       }
     ]
   }
