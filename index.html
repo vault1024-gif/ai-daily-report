@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日 AI 趨勢與影片早報</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --badge-bg: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.6rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    h2 { margin: 0 0 14px; font-size: 1.2rem; }
+    h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    ul, ol { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 10px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .radar-item {
+      padding: 12px 14px;
+      background: var(--badge-bg);
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .radar-item:last-child { margin-bottom: 0; }
+    .error { color: #b91c1c; background: #fef2f2; padding: 12px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>每日 AI 趨勢與影片早報</h1>
+      <div class="meta" id="updated-at">載入資料中...</div>
+    </header>
+    <main id="app"></main>
+  </div>
+
+  <script>
+    async function loadReport() {
+      const app = document.getElementById('app');
+      const updatedEl = document.getElementById('updated-at');
+
+      try {
+        // 加上時間戳避免瀏覽器或快取讀到舊的 JSON
+        const res = await fetch(`./data/gemini.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`讀取失敗 (HTTP ${res.status})`);
+        const data = await res.json();
+
+        updatedEl.textContent = `更新日期：${data.date || '未標示'}`;
+
+        // 渲染第一部分：爆紅雷達
+        const radarHtml = (data.radar || []).map(item => `
+          <div class="radar-item">
+            <h3>${item.title}</h3>
+            <ul>
+              <li><strong>是什麼？</strong>${item.what}</li>
+              <li><strong>為什麼爆紅？</strong>${item.why}</li>
+              <li><strong>我現在能用嗎？</strong>${item.availability}</li>
+            </ul>
+          </div>
+        `).join('');
+
+        // 渲染第二部分：全球 10 大關鍵字
+        const globalHtml = (data.globalKeywords || []).map(item => `
+          <li><a href="${item.url}" target="_blank" rel="noopener">${item.keyword}</a>：${item.summary}</li>
+        `).join('');
+
+        // 渲染第三部分：社群與開源熱議
+        const communityHtml = (data.community || []).map(item => `
+          <li><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a>（${item.source}）：${item.summary}</li>
+        `).join('');
+
+        // 渲染第四部分：台灣創作者影片
+        const videosHtml = (data.videos || []).map(v => `
+          <li>
+            <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a>
+            <div class="meta">${v.channel} ｜ ${v.duration} ｜ ${v.publishDate} ｜ 對應：${v.keyword}</div>
+            <div>${v.summary}</div>
+          </li>
+        `).join('');
+
+        app.innerHTML = `
+          <section><h2>🚨 過去 48 小時爆紅／重磅新發布雷達</h2>${radarHtml || '<p>今日無資料</p>'}</section>
+          <section><h2>🌍 全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
+          <section><h2>🛠️ 社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
+          <section><h2>🎬 精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
+        `;
+      } catch (err) {
+        updatedEl.textContent = '載入失敗';
+        app.innerHTML = `<div class="error">無法讀取 ./data/gemini.json：${err.message}</div>`;
+      }
+    }
+
+    loadReport();
+  </script>
+</body>
+</html>
