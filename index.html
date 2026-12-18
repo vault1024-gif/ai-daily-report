@@ -31,9 +31,23 @@
       margin-bottom: 24px;
       padding-bottom: 16px;
       border-bottom: 2px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
     }
-    header h1 { margin: 0 0 6px; font-size: 1.6rem; }
+    header h1 { margin: 0 0 4px; font-size: 1.6rem; }
     .meta { color: var(--muted); font-size: 0.9rem; }
+    select {
+      padding: 8px 12px;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
     section {
       background: var(--card);
       border: 1px solid var(--border);
@@ -61,69 +75,90 @@
 <body>
   <div class="container">
     <header>
-      <h1>每日 AI 趨勢與影片早報</h1>
-      <div class="meta" id="updated-at">載入資料中...</div>
+      <div>
+        <h1>每日 AI 趨勢與影片早報</h1>
+        <div class="meta" id="updated-at">載入資料中...</div>
+      </div>
+      <select id="date-selector" aria-label="選擇早報日期" style="display: none;"></select>
     </header>
     <main id="app"></main>
   </div>
 
   <script>
-    async function loadReport() {
+    let reports = [];
+
+    function renderReport(data) {
       const app = document.getElementById('app');
       const updatedEl = document.getElementById('updated-at');
+      updatedEl.textContent = `目前顯示：${data.date || '未標示'}（共 ${reports.length} 份存檔）`;
+
+      const radarHtml = (data.radar || []).map(item => `
+        <div class="radar-item">
+          <h3>${item.title}</h3>
+          <ul>
+            <li><strong>是什麼？</strong>${item.what}</li>
+            <li><strong>為什麼爆紅？</strong>${item.why}</li>
+            <li><strong>我現在能用嗎？</strong>${item.availability}</li>
+          </ul>
+        </div>
+      `).join('');
+
+      const globalHtml = (data.globalKeywords || []).map(item => `
+        <li><a href="${item.url}" target="_blank" rel="noopener">${item.keyword}</a>：${item.summary}</li>
+      `).join('');
+
+      const communityHtml = (data.community || []).map(item => `
+        <li><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a>（${item.source}）：${item.summary}</li>
+      `).join('');
+
+      const videosHtml = (data.videos || []).map(v => `
+        <li>
+          <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a>
+          <div class="meta">${v.channel} ｜ ${v.duration} ｜ ${v.publishDate} ｜ 對應：${v.keyword}</div>
+          <div>${v.summary}</div>
+        </li>
+      `).join('');
+
+      app.innerHTML = `
+        <section><h2>🚨 過去 48 小時爆紅／重磅新發布雷達</h2>${radarHtml || '<p>今日無資料</p>'}</section>
+        <section><h2>🌍 全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
+        <section><h2>🛠️ 社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
+        <section><h2>🎬 精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
+      `;
+    }
+
+    async function loadReports() {
+      const updatedEl = document.getElementById('updated-at');
+      const selector = document.getElementById('date-selector');
 
       try {
-        // 加上時間戳避免瀏覽器或快取讀到舊的 JSON
         const res = await fetch(`./data/gemini.json?t=${Date.now()}`);
         if (!res.ok) throw new Error(`讀取失敗 (HTTP ${res.status})`);
-        const data = await res.json();
+        const raw = await res.json();
 
-        updatedEl.textContent = `更新日期：${data.date || '未標示'}`;
+        reports = Array.isArray(raw) ? raw : [raw];
+        if (reports.length === 0) throw new Error('JSON 陣列目前是空的');
 
-        // 渲染第一部分：爆紅雷達
-        const radarHtml = (data.radar || []).map(item => `
-          <div class="radar-item">
-            <h3>${item.title}</h3>
-            <ul>
-              <li><strong>是什麼？</strong>${item.what}</li>
-              <li><strong>為什麼爆紅？</strong>${item.why}</li>
-              <li><strong>我現在能用嗎？</strong>${item.availability}</li>
-            </ul>
-          </div>
+        // 依日期由新到舊排序
+        reports.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+
+        selector.innerHTML = reports.map((r, i) => `
+          <option value="${i}">${r.date || `第 ${i + 1} 筆`}</option>
         `).join('');
+        selector.style.display = 'inline-block';
 
-        // 渲染第二部分：全球 10 大關鍵字
-        const globalHtml = (data.globalKeywords || []).map(item => `
-          <li><a href="${item.url}" target="_blank" rel="noopener">${item.keyword}</a>：${item.summary}</li>
-        `).join('');
+        selector.addEventListener('change', (e) => {
+          renderReport(reports[Number(e.target.value)]);
+        });
 
-        // 渲染第三部分：社群與開源熱議
-        const communityHtml = (data.community || []).map(item => `
-          <li><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a>（${item.source}）：${item.summary}</li>
-        `).join('');
-
-        // 渲染第四部分：台灣創作者影片
-        const videosHtml = (data.videos || []).map(v => `
-          <li>
-            <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a>
-            <div class="meta">${v.channel} ｜ ${v.duration} ｜ ${v.publishDate} ｜ 對應：${v.keyword}</div>
-            <div>${v.summary}</div>
-          </li>
-        `).join('');
-
-        app.innerHTML = `
-          <section><h2>🚨 過去 48 小時爆紅／重磅新發布雷達</h2>${radarHtml || '<p>今日無資料</p>'}</section>
-          <section><h2>🌍 全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
-          <section><h2>🛠️ 社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
-          <section><h2>🎬 精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
-        `;
+        renderReport(reports[0]);
       } catch (err) {
         updatedEl.textContent = '載入失敗';
-        app.innerHTML = `<div class="error">無法讀取 ./data/gemini.json：${err.message}</div>`;
+        document.getElementById('app').innerHTML = `<div class="error">無法讀取 ./data/gemini.json：${err.message}</div>`;
       }
     }
 
-    loadReport();
+    loadReports();
   </script>
 </body>
 </html>
