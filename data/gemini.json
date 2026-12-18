@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-18",
+    "radar": [
+      {
+        "title": "Google 全新個人版 Gemini Agent",
+        "what": "在 Gemini App 新增專屬「Agent 分頁」，以單一持續對話流整合 Gmail、日曆與雲端硬碟，並在背景執行多步驟代辦任務。",
+        "why": "關掉螢幕仍在背景繼續完成任務，且免費開放；升級版 Gemini Live 全球支援 70 多種語言。",
+        "availability": "首波 Agent 分頁開放美加澳韓；台灣尚需等候，Gemini Live 已於全球陸續推出。"
+      },
+      {
+        "title": "DeepSeek V4.1-Flash-1214 ＆ 原生電腦操作",
+        "what": "DeepSeek 新開源（MIT 授權）的 Flash 版本，正式加入原生電腦操作（Computer Use Agent）能力並更新 DeepSeek Harness。",
+        "why": "OSWorld v2.1 分數衝上 83.3，且 API 價格未漲，能低成本讓本地工具操作電腦。",
+        "availability": "可以。已在 Hugging Face 與 ModelScope 開源，並上線網頁版、App 與 API。"
+      },
+      {
+        "title": "Anthropic Claude Duet 結束候補，正式全面開放",
+        "what": "Anthropic 推出的主動式個人 AI 代理 App，可連結 Gmail 與行事曆定時巡查並草擬回覆。",
+        "why": "正式解除研究預覽候補，台灣在官方首波開放名單內。",
+        "availability": "台灣可以使用。需訂閱 Claude Pro（月費 20 美元起）或以上方案。"
+      }
+    ],
+    "globalKeywords": [
+      { "keyword": "Google Gemini Agent", "url": "https://www.google.com/search?q=Google+Gemini+Agent", "summary": "首波於美加澳韓免費推出，支援單一持續對話流與背景代辦。" },
+      { "keyword": "Claude Duet", "url": "https://www.google.com/search?q=Claude+Duet", "summary": "解除候補名單（台灣可用），引發主動式 AI 助理討論。" },
+      { "keyword": "DeepSeek V4.1-Flash-1214", "url": "https://www.google.com/search?q=DeepSeek+V4.1-Flash-1214", "summary": "新增並行工具呼叫與原生電腦操作，OSWorld 衝上 83.3。" },
+      { "keyword": "ChatGPT Skydive", "url": "https://www.google.com/search?q=ChatGPT+Skydive", "summary": "OpenAI 登陸 Mac 的即時影像串流操控模式，速度較舊版快 17 倍。" },
+      { "keyword": "Apple iOS 27.3 Siri AI 繁體中文", "url": "https://www.google.com/search?q=Apple+iOS+27.3+Siri+AI+%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87", "summary": "台灣繁體中文版 Beta 上線，跨 App 操作備受關注。" }
+    ],
+    "community": [
+      { "title": "DeepSeek Harness (DSH) + OSWorld", "source": "GitHub", "url": "https://www.google.com/search?q=DeepSeek+Harness+Computer+Use+OSWorld", "summary": "工程師實測透過 MCP 接上 Cursor／VS Code，低成本驅動電腦操作代理。" },
+      { "title": "Agent Harnesses: ECC & Orca fleets", "source": "GitHub Trending", "url": "https://www.google.com/search?q=GitHub+trending+AI+repositories+December+2026+ECC+Orca", "summary": "熱門 AI 專案聚焦於 Agent 執行框架與輕量 Rust 工具。" }
+    ],
+    "videos": [
+      {
+        "title": "ChatGPT Skydive 能幫你做什麼？用講的叫 AI 操作電腦",
+        "url": "https://www.youtube.com/watch?v=nXNDwpJycC8",
+        "channel": "AI懶人報",
+        "duration": "7:38
