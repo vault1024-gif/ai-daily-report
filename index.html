@@ -132,7 +132,7 @@
       const selector = document.getElementById('date-selector');
 
       try {
-        let res = await fetch(`/api/entries?topic=ai`); if (!res.ok) res = await fetch(`./data/gemini.json?t=${Date.now()}`);
+        const res = await fetch(`/api/entries?topic=ai`);
         if (!res.ok) throw new Error(`讀取失敗 (HTTP ${res.status})`);
         const raw = await res.json();
 
