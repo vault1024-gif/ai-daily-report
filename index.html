@@ -132,7 +132,7 @@
       const selector = document.getElementById('date-selector');
 
       try {
-        const res = await fetch(`./data/gemini.json?t=${Date.now()}`);
+        let res = await fetch(`/api/entries?topic=ai`); if (!res.ok) res = await fetch(`./data/gemini.json?t=${Date.now()}`);
         if (!res.ok) throw new Error(`讀取失敗 (HTTP ${res.status})`);
         const raw = await res.json();
 
@@ -154,7 +154,7 @@
         renderReport(reports[0]);
       } catch (err) {
         updatedEl.textContent = '載入失敗';
-        document.getElementById('app').innerHTML = `<div class="error">無法讀取 ./data/gemini.json：${err.message}</div>`;
+        document.getElementById('app').innerHTML = `<div class="error">無法讀取資料：${err.message}</div>`;
       }
     }
 
