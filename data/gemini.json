@@ -1,5 +1,159 @@
 [
   {
+    "community": [
+      {
+        "source": "Reddit r/LocalLLaMA",
+        "summary": "釋出數小時內 r/LocalLLaMA 出現 226 則留言的討論串與未審查微調版，焦點在 24GB 顯卡實跑速度與事實可靠性。",
+        "title": "Muse Glimmer 1.5 本地實測：新本地王？",
+        "url": "https://www.google.com/search?q=Muse%20Glimmer%201.5%20r%2FLocalLLaMA"
+      },
+      {
+        "source": "Hacker News",
+        "summary": "Rust 風格、證明到 x86 機器碼的研究預覽語言在 HN 拿下約 605 點，官方明言未維護、未審計、勿用於正式環境。",
+        "title": "Anthropic Rattle 形式化驗證語言",
+        "url": "https://www.google.com/search?q=Anthropic%20Rattle%20Hacker%20News"
+      },
+      {
+        "source": "GitHub / Hacker News",
+        "summary": "用 GPU 專家快取與 PCIe 預取，讓 Mistral 5 Nano 在單張 24GB RTX 3090 加系統記憶體跑出 107.9 tok/s。",
+        "title": "chonk.cpp：單張 RTX 3090 跑 95B 模型",
+        "url": "https://www.google.com/search?q=chonk.cpp%20Mistral%205%20Nano"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "12 月 19 日 GitHub Trending 第一名是 Matt Pocock 從自己 .agents 目錄整理的代理 skills，單日新增逾千顆星。",
+        "title": "mattpocock/skills 登上 GitHub Trending 第一",
+        "url": "https://www.google.com/search?q=mattpocock%20skills%20GitHub"
+      },
+      {
+        "source": "Reddit r/LocalLLaMA",
+        "summary": "NVIDIA 釋出 30B MoE、每 token 只啟用約 3B 的開源模型，r/LocalLLaMA 討論串 93 則留言，主打本地代理寫程式。",
+        "title": "NVIDIA Nemotron Cascade 3 30B 本地模型",
+        "url": "https://www.google.com/search?q=Nemotron%20Cascade%203%2030B-A3B"
+      }
+    ],
+    "date": "2026-12-20",
+    "globalKeywords": [
+      {
+        "keyword": "Muse Glimmer 1.5",
+        "summary": "Meta 30B Apache 2.0 開源權重模型，主打單張消費級顯卡跑本地代理。",
+        "url": "https://www.google.com/search?q=Muse%20Glimmer%201.5"
+      },
+      {
+        "keyword": "Skydive Windows",
+        "summary": "OpenAI 語音操控電腦功能擴到 Windows，Plus 用戶假期每週免費試 1 小時。",
+        "url": "https://www.google.com/search?q=Skydive%20Windows"
+      },
+      {
+        "keyword": "Perplexity for Engineering",
+        "summary": "Perplexity 多模型寫程式代理，可中途切換 Claude、GPT、Gemini。",
+        "url": "https://www.google.com/search?q=Perplexity%20for%20Engineering"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "summary": "Google 快速便宜主力模型，輸出 token 少四成以上，免費版也能用。",
+        "url": "https://www.google.com/search?q=Gemini%20Helium"
+      },
+      {
+        "keyword": "GPT-Live-1.2",
+        "summary": "OpenAI 全雙工語音模型新增即時影像，ChatGPT 能邊聽邊看邊說。",
+        "url": "https://www.google.com/search?q=GPT-Live-1.2"
+      },
+      {
+        "keyword": "Claude",
+        "summary": "Claude 近期連推語音聽寫、試算表、白板等新功能，台灣可用範圍不一。",
+        "url": "https://www.google.com/search?q=Claude"
+      },
+      {
+        "keyword": "Nano Banana 3",
+        "summary": "Google 圖像模型可拆物件、只改一處、做透明背景。",
+        "url": "https://www.google.com/search?q=Nano%20Banana%203"
+      },
+      {
+        "keyword": "GPT-6.3 Astra",
+        "summary": "OpenAI 旗艦模型原生看懂影片與聲音，爆紅隱私實測真假參半。",
+        "url": "https://www.google.com/search?q=GPT-6.3%20Astra"
+      },
+      {
+        "keyword": "Anthropic Rattle",
+        "summary": "Anthropic 開源形式化驗證語言研究預覽，Hacker News 熱議。",
+        "url": "https://www.google.com/search?q=Anthropic%20Rattle"
+      },
+      {
+        "keyword": "chonk.cpp",
+        "summary": "社群推論工具讓單張 RTX 3090 跑 95B 模型達 107.9 tok/s。",
+        "url": "https://www.google.com/search?q=chonk.cpp"
+      }
+    ],
+    "radar": [
+      {
+        "availability": "權重公開下載，台灣可直接下載使用；muse-inference 目前支援 Apple silicon（macOS 26.2 以上）與 x86-64 Linux，Windows 尚未支援，量化版約需 24–32GB 記憶體。",
+        "title": "Meta Muse Glimmer 1.5：30B 開源權重，單張消費級顯卡跑本地代理",
+        "what": "Meta 12 月 18 日晚釋出 Muse Glimmer 1.5，約 30B 參數的 dense 多模態模型，Apache 2.0 開源權重、1M token 上下文、原生圖片與影片輸入，並附開源本地推論引擎 muse-inference，目標是常駐本地的代理與寫程式任務。",
+        "why": "不用把螢幕與文件送上雲端，單張消費級 GPU 或 Mac 就能跑；Meta 自測 DeepSWE 74.1，明顯高於 Qwen4-35B-A3B，但事實可靠性評測仍偏弱，適合當本地代理、不要當查證工具。"
+      },
+      {
+        "availability": "試用排除歐洲經濟區、英國與瑞士的 Plus 用戶；台灣不在排除名單內，台灣 Plus 與 Business Standard 用戶更新 Windows 版 ChatGPT 後，以 App 內實際顯示為準。",
+        "title": "OpenAI Skydive 登陸 Windows：Plus 用戶假期每週免費試 1 小時",
+        "what": "OpenAI 把用語音或文字即時操控電腦的 Skydive 從 Mac 擴到 Windows 版 ChatGPT 桌面 App，假期期間開放 Plus 與 Business Standard 用戶每週免費試用 1 小時，至 2027 年 1 月 2 日止。",
+        "why": "Skydive 之前只有 Mac 的高階方案能用，Windows 用戶與 Plus 訂閱者現在能親自試「邊講邊操作電腦」，不用先升級到 Pro。"
+      },
+      {
+        "availability": "先開放 Pro 與 Max 訂閱者，Enterprise 分批開放；台灣訂閱者以帳號實際開放為準，目前以 Mac App 與 CLI 為主。",
+        "title": "Perplexity for Engineering：可中途換模型的寫程式代理",
+        "what": "Perplexity 推出寫程式代理 Perplexity for Engineering，可在 Mac App、CLI、雲端或遠端機器上執行，任務中途能在 Claude、GPT、Gemini 之間切換模型而不丟失上下文，另有跑長任務的 Teammates。",
+        "why": "直接挑戰 Claude Code 與 Codex；不綁單一模型、執行位置可選，適合想比較各家模型寫程式表現又不想換工具的人。"
+      }
+    ],
+    "videos": [
+      {
+        "title": "(最新)Gemini Helium 是什麼？比 Hydrogen 更快更省，官方 4 大亮點＋實測",
+        "url": "https://www.youtube.com/watch?v=rKlYOuhRkWM",
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "08:56",
+        "publishDate": "2026-12-19",
+        "keyword": "Gemini Helium",
+        "summary": "整理官方 4 大亮點，並實測一句話做 16 人交換禮物抽籤機、任務模式挑 500 元內禮物。"
+      },
+      {
+        "title": "Claude 瘋了？一口氣更新 9 大新功能，但實測後發現「這些功能」有問題！3 分鐘看懂哪 4 個必學＋自己免費做 App【欸那個AJ】",
+        "url": "https://www.youtube.com/watch?v=Jv2ZuFfSYfg",
+        "channel": "欸那個AJ",
+        "duration": "10:08",
+        "publishDate": "2026-12-19",
+        "keyword": "Claude",
+        "summary": "把 Claude 本月 9 大新功能分成台灣馬上能用、重度用戶省額度、先觀望三類，並示範免費做 App。"
+      },
+      {
+        "title": "AI 生圖從此不一樣！Nano Banana 3 一鍵拆圖層，單獨改色改字",
+        "url": "https://www.youtube.com/watch?v=5msUjWufSLE",
+        "channel": "網際之星開發實驗室 自動化 × AI",
+        "duration": "09:44",
+        "publishDate": "2026-12-11",
+        "keyword": "Nano Banana 3",
+        "summary": "用聖誕賀卡示範入口、風格模板、選取物件局部改色改字，再用 Google Flow 做成影片。"
+      },
+      {
+        "title": "AI 真能遮紙猜字、搖骰猜點、瞳孔讀密碼？GPT-6.3 Astra 變隱私破解神器？12 支全網爆紅實測逐一打假拆解！",
+        "url": "https://www.youtube.com/watch?v=y-Fu-vOGcnI",
+        "channel": "電腦王阿達",
+        "duration": "11:18",
+        "publishDate": "2026-12-16",
+        "keyword": "GPT-6.3 Astra",
+        "summary": "逐一拆解 12 支爆紅隱私實測，分五級打假，區分真實旁路風險與寬鬆門檻、擺拍。"
+      },
+      {
+        "title": "OpenAI發布Skydive！ChatGPT接管電腦快17倍 【原聲選讀】",
+        "url": "https://www.youtube.com/watch?v=ZS0G_eFx9VY",
+        "channel": "AI頭殼",
+        "duration": "09:00",
+        "publishDate": "2026-12-15",
+        "keyword": "Skydive Windows",
+        "summary": "繁中字幕精華版 Skydive 發表與實機展示，看它如何即時看螢幕、聽指令操控 Illustrator。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "radar": [
       {
