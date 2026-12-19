@@ -17,36 +17,57 @@ h1{font-size:1.4rem;margin:0 0 8px}.bar{position:sticky;top:0;background:var(--b
 .body{padding:12px 14px}.release{color:var(--hot);font-weight:700}
 .price{font-size:1.5rem;font-weight:800}.brand{color:var(--muted);font-size:.9rem}
 .name{font-size:1.1rem;font-weight:700;margin:2px 0}.src{font-size:.9rem}.src a{color:var(--accent);text-decoration:none;font-weight:600}
-.err{color:#b91c1c}
+.err{color:#b91c1c}.badge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
 </style></head><body><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html" class="on">球鞋</a></nav>
 <h1>球鞋情報</h1>
-<div class="bar"><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
+<div class="bar"><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
 <main id="app">載入中…</main></div>
 <script>
 let days=[];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(x){return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
 <div class="release">${esc(x.release)}</div><div class="price">${esc(x.price||'未公布')}</div>
-<div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}</div><div class="name">${esc(x.name)}</div>
+<div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
 <div>${esc(x.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
 function section(title,list,note){if(!list.length)return `<div class="sec">${title}</div><p class="note">${esc(note||'當天無新消息')}</p>`;
 return `<div class="sec">${title}</div>`+list.map(card).join('')}
 function render(){const b=document.getElementById('brand').value,q=document.getElementById('q').value.trim().toLowerCase();
-const f=x=>(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand).toLowerCase().includes(q));
-const filtering=b||q;let html='';
+const sv=document.getElementById('srcsel').value;
+const f=x=>(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand).toLowerCase().includes(q));
+const filtering=b||q||sv;let html='';
 for(const d of days){const sn=(d.sneakers||[]).filter(f),hk=(d.hiking||[]).filter(f);
 if(filtering&&!sn.length&&!hk.length)continue;
 html+=`<section class="day"><h2>${esc(d.date)}</h2>`+(filtering?
 (sn.length?section('球鞋',sn,''):'')+(hk.length?section('跑鞋／訓練鞋／登山健走鞋',hk,''):''):
 section('球鞋',sn,d.sneakersNote)+section('跑鞋／訓練鞋／登山健走鞋',hk,d.hikingNote))+'</section>'}
 document.getElementById('app').innerHTML=html||'<p class="note">沒有符合的鞋</p>'}
-async function load(){try{const r=await fetch('/api/entries?topic=sneakers');if(!r.ok)throw new Error('HTTP '+r.status);
-days=await r.json();days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
+const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const score=x=>(x.img?4:0)+(x.price?2:0)+(x.code?1:0);
+function mergeList(items){const out=[];
+for(const x of items){const hit=out.find(y=>norm(y.name)===norm(x.name)||(y.code&&x.code&&norm(y.code)===norm(x.code)));
+if(!hit){out.push({...x,_srcs:[...x._srcs]});continue}
+const srcs=[...new Set([...hit._srcs,...x._srcs])];
+if(score(x)>score(hit))Object.assign(hit,x);
+hit._srcs=srcs}
+return out}
+async function load(){try{
+const results=await Promise.all(TOPICS.map(async([t,label])=>{try{const r=await fetch('/api/entries?topic='+t);
+if(!r.ok)return[];const rows=await r.json();return(Array.isArray(rows)?rows:[]).map(d=>({...d,_label:label}))}catch{return[]}}));
+const byDate={};
+for(const d of results.flat()){if(!d.date)continue;
+const cur=byDate[d.date]||(byDate[d.date]={date:d.date,_sn:[],_hk:[],_snNote:'',_hkNote:''});
+(d.sneakers||[]).forEach(x=>cur._sn.push({...x,_srcs:[d._label]}));
+(d.hiking||[]).forEach(x=>cur._hk.push({...x,_srcs:[d._label]}));
+if(d._label==='Muse'&&d.sneakersNote)cur._snNote=d.sneakersNote;else if(!cur._snNote&&d.sneakersNote)cur._snNote=d.sneakersNote;
+if(d._label==='Muse'&&d.hikingNote)cur._hkNote=d.hikingNote;else if(!cur._hkNote&&d.hikingNote)cur._hkNote=d.hikingNote}
+days=Object.values(byDate).map(d=>({date:d.date,sneakers:mergeList(d._sn),hiking:mergeList(d._hk),sneakersNote:d._snNote,hikingNote:d._hkNote}));
+days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 const counts={};days.forEach(d=>[...(d.sneakers||[]),...(d.hiking||[])].forEach(x=>counts[x.brand]=(counts[x.brand]||0)+1));
 const sel=document.getElementById('brand');
 Object.keys(counts).sort().forEach(b=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${counts[b]}）`;sel.appendChild(o)});
-sel.onchange=render;document.getElementById('q').oninput=render;render();
+sel.onchange=render;document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
 </script></body></html>
