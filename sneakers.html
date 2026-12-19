@@ -1,26 +1,61 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>球鞋情報</title><style>
-:root{--bg:#f8fafc;--card:#fff;--text:#0f172a;--muted:#475569;--border:#e2e8f0;--accent:#2563eb;--hot:#ea580c}
-@media(prefers-color-scheme:dark){:root{--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--border:#334155;--accent:#60a5fa;--hot:#fb923c}}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-.wrap{max-width:860px;margin:0 auto;padding:12px 12px 48px}
-.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs a{padding:6px 16px;border:1px solid var(--border);border-radius:999px;color:var(--muted);text-decoration:none;font-weight:600}
-.tabs a.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-h1{font-size:1.4rem;margin:0 0 8px}.bar{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;padding:6px 0;z-index:5}
-.bar select,.bar input{padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--text);font-size:.95rem}
-.bar input{flex:1;min-width:0}
-.day{margin-top:20px}.day h2{font-size:1.15rem;margin:0 0 8px}.sec{font-weight:700;margin:12px 0 8px}
-.note{color:var(--muted);margin:4px 0}
-.card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:14px}
-.card img{width:100%;height:auto;display:block}
-.body{padding:12px 14px}.release{color:var(--hot);font-weight:700}
-.price{font-size:1.5rem;font-weight:800}.brand{color:var(--muted);font-size:.9rem}
-.name{font-size:1.1rem;font-weight:700;margin:2px 0}.src{font-size:.9rem}.src a{color:var(--accent);text-decoration:none;font-weight:600}
-.err{color:#b91c1c}.badge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+    :root{
+      --bg:#f4f7fa;--card:#ffffff;--text:#14212b;--muted:#5b6b78;--border:#dbe5ec;
+      --accent:#0087DC;--accent-soft:#e3f2fb;--link:#0073b8;--hot:#e8590c;
+      --radius:12px;--shadow:0 1px 3px rgba(20,33,43,.08);
+    }
+    @media (prefers-color-scheme:dark){:root{
+      --bg:#0d151c;--card:#16222c;--text:#e8f1f7;--muted:#9db2c0;--border:#273a47;
+      --accent:#0087DC;--accent-soft:#123044;--link:#53b7ef;--hot:#ffa25e;
+      --shadow:0 1px 3px rgba(0,0,0,.4);
+    }}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;
+      background:var(--bg);color:var(--text);line-height:1.65}
+    .container,.wrap{max-width:1280px;margin:0 auto;padding:20px 24px 56px}
+    @media (max-width:640px){.container,.wrap{padding:12px 12px 48px}}
+    .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+    .tabs a{padding:7px 18px;border:1px solid var(--border);border-radius:999px;background:var(--card);
+      color:var(--muted);text-decoration:none;font-weight:600}
+    .tabs a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+    header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;
+      margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid var(--border)}
+    header h1,h1{margin:0;font-size:1.55rem;line-height:1.3}
+    .meta{color:var(--muted);font-size:.9rem}
+    select,input[type=search]{padding:8px 12px;font-size:.95rem;border:1px solid var(--border);
+      border-radius:8px;background:var(--card);color:var(--text);font-family:inherit}
+    select{cursor:pointer}
+    a{color:var(--link)}
+
+    .bar{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;padding:8px 0;z-index:5;flex-wrap:wrap}
+    .bar input[type=search]{flex:1;min-width:140px}
+    .day{margin-top:24px}
+    .day h2{font-size:1.2rem;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+    .sec{font-weight:700;font-size:1.05rem;margin:16px 0 10px}
+    .note{color:var(--muted);margin:4px 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+    @media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+      overflow:hidden;box-shadow:var(--shadow)}
+    .card img{width:100%;height:auto;display:block}
+    .body{padding:12px 14px}
+    .release{color:var(--hot);font-weight:700}
+    .price{font-size:1.5rem;font-weight:800;line-height:1.3}
+    .brand{color:var(--muted);font-size:.9rem}
+    .name{font-size:1.1rem;font-weight:700;margin:2px 0}
+    .src{font-size:.9rem}
+    .src a{color:var(--link);text-decoration:none;font-weight:600}
+    .src a:hover{text-decoration:underline}
+    .err{color:#b91c1c}
+    @media (prefers-color-scheme:dark){.err{color:#fca5a5}}
+    .badge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;
+      color:var(--muted);font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
 </style></head><body><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html" class="on">球鞋</a></nav>
-<h1>球鞋情報</h1>
+<header><h1>球鞋情報</h1></header>
 <div class="bar"><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
 <main id="app">載入中…</main></div>
 <script>
@@ -31,7 +66,7 @@ function card(x){return `<article class="card">${x.img?`<img src="${esc(x.img)}"
 <div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
 <div>${esc(x.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
 function section(title,list,note){if(!list.length)return `<div class="sec">${title}</div><p class="note">${esc(note||'當天無新消息')}</p>`;
-return `<div class="sec">${title}</div>`+list.map(card).join('')}
+return `<div class="sec">${title}</div><div class="grid">`+list.map(card).join('')+'</div>'}
 function render(){const b=document.getElementById('brand').value,q=document.getElementById('q').value.trim().toLowerCase();
 const sv=document.getElementById('srcsel').value;
 const f=x=>(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand).toLowerCase().includes(q));
