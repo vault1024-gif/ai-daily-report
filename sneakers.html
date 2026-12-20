@@ -22,29 +22,44 @@
     @media (prefers-color-scheme:dark){.err{color:#fca5a5}}
     .badge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;
       color:var(--muted);font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
+    .tbadge{display:inline-block;padding:1px 8px;border:1px solid var(--link);border-radius:999px;
+      color:var(--link);font-size:.8rem;font-weight:700;margin-left:6px;vertical-align:middle}
+    .subsec{font-weight:700;font-size:1rem;line-height:1.4;margin:14px 0 8px;color:var(--link)}
 </style></head><body><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html" class="on">球鞋</a></nav>
 <header><h1>球鞋情報</h1><div class="meta" id="meta">每天 17:30 更新</div></header>
-<div class="bar"><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
+<div class="bar"><select id="typesel"><option value="">全部類型</option><option value="越野跑鞋">越野跑鞋</option><option value="登山健走鞋">登山健走鞋</option><option value="訓練鞋">訓練鞋</option><option value="路跑鞋">路跑鞋</option><option value="球鞋">球鞋</option></select><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
 <main id="app">載入中…</main></div>
 <script>
 let days=[];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function card(x){return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
+const TYPES=['越野跑鞋','登山健走鞋','訓練鞋','路跑鞋'];
+const TYPE_ALIAS={'越野跑':'越野跑鞋','越野':'越野跑鞋','登山健走':'登山健走鞋','登山':'登山健走鞋','健走':'登山健走鞋','訓練':'訓練鞋','路跑':'路跑鞋'};
+function parseType(x){const m=String(x.note??'').match(/^\s*(越野跑鞋|登山健走鞋|訓練鞋|路跑鞋|球鞋|越野跑|登山健走|訓練|路跑|登山|健走|越野)\s*[｜|]\s*/);
+if(!m)return{type:'',note:String(x.note??'')};
+return{type:TYPE_ALIAS[m[1]]||m[1],note:String(x.note).slice(m[0].length)}}
+function card(x){const pt=parseType(x);return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
 <div class="release">${esc(x.release)}</div><div class="price">${esc(x.price||'未公布')}</div>
-<div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
-<div>${esc(x.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
+<div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${pt.type?`<span class="tbadge">${esc(pt.type)}</span>`:''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
+<div>${esc(pt.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
 function section(title,list,note){if(!list.length)return `<div class="sec">${title}</div><p class="note">${esc(note||'當天無新消息')}</p>`;
 return `<div class="sec">${title}</div><div class="grid">`+list.map(card).join('')+'</div>'}
+function hikingSection(list,note){if(!list.length)return `<p class="note">${esc(note||'當天無新消息')}</p>`;
+let out='';for(const t of TYPES){const g=list.filter(x=>parseType(x).type===t);
+if(g.length)out+=`<div class="subsec">${t}</div><div class="grid">`+g.map(card).join('')+'</div>'}
+const other=list.filter(x=>!TYPES.includes(parseType(x).type));
+if(other.length)out+=`<div class="subsec">其他</div><div class="grid">`+other.map(card).join('')+'</div>';
+return out}
 function render(){const b=document.getElementById('brand').value,q=document.getElementById('q').value.trim().toLowerCase();
-const sv=document.getElementById('srcsel').value;
-const f=x=>(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand).toLowerCase().includes(q));
-const filtering=b||q||sv;let html='';
-for(const d of days){const sn=(d.sneakers||[]).filter(f),hk=(d.hiking||[]).filter(f);
+const sv=document.getElementById('srcsel').value,tv=document.getElementById('typesel').value;
+const f=(x,defType)=>{const t=parseType(x).type||defType;
+return(!tv||t===tv)&&(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand+' '+t).toLowerCase().includes(q))};
+const filtering=b||q||sv||tv;let html='';
+for(const d of days){const sn=(d.sneakers||[]).filter(x=>f(x,'球鞋')),hk=(d.hiking||[]).filter(x=>f(x,''));
 if(filtering&&!sn.length&&!hk.length)continue;
 html+=`<section class="day"><h2>${esc(d.date)}</h2>`+(filtering?
-(sn.length?section('球鞋',sn,''):'')+(hk.length?section('跑鞋／訓練鞋／登山健走鞋',hk,''):''):
-section('球鞋',sn,d.sneakersNote)+section('跑鞋／訓練鞋／登山健走鞋',hk,d.hikingNote))+'</section>'}
+(sn.length?section('球鞋',sn,''):'')+(hk.length?hikingSection(hk,''):''):
+section('球鞋',sn,d.sneakersNote)+hikingSection(hk,d.hikingNote))+'</section>'}
 document.getElementById('app').innerHTML=html||'<p class="note">沒有符合的鞋</p>'}
 const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
 const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
@@ -71,7 +86,7 @@ days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 const counts={};days.forEach(d=>[...(d.sneakers||[]),...(d.hiking||[])].forEach(x=>counts[x.brand]=(counts[x.brand]||0)+1));
 const sel=document.getElementById('brand');
 Object.keys(counts).sort().forEach(b=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${counts[b]}）`;sel.appendChild(o)});
-document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 17:30 更新`:'每天 17:30 更新';sel.onchange=render;document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;render();
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 17:30 更新`:'每天 17:30 更新';sel.onchange=render;document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;document.getElementById('typesel').onchange=render;render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
 </script></body></html>
