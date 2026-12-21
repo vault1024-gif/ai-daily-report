@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-22",
+    "radar": [
+      {
+        "title": "Claude Opus 5.6 與 Sonnet 5.6 上線，價格不變、免費版換 Sonnet 5.6",
+        "what": "Anthropic 12 月 21 日推出 Opus 5.6 與 Sonnet 5.6，主打寫程式、分析、設計與視覺空間推理；API 價格維持 Opus 每百萬 token 輸入 4 美元／輸出 20 美元、Sonnet 2／10 美元。",
+        "why": "Sonnet 5.6 成為免費版預設模型，付費版同時拿到更強的 Opus；但 Opus 5.6 起會把 LLM 預訓練研究等請求擋下或轉回舊模型，生物、資安、密碼學也有更嚴格攔截。",
+        "availability": "台灣 Claude 用戶可用：Sonnet 5.6 為免費版預設、Opus 5.6 在付費方案，API 與 Claude Code 同步上線；符合資格的付費方案（帳號須在 12 月 21 日上午 10 點 PT 前建立）到 1 月 3 日下午 4 點 PT 用量上限最高加倍。"
+      },
+      {
+        "title": "OpenAI Voyager 開放 GPT-Ada，但只給受邀夥伴",
+        "what": "OpenAI 12 月 21 日推出 Voyager 計畫，讓少數企業與研究機構提前使用未公開模型，第一款是 GPT-Ada，官方展示晶片設計、GPU kernel 優化、機器人與遊戲開發成果。",
+        "why": "前沿模型開始分級開放：最強能力先給審核過的夥伴按用途使用，一般訂閱用戶拿不到，能力之後才逐步下放到公開模型。",
+        "availability": "台灣一般用戶用不到：僅受邀夥伴可經 Codex、API 或夥伴平台使用，不在 ChatGPT 內，未公布價格與公開開放日期；組織可登記意願但不保證獲准。"
+      },
+      {
+        "title": "Meta Muse Network 上線：讓你的 Muse 跟熟人的 Muse 協調",
+        "what": "Meta 12 月 21 日推出 Muse Network 與可分享的 Spaces，兩個 Muse 可直接加密通訊，協調行程、傳遞資訊與共同專案，主人可即時看完整對話。",
+        "why": "個人代理從單人助理走向代理對代理協作，約時間、對進度這類來回溝通可交給雙方 Muse 先談，分享範圍逐一連線設定。",
+        "availability": "Meta 表示 Muse 提供服務的地區皆可用，台灣帳號若已有 Muse，可在 App 側欄 Network 查看；對方須為 Facebook 好友或 Instagram 互追，雙方都要核准，WhatsApp 版將推出但未給日期。"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "summary": "Anthropic 12 月 21 日新旗艦，價格不變，付費方案與 API 上線，預訓練研究請求會被攔截。"
+      },
+      {
+        "keyword": "Claude Sonnet 5.6",
+        "url": "https://www.google.com/search?q=Claude+Sonnet+5.6",
+        "summary": "與 Opus 5.6 同日推出，成為 Claude 免費版預設模型，API 半價於 Opus。"
+      },
+      {
+        "keyword": "GPT-Ada",
+        "url": "https://www.google.com/search?q=GPT-Ada+OpenAI",
+        "summary": "OpenAI 未公開新模型，僅經 Voyager 給受邀夥伴，展示晶片設計與機器人成果。"
+      },
+      {
+        "keyword": "OpenAI Voyager",
+        "url": "https://www.google.com/search?q=OpenAI+Voyager+program",
+        "summary": "OpenAI 的受邀提前存取計畫，企業按用途申請使用未公開模型。"
+      },
+      {
+        "keyword": "Claude 3D Builds",
+        "url": "https://www.google.com/search?q=Claude+3D+Builds",
+        "summary": "Claude 新 beta 功能，用對話、照片或草圖設計可 3D 列印的實物模型，限 Pro 以上方案。"
+      },
+      {
+        "keyword": "Muse Network",
+        "url": "https://www.google.com/search?q=Meta+Muse+Network",
+        "summary": "Meta 讓熟人之間的 Muse 直接加密協調行程與專案，雙方核准才連線。"
+      },
+      {
+        "keyword": "Claude Code",
+        "url": "https://www.google.com/search?q=Claude+Code",
+        "summary": "Anthropic 寫程式代理，隨 5.6 模型更新再成熱門教學題材。"
+      },
+      {
+        "keyword": "Orca Agent IDE",
+        "url": "https://www.google.com/search?q=stablyai+orca+agent+IDE+GitHub",
+        "summary": "開源代理開發環境，一個視窗平行跑 Claude Code、Codex、Gemini 等多個寫程式代理。"
+      },
+      {
+        "keyword": "Nemotron Cascade 3",
+        "url": "https://www.google.com/search?q=NVIDIA+Nemotron+Cascade+3",
+        "summary": "NVIDIA 30B 開源權重模型、每 token 只啟用約 3B，主打本地寫程式代理。"
+      },
+      {
+        "keyword": "SpannerCG",
+        "url": "https://www.google.com/search?q=Google+SpannerCG+code+graph+MCP",
+        "summary": "Google 開源程式碼圖譜 MCP 工具，官方稱最多省 50% token、65% 工具呼叫。"
+      }
+    ],
+    "community": [
+      {
+        "title": "單張 RTX 3090 跑 144 次寫程式實測：Glimmer 1.5 對上 Qwen、Nemotron",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=144+coding+runs+single+3090+Glimmer+1.5+LocalLLaMA",
+        "summary": "開發者在單張 3090 上用 5 款本地模型跑 29 個真實 bug、每題三次，Glimmer 1.5 與 Qwen3.8-27B 接近但快得多，Nemotron Cascade 3 在此測試幾乎掛零，附 llama-server 指令可複現。"
+      },
+      {
+        "title": "sanoTTS 把整個神經語音模型塞進一張 QR code",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=sanoTTS+QR+code+8979+parameters+LocalLLaMA",
+        "summary": "8,979 個權重、2,795 bytes 的英文語音模型掃 QR 就能在瀏覽器發聲，r/LocalLLaMA 近 1,900 點；但推論程式與文字轉音素仍在 QR 之外，作者有明講邊界。"
+      },
+      {
+        "title": "Google SpannerCG 開源：給寫程式代理一張程式碼地圖",
+        "source": "GitHub",
+        "url": "https://www.google.com/search?q=SpannerCG+GitHub+Google+Cloud+MCP",
+        "summary": "MIT 授權的程式碼圖譜索引加 MCP 工具，接 Claude Code、Codex、Antigravity，Google 內部測試稱最多省 50% token；正式共用部署需 Cloud Spanner，成本要另外算。"
+      },
+      {
+        "title": "stablyai/orca 週增近 2 萬星，平行代理 IDE 持續熱門",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=stablyai+orca+GitHub+trending",
+        "summary": "MIT 開源的代理開發環境，每個寫程式代理各用一個 git worktree 平行工作、用自己的訂閱額度，12 月 14 至 20 日週榜新增約 19,600 星、總星數破 20 萬。"
+      },
+      {
+        "title": "Qwen Code v0.30.9：本地待命程序池把代理交接壓到 13.2 毫秒",
+        "source": "GitHub",
+        "url": "https://www.google.com/search?q=Qwen+Code+v0.30.9+release",
+        "summary": "12 月 20 日發布，加入預熱待命 worker pool、Web Shell 點選檢視元素與 PR 面板；交接延遲數字為官方 release notes 自述。"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Claude Code 手把手教學：10 個做法，從零做出一個 App",
+        "url": "https://www.youtube.com/watch?v=Bh3EfUEjs1Y",
+        "channel": "喵懂 AI",
+        "duration": "21:40",
+        "publishDate": "2026-12-20",
+        "keyword": "Claude Code",
+        "summary": "從空資料夾一段話做出 3D 小遊戲，逐步示範指揮 subagent、自己測試、設完成條件與排程巡檢。"
+      },
+      {
+        "title": "本週 AI 40 多則更新｜ChatGPT Skydive 用說的操作電腦！Gemini Helium、Claude 實用新功能與 Kling 4.5｜12/20",
+        "url": "https://www.youtube.com/watch?v=a9iIe6kOZwI",
+        "channel": "Jerry_AI 工具X實作X新知",
+        "duration": "11:21",
+        "publishDate": "2026-12-21",
+        "keyword": "Gemini Helium",
+        "summary": "整理 12 月 13 至 20 日 40 多則更新，逐項標明哪些免費、哪些要訂閱、哪些台灣還不能用。"
+      },
+      {
+        "title": "廚房還沒點頭，AI先答應80個便當？四家助理實測",
+        "url": "https://www.youtube.com/watch?v=19n78RLIuHY",
+        "channel": "聽故事, 聊工作",
+        "duration": "10:59",
+        "publishDate": "2026-12-19",
+        "keyword": "Muse Network",
+        "summary": "Claude Duet、ChatGPT dots、Gemini、Meta Muse 同題實測 80 個便當訂單，看誰先替老闆答應、哪一步該先問人。"
+      },
+      {
+        "title": "GitHub 最火 Agent IDE「Orca」深度實測：三大 AI 分工與手機APP派工完整示範",
+        "url": "https://www.youtube.com/watch?v=6BafpQnsVNA",
+        "channel": "AI 策略室-奧微軟體",
+        "duration": "09:48",
+        "publishDate": "2026-12-17",
+        "keyword": "Orca Agent IDE",
+        "summary": "示範 Orca 安裝、工作區分工、逐行審查與手機派工，讓 Claude 規劃、Gemini 開發、Codex 審查。"
+      },
+      {
+        "title": "我用自己的聲音訓練 AI 配音（附教學）：錄了 2 小時，其他交給 Claude Code",
+        "url": "https://www.youtube.com/watch?v=y93OMhj2tcQ",
+        "channel": "捲毛狗實驗室",
+        "duration": "22:14",
+        "publishDate": "2026-12-21",
+        "keyword": "Claude Code",
+        "summary": "錄 2 小時自己的聲音，用 Claude Code 完成訓練流程做 AI 配音，含台灣讀音修正與三步教學。"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "radar": [
       {
