@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>義大利自由行攻略</title><link rel="stylesheet" href="/style.css"></head><body class="page-italy"><div class="wrap">
+<nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html" class="on">義大利</a></nav>
+<header><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 6:30 更新・羅馬／梵蒂岡／維蘇威火山／龐貝輪流</div></header>
+<div class="bar"><select id="placesel"><option value="">全部景點</option><option value="羅馬">羅馬</option><option value="梵蒂岡">梵蒂岡</option><option value="維蘇威火山">維蘇威火山</option><option value="龐貝">龐貝</option></select><input id="q" type="search" placeholder="搜尋標題／重點／頻道"></div>
+<main id="app">載入中…</main></div>
+<script>
+let days=[];
+const esc=s=>String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function blogCard(b){const pits=(b.pitfalls||[]).filter(Boolean);
+return `<article class="card"><div class="body">
+<div class="name"><a class="it-link" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a></div>
+${pits.length?`<ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
+</div></article>`}
+function videoCard(v){return `<article class="card"><div class="body">
+<div class="name"><a class="it-link" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></div>
+${v.channel?`<div class="brand">${esc(v.channel)}</div>`:''}
+${v.summary?`<div>${esc(v.summary)}</div>`:''}
+</div></article>`}
+function render(){const pv=document.getElementById('placesel').value,q=document.getElementById('q').value.trim().toLowerCase();
+const app=document.getElementById('app');
+if(!days.length){app.innerHTML='<p class="note">尚無資料，明天早上 6:30 第一筆（羅馬）</p>';return}
+let html='';
+for(const d of days){
+if(pv&&d.place!==pv)continue;
+const hay=[d.place,d.note,...(d.blogs||[]).flatMap(b=>[b.title,...(b.pitfalls||[])]),...(d.videos||[]).flatMap(v=>[v.title,v.channel,v.summary])].join(' ').toLowerCase();
+if(q&&!hay.includes(q))continue;
+const blogs=(d.blogs||[]).filter(b=>b&&(b.title||b.url));
+const videos=(d.videos||[]).filter(v=>v&&(v.title||v.url));
+html+=`<section class="day"><h2>${esc(d.date)} ${esc(d.place)}</h2>`
++(blogs.length?`<div class="sec">部落客遊記</div><div class="it-grid">${blogs.map(blogCard).join('')}</div>`:'')
++(videos.length?`<div class="sec">YouTube 影片</div><div class="it-grid">${videos.map(videoCard).join('')}</div>`:'')
++(d.note?`<p class="note">${esc(d.note)}</p>`:'')
++'</section>'}
+app.innerHTML=html||'<p class="note">沒有符合的資料</p>'}
+async function load(){try{
+const r=await fetch('/api/entries?topic=italy');
+if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+const rows=await r.json();
+days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
+days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 筆・最新 ${days[0].date} ${days[0].place||''}・每天 6:30 更新`:'每天 6:30 更新・羅馬／梵蒂岡／維蘇威火山／龐貝輪流';
+document.getElementById('placesel').onchange=render;document.getElementById('q').oninput=render;render();
+}catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
+load();
+</script></body></html>
