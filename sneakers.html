@@ -1,31 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>球鞋情報</title><link rel="stylesheet" href="/style.css"><style>    .day{margin-top:28px}.day:first-child{margin-top:0}
-    .day h2{margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--border)}
-    .sec{font-weight:700;font-size:1.05rem;line-height:1.4;margin:16px 0 10px}
-    .note{color:var(--muted);margin:4px 0}
-    .grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
-    @media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
-    @media (min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
-      overflow:hidden;box-shadow:var(--shadow)}
-    .card img{width:100%;height:auto;display:block}
-    .body{padding:16px 18px}
-    .release{color:var(--hot);font-weight:700}
-    .price{font-size:1.5rem;font-weight:800;line-height:1.3}
-    .brand{color:var(--muted);font-size:.9rem}
-    .name{font-size:1.05rem;font-weight:700;line-height:1.4;margin:2px 0}
-    .src{font-size:.9rem}
-    .src a{color:var(--link);text-decoration:none;font-weight:600}
-    .src a:hover{text-decoration:underline}
-    .err{color:#b91c1c}
-    @media (prefers-color-scheme:dark){.err{color:#fca5a5}}
-    .badge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;
-      color:var(--muted);font-size:.8rem;font-weight:600;margin-left:6px;vertical-align:middle}
-    .tbadge{display:inline-block;padding:1px 8px;border:1px solid var(--link);border-radius:999px;
-      color:var(--link);font-size:.8rem;font-weight:700;margin-left:6px;vertical-align:middle}
-    .subsec{font-weight:700;font-size:1rem;line-height:1.4;margin:14px 0 8px;color:var(--link)}
-</style></head><body><div class="wrap">
+<title>球鞋情報</title><link rel="stylesheet" href="/style.css"></head><body class="page-sneakers"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html" class="on">球鞋</a></nav>
 <header><h1>球鞋情報</h1><div class="meta" id="meta">每天 17:30 更新</div></header>
 <div class="bar"><select id="typesel"><option value="">全部類型</option><option value="越野跑鞋">越野跑鞋</option><option value="登山健走鞋">登山健走鞋</option><option value="訓練鞋">訓練鞋</option><option value="路跑鞋">路跑鞋</option><option value="球鞋">球鞋</option></select><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
@@ -42,14 +17,9 @@ function card(x){const pt=parseType(x);return `<article class="card">${x.img?`<i
 <div class="release">${esc(x.release)}</div><div class="price">${esc(x.price||'未公布')}</div>
 <div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${pt.type?`<span class="tbadge">${esc(pt.type)}</span>`:''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
 <div>${esc(pt.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
-function section(title,list,note){if(!list.length)return `<div class="sec">${title}</div><p class="note">${esc(note||'當天無新消息')}</p>`;
-return `<div class="sec">${title}</div><div class="grid">`+list.map(card).join('')+'</div>'}
-function hikingSection(list,note){if(!list.length)return `<p class="note">${esc(note||'當天無新消息')}</p>`;
-let out='';for(const t of TYPES){const g=list.filter(x=>parseType(x).type===t);
-if(g.length)out+=`<div class="subsec">${t}</div><div class="grid">`+g.map(card).join('')+'</div>'}
-const other=list.filter(x=>!TYPES.includes(parseType(x).type));
-if(other.length)out+=`<div class="subsec">其他</div><div class="grid">`+other.map(card).join('')+'</div>';
-return out}
+function dayGrid(sn,hk){const order=t=>{const i=TYPES.indexOf(parseType(t).type);return i<0?TYPES.length:i};
+const list=[...sn,...[...hk].sort((a,b)=>order(a)-order(b))];
+return list.length?'<div class="grid">'+list.map(card).join('')+'</div>':''}
 function render(){const b=document.getElementById('brand').value,q=document.getElementById('q').value.trim().toLowerCase();
 const sv=document.getElementById('srcsel').value,tv=document.getElementById('typesel').value;
 const f=(x,defType)=>{const t=parseType(x).type||defType;
@@ -57,9 +27,9 @@ return(!tv||t===tv)&&(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||
 const filtering=b||q||sv||tv;let html='';
 for(const d of days){const sn=(d.sneakers||[]).filter(x=>f(x,'球鞋')),hk=(d.hiking||[]).filter(x=>f(x,''));
 if(filtering&&!sn.length&&!hk.length)continue;
-html+=`<section class="day"><h2>${esc(d.date)}</h2>`+(filtering?
-(sn.length?section('球鞋',sn,''):'')+(hk.length?hikingSection(hk,''):''):
-section('球鞋',sn,d.sneakersNote)+hikingSection(hk,d.hikingNote))+'</section>'}
+const grid=dayGrid(sn,hk);
+const notes=filtering?'':((!sn.length&&d.sneakersNote)?`<p class="note">${esc(d.sneakersNote)}</p>`:'')+((!hk.length&&d.hikingNote)?`<p class="note">${esc(d.hikingNote)}</p>`:'');
+html+=`<section class="day"><h2>${esc(d.date)}</h2>`+grid+notes+'</section>'}
 document.getElementById('app').innerHTML=html||'<p class="note">沒有符合的鞋</p>'}
 const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
 const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
