@@ -13,6 +13,7 @@ function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div cla
 function blogItem(b){const pits=(b.pitfalls||[]).filter(Boolean);
 return `<article class="it-item"><div class="it-title"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a></div>`
 +metaLine([b.author,b.updated?'更新 '+b.updated:''])
++(b.basics?`<div class="it-basics">${esc(b.basics)}</div>`:'')
 +(pits.length?`<div class="it-fold"><ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`:'')
 +'</article>'}
 function videoItem(v){return `<article class="it-item"><div class="it-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></div>`
