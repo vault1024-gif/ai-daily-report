@@ -1,100 +1,50 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>每日 AI 趨勢與影片早報</title>
-  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css">
-</head>
-<body class="page-ai">
-  <div class="wrap">
-    <nav class="tabs"><a href="./index.html" class="on">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html">義大利</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-    <header>
-      <h1>每日 AI 趨勢與影片早報</h1>
-      <div class="meta" id="updated-at">每天 06:00 更新</div>
-    </header>
-    <div class="bar"><select id="date-selector" aria-label="選擇早報日期"></select></div>
-    <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main>
-  </div>
-
-  <script>
-    let reports = [];
-
-    function renderReport(data) {
-      const app = document.getElementById('app');
-      const updatedEl = document.getElementById('updated-at');
-      const today=new Date().toLocaleDateString('en-CA');
-      updatedEl.textContent = `共 ${reports.length} 天・最新 ${reports[0].date}・每天 06:00 更新`;
-
-      const radarHtml = (data.radar || []).map(item => `
-        <div class="radar-item">
-          <h3>${item.title}</h3>
-          <ul>
-            <li><strong>是什麼？</strong>${item.what}</li>
-            <li><strong>為什麼爆紅？</strong>${item.why}</li>
-            <li><strong>我現在能用嗎？</strong>${item.availability}</li>
-          </ul>
-        </div>
-      `).join('');
-
-      const globalHtml = (data.globalKeywords || []).map(item => `
-        <li><a href="${item.url}" target="_blank" rel="noopener">${item.keyword}</a>：${item.summary}</li>
-      `).join('');
-
-      const communityHtml = (data.community || []).map(item => `
-        <li><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a>（${item.source}）：${item.summary}</li>
-      `).join('');
-
-      const videosHtml = (data.videos || []).map(v => `
-        <li>
-          <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a>
-          <div class="meta">${v.channel}・${v.duration}・${v.publishDate}・對應：${v.keyword}</div>
-          <div>${v.summary}</div>
-        </li>
-      `).join('');
-
-      app.innerHTML = `<div class="day-head">${data.date || ''}${data.date===today?'<span class="today">今日</span>':''}</div>
-        <section class="sec-radar"><h2>過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p class="empty">今日無資料</p>'}</div></section>
-        <section class="sec-list"><h2>全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
-        <section class="sec-list"><h2>社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
-        <section class="sec-list"><h2>精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
-      `;
-    }
-
-    async function loadReports() {
-      const updatedEl = document.getElementById('updated-at');
-      const selector = document.getElementById('date-selector');
-
-      try {
-        const res = await fetch(`/api/entries?topic=ai`);
-        if (!res.ok) throw new Error(`讀取失敗 (HTTP ${res.status})`);
-        const raw = await res.json();
-
-        reports = Array.isArray(raw) ? raw : [raw];
-        if (reports.length === 0) throw new Error('JSON 陣列目前是空的');
-
-        // 依日期由新到舊排序
-        reports.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-
-        selector.innerHTML = reports.map((r, i) => `
-          <option value="${i}">${r.date || `第 ${i + 1} 筆`}</option>
-        `).join('');
-        selector.classList.add('show');
-
-        selector.addEventListener('change', (e) => {
-          renderReport(reports[Number(e.target.value)]);
-        });
-
-        renderReport(reports[0]);
-      } catch (err) {
-        updatedEl.textContent = '載入失敗';
-        document.getElementById('app').innerHTML = `<div class="err">無法讀取資料：${err.message}</div>`;
-      }
-    }
-
-    loadReports();
-  </script>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日 AI 趨勢與影片早報</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body class="page-ai"><div class="wrap">
+<nav class="tabs"><a href="./index.html" class="on">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html">義大利</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
+<header><h1>每日 AI 趨勢與影片早報</h1><div class="meta" id="meta"></div></header>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><input id="q" type="search" placeholder="搜尋標題／關鍵字／影片"></div>
+<main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
+const PAGE_SIZE=7;let days=[];
+
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let startIdx=0,shown=PAGE_SIZE;
+function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}${d===today?'<span class="today">今日</span>':''}</div>`}
+function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
+function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
+function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
+function bindJump(){const j=document.getElementById('jump');j.onchange=()=>{if(!j.value){startIdx=0;shown=PAGE_SIZE;render();return}
+const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE_SIZE;render()}}
+
+function item(title,url,meta,body,cls){return `<article class="item${cls?' '+cls:''}"><div class="item-title">${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>`:esc(title)}</div>`
++(meta?`<div class="item-meta">${esc(meta)}</div>`:'')+(body?`<div class="item-body">${body}</div>`:'')+'</article>'}
+function bullets(lines){const ls=lines.filter(Boolean);return ls.length?`<ul class="item-list">${ls.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}
+function dayHtml(d,q){
+const m=t=>!q||String(t??'').toLowerCase().includes(q);
+const radar=(d.radar||[]).filter(x=>m(x.title+' '+x.what+' '+x.why+' '+x.availability));
+const kw=(d.globalKeywords||[]).filter(x=>m(x.keyword+' '+x.summary));
+const com=(d.community||[]).filter(x=>m(x.title+' '+x.source+' '+x.summary));
+const vid=(d.videos||[]).filter(x=>m(x.title+' '+x.channel+' '+x.keyword+' '+x.summary));
+if(q&&!radar.length&&!kw.length&&!com.length&&!vid.length)return'';
+let h=`<section class="day">${dayHead(d.date)}`;
+if(radar.length)h+=`<h2 class="sec-title">過去 48 小時爆紅／重磅新發布雷達</h2>`+radar.map(x=>item(x.title,'','',bullets([x.what,x.why,x.availability]),'item-radar')).join('');
+if(kw.length)h+=`<h2 class="sec-title">全球 AI 10 大熱門關鍵字</h2>`+kw.map(x=>item(x.keyword,x.url,'',esc(x.summary))).join('');
+if(com.length)h+=`<h2 class="sec-title">社群實測／開源與玩家圈熱議</h2>`+com.map(x=>item(x.title,x.url,x.source,esc(x.summary))).join('');
+if(vid.length)h+=`<h2 class="sec-title">精選台灣創作者影片</h2>`+vid.map(x=>item(x.title,x.url,[x.channel,x.duration,x.publishDate,x.keyword].filter(Boolean).join('・'),esc(x.summary))).join('');
+return h+'</section>'}
+function render(){const q=document.getElementById('q').value.trim().toLowerCase();const filtering=!!q;
+const app=document.getElementById('app');if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
+const html=pageSlice(days,filtering).map(d=>dayHtml(d,q)).join('');
+app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
+async function load(){try{const r=await fetch('/api/entries?topic=ai');if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+const rows=await r.json();days=(Array.isArray(rows)?rows:[rows]).filter(d=>d&&d.date);
+days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 06:00 更新`:'每天 06:00 更新';
+document.getElementById('q').oninput=render;bindJump();render();
+}catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
+load();
+</script><script>
 (function(){
   var btn=document.getElementById('theme-toggle');
   function cur(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
@@ -107,6 +57,4 @@
   });
   label();
 })();
-</script>
-</body>
-</html>
+</script></body></html>
