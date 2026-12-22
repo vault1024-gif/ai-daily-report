@@ -37,7 +37,7 @@ function render(){const q=document.getElementById('q').value.trim().toLowerCase(
 const app=document.getElementById('app');if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
 const html=pageSlice(days,filtering).map(d=>dayHtml(d,q)).join('');
 app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
-async function load(){try{const r=await fetch('/api/entries?topic=ai');if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+async function load(){try{const r=await fetch('/data/ai.json');if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
 const rows=await r.json();days=(Array.isArray(rows)?rows:[rows]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 
