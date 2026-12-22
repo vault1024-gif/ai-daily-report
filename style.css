@@ -101,7 +101,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .sn-title a{color:var(--heading);text-decoration:none}
 .sn-title a:hover{color:var(--link);text-decoration:underline}
 .sn-meta{font-variant-numeric:tabular-nums;color:var(--muted);font-size:var(--fs-meta);margin-top:var(--sp-1)}
-.sn-note{font-size:var(--fs-body);line-height:var(--lh-body);margin:var(--sp-3) 0 0}
+.sn-note{font-size:var(--fs-body);line-height:var(--lh-body);margin:var(--sp-3) 0 0;white-space:pre-line}
 .sn-foot{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-4);align-items:baseline;
   color:var(--muted);font-size:var(--fs-meta);margin-top:var(--sp-4)}
 .sn-price{font-variant-numeric:tabular-nums;color:var(--heading);font-size:var(--fs-sub);font-weight:var(--fw-bold)}
