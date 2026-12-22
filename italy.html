@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>義大利自由行攻略</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body class="page-italy"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI</a><a href="./english.html">英文</a><a href="./italy.html" class="on">義大利</a><a href="./sneakers.html">球鞋</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-<header><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 06:30 更新</div></header>
+<header><h1>義大利自由行攻略</h1></header>
 <div class="bar"><input id="jump" type="date" aria-label="跳到日期"><div class="it-places" id="places"></div><input id="q" type="search" placeholder="搜尋標題／作者／頻道"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
@@ -10,7 +10,7 @@ const PAGE_SIZE=3;let days=[],place='羅馬';
 const PLACES=['羅馬','梵蒂岡','維蘇威火山','龐貝'];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let startIdx=0,shown=PAGE_SIZE;
-function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}${d===today?'<span class="today">今日</span>':''}</div>`}
+function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}・06:30 更新${d===today?'<span class="today">今日</span>':''}</div>`}
 function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
 function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
 function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
@@ -39,7 +39,7 @@ const body=`<div class="it-cols">`
 +`<section><div class="it-sub">遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
 +`<section><div class="it-sub">影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
 +'</div>'+(p.note&&!q?`<p class="note">${esc(p.note)}</p>`:'');
-const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+(d.date===today?'<span class="today">今日</span>':'');
+const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+'・06:30 更新'+(d.date===today?'<span class="today">今日</span>':'');
 return `<section class="it-day"><div class="day-head">${dh}</div>${body}</section>`}
 function render(){
 document.getElementById('places').innerHTML=PLACES.map(p=>`<button type="button" class="it-place${p===place?' on':''}" data-p="${p}">${p}</button>`).join('');
@@ -55,7 +55,7 @@ if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
 const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-document.getElementById('meta').textContent=days.length?`最新 ${days[0].date}・每天 06:30 更新`:'每天 06:30 更新';
+
 document.getElementById('q').oninput=render;bindJump();render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
