@@ -1,1 +1,78 @@
-[{"date": "2026-12-22", "note": "", "items": [{"url": "https://linuxiac.com/linux-kernel-7-4-released-with-rust-binder-driver-faster-ext4-writes/", "why": "Rust 進核心從實驗走到取代既有生產驅動，是里程碑", "title": "Linux Kernel 7.4 發佈：Rust 版 Binder 正式取代 C 版", "source": "Linuxiac", "summary": "2026 年最後一個主要核心版本。Android 的 Binder 驅動（2008 年至今的 C 版）被 Rust 版正式取代，EXT4 大檔寫入加速，AMD HDMI 2.1 預設開啟，新增 Apple M4、Tensor G5 等硬體支援", "category": "Linux"}, {"url": "https://linuxiac.com/systemd-263-released-with-its-first-rust-written-component/", "why": "主流發行版的系統管理核心開始用 Rust，Ubuntu 之後版本會跟上", "title": "systemd 263 發佈，首個 Rust 元件登場", "source": "Linuxiac", "summary": "新元件 systemd-keyring-setup 以 Rust 撰寫，開機早期載入憑證供 dm-verity 等驗證；Rust 為選配建置相依（需 1.85+）。另強化 mount namespace 安全、journalctl 明顯加速", "category": "Linux／開源"}, {"url": "https://rubric.hrih.si/editions/2026-12-22/13/", "why": "自架登入系統的人要立刻更新", "title": "Keycloak 重大漏洞 CVE-2026-127227：可冒充任意使用者登入", "source": "heise online", "summary": "開源 SSO 系統 Keycloak 身分聯邦漏洞（CVSS 9.6），攻擊者可用外部 IdP 帳號冒充本地任意使用者（含管理員），繞過密碼與 MFA，公開 PoC 已出現。修復在 26.8.3／26.8.4", "category": "資安／開源"}, {"url": "https://thecybersecguru.com/exploits/openwrt-vulnerability-uhttpd-root-rce/", "why": "路由器／嵌入式 Linux 用戶應更新韌體", "title": "OpenWrt 25.12.7 修復未授權 root 漏洞", "source": "The CyberSec Guru", "summary": "uhttpd 管理介面漏洞（CVSS 9.8）讓能連到網頁介面的人免密碼以 root 執行指令，問題程式碼存在自 2013 年。25.12.7（12/21 發佈）已修復", "category": "資安／嵌入式"}]}]
+[
+  {
+    "date": "2026-12-23",
+    "note": "",
+    "items": [
+      {
+        "url": "https://securityreview.com/news/webmin-flaw-can-turn-a-failed-login-into-root-access-when-two-pam-settings-are",
+        "why": "有開這兩個設定又對外開放管理介面的 Linux 伺服器要先關掉其中一個設定或限制存取",
+        "title": "Webmin 重大漏洞 CVE-2026-156569：特定 PAM 設定下可免登入取得 root",
+        "source": "SecurityReview",
+        "summary": "Webmin 2.680 以前在同時啟用 full PAM conversation 與 PAM-only users 時，登入名稱含空白可讓失敗登入被誤判成功，攻擊者免帳號取得 root 工作階段並執行指令，CVSS 4.0 為 9.3，修復記在 2.690 但 12/22 官方最新版仍是 2.680",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://fosspost.org/news/git-2-98-released-with-faster-pushes-and-a-new-history-squash-command/",
+        "why": "再一個功能版就是 Git 3.0，新 repo 預設 SHA-256 與 reftable、從原始碼建置需要 Rust 工具鏈",
+        "title": "Git 2.98.0 發佈，版本號跳升預告 Git 3.0 接近",
+        "source": "FossPost",
+        "summary": "Git 從 2.56 直接跳到 2.98，新增 transfer.connectivityCheck 增量檢查，大型 monorepo 的 push／fetch 連通性檢查 CPU 可少 68% 到 98%，另加 git history squash，blame 也會自動讀 .git-blame-ignore-revs",
+        "category": "開源"
+      },
+      {
+        "url": "https://neononsecurity.com/article/apache-roller-critical-unauthenticated-ognl-rce-cve-2026-134176",
+        "why": "有架 Roller 的人要立刻升到 6.1.8，未升級前先擋安裝與作者介面的外部存取",
+        "title": "Apache Roller 重大漏洞 CVE-2026-134176：免登入單一請求遠端執行指令",
+        "source": "Neon on Security",
+        "summary": "Apache Roller 6.1.6 到 6.1.7 的安裝程式把請求帶入的頁面標題當訊息鍵查詢，Struts 會把其中一部分當 OGNL 表達式執行，CVSS 9.8，連已完成設定的站台也能被免登入攻擊，修復在 6.1.8",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://www.slitaz.org/en/news/slitaz-5-1.php",
+        "why": "老電腦與低記憶體機器又多一個有穩定更新通道的輕量選擇",
+        "title": "SliTaz 5.1 發佈，睽違 14 年的首個穩定版",
+        "source": "SliTaz",
+        "summary": "輕量 Linux 發行版 SliTaz 推出 5.1，是 2012 年 4.0 之後首個穩定版，首次同時支援 i486 與 x86_64，64 位元桌面 ISO 只有 88.7 MB，採 Linux 6.12.123 LTS 與自家 Cocon 桌面、spk 套件管理",
+        "category": "Linux"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "note": "",
+    "items": [
+      {
+        "url": "https://linuxiac.com/linux-kernel-7-4-released-with-rust-binder-driver-faster-ext4-writes/",
+        "why": "Rust 進核心從實驗走到取代既有生產驅動，是里程碑",
+        "title": "Linux Kernel 7.4 發佈：Rust 版 Binder 正式取代 C 版",
+        "source": "Linuxiac",
+        "summary": "2026 年最後一個主要核心版本。Android 的 Binder 驅動（2008 年至今的 C 版）被 Rust 版正式取代，EXT4 大檔寫入加速，AMD HDMI 2.1 預設開啟，新增 Apple M4、Tensor G5 等硬體支援",
+        "category": "Linux"
+      },
+      {
+        "url": "https://linuxiac.com/systemd-263-released-with-its-first-rust-written-component/",
+        "why": "主流發行版的系統管理核心開始用 Rust，Ubuntu 之後版本會跟上",
+        "title": "systemd 263 發佈，首個 Rust 元件登場",
+        "source": "Linuxiac",
+        "summary": "新元件 systemd-keyring-setup 以 Rust 撰寫，開機早期載入憑證供 dm-verity 等驗證；Rust 為選配建置相依（需 1.85+）。另強化 mount namespace 安全、journalctl 明顯加速",
+        "category": "Linux／開源"
+      },
+      {
+        "url": "https://rubric.hrih.si/editions/2026-12-22/13/",
+        "why": "自架登入系統的人要立刻更新",
+        "title": "Keycloak 重大漏洞 CVE-2026-127227：可冒充任意使用者登入",
+        "source": "heise online",
+        "summary": "開源 SSO 系統 Keycloak 身分聯邦漏洞（CVSS 9.6），攻擊者可用外部 IdP 帳號冒充本地任意使用者（含管理員），繞過密碼與 MFA，公開 PoC 已出現。修復在 26.8.3／26.8.4",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://thecybersecguru.com/exploits/openwrt-vulnerability-uhttpd-root-rce/",
+        "why": "路由器／嵌入式 Linux 用戶應更新韌體",
+        "title": "OpenWrt 25.12.7 修復未授權 root 漏洞",
+        "source": "The CyberSec Guru",
+        "summary": "uhttpd 管理介面漏洞（CVSS 9.8）讓能連到網頁介面的人免密碼以 root 執行指令，問題程式碼存在自 2013 年。25.12.7（12/21 發佈）已修復",
+        "category": "資安／嵌入式"
+      }
+    ]
+  }
+]
