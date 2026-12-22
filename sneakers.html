@@ -46,27 +46,10 @@ const grid=dayGrid(sn,hk);
 const notes=filtering?'':((!sn.length&&d.sneakersNote)?`<p class="note">${esc(d.sneakersNote)}</p>`:'')+((!hk.length&&d.hikingNote)?`<p class="note">${esc(d.hikingNote)}</p>`:'');
 const today=new Date().toLocaleDateString('en-CA');html+=`<section class="day"><div class="day-head">${esc(d.date)}・17:30 更新${d.date===today?'<span class="today">今日</span>':''}</div>`+grid+notes+'</section>'}
 document.getElementById('app').innerHTML=(html||'<p class="empty">沒有符合的鞋</p>')+moreBtn(days,filtering);bindMore()}
-const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
-const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-const score=x=>(x.img?4:0)+(x.price?2:0)+(x.code?1:0);
-function mergeList(items){const out=[];
-for(const x of items){const hit=out.find(y=>norm(y.name)===norm(x.name)||(y.code&&x.code&&norm(y.code)===norm(x.code)));
-if(!hit){out.push({...x,_srcs:[...x._srcs]});continue}
-const srcs=[...new Set([...hit._srcs,...x._srcs])];
-if(score(x)>score(hit))Object.assign(hit,x);
-hit._srcs=srcs}
-return out}
 async function load(){try{
-const results=await Promise.all(TOPICS.map(async([t,label])=>{try{const r=await fetch('/api/entries?topic='+t);
-if(!r.ok)return[];const rows=await r.json();return(Array.isArray(rows)?rows:[]).map(d=>({...d,_label:label}))}catch{return[]}}));
-const byDate={};
-for(const d of results.flat()){if(!d.date)continue;
-const cur=byDate[d.date]||(byDate[d.date]={date:d.date,_sn:[],_hk:[],_snNote:'',_hkNote:''});
-(d.sneakers||[]).forEach(x=>cur._sn.push({...x,_srcs:[d._label]}));
-(d.hiking||[]).forEach(x=>cur._hk.push({...x,_srcs:[d._label]}));
-if(d._label==='Muse'&&d.sneakersNote)cur._snNote=d.sneakersNote;else if(!cur._snNote&&d.sneakersNote)cur._snNote=d.sneakersNote;
-if(d._label==='Muse'&&d.hikingNote)cur._hkNote=d.hikingNote;else if(!cur._hkNote&&d.hikingNote)cur._hkNote=d.hikingNote}
-days=Object.values(byDate).map(d=>({date:d.date,sneakers:mergeList(d._sn),hiking:mergeList(d._hk),sneakersNote:d._snNote,hikingNote:d._hkNote}));
+const r=await fetch('/data/sneakers.json');
+if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+days=await r.json();
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 const counts={};days.forEach(d=>[...(d.sneakers||[]),...(d.hiking||[])].forEach(x=>counts[x.brand]=(counts[x.brand]||0)+1));
 const sel=document.getElementById('brand');
