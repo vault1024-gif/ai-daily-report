@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英文聽力</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body><div class="wrap">
+<nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html">義大利</a><a href="./english.html" class="on">英文</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
+<header><h1>英文聽力</h1><div class="meta" id="meta">每天 06:45 更新</div></header>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><input id="q" type="search" placeholder="搜尋主題／片語／頻道"></div>
+<main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
+<script>
+const PAGE_SIZE=7;let days=[];
+const esc=s=>String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let startIdx=0,shown=PAGE_SIZE;
+function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
+function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
+function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
+function bindJump(){const j=document.getElementById('jump');j.onchange=()=>{if(!j.value){startIdx=0;shown=PAGE_SIZE;render();return}
+const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE_SIZE;render()}}
+function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div class="item-meta">${p.map(esc).join('・')}</div>`:''}
+function dayHtml(d,q){
+const phrases=d.phrases||[],lines=d.keyLines||[];
+const hay=[d.title,d.topic,d.channel,...phrases.map(p=>p.phrase+' '+p.example+' '+p.meaning),...lines].join(' ').toLowerCase();
+if(q&&!hay.includes(q))return'';
+const today=new Date().toLocaleDateString('en-CA');
+const dh=esc(d.date)+(d.date===today?'<span class="today">今日</span>':'');
+return `<section><div class="day-head">${dh}</div><article class="item">`
++`<div class="item-title"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>`
++metaLine([d.topic,d.channel,d.duration?'片長 '+d.duration:'',d.segment?'片段 '+d.segment:'',d.level])
++(phrases.length?`<div class="item-body"><ul class="item-list">${phrases.map(p=>`<li>${esc(p.phrase)} — ${esc(p.meaning)}<br>${esc(p.example)}</li>`).join('')}</ul></div>`:'')
++(lines.length?`<div class="item-body"><ul class="item-list">${lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul></div>`:'')
++`<div class="item-foot">練法：中英字幕看懂 → 只留英文字幕 → 關字幕跟讀；工作時背景重播同一段。</div>`
++'</article></section>'}
+function render(){
+const q=document.getElementById('q').value.trim().toLowerCase();
+const app=document.getElementById('app');
+if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
+const filtering=!!q;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q)).join('');
+app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
+async function load(){try{
+const r=await fetch('/api/entries?topic=english');
+if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+const rows=await r.json();
+days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
+days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 06:45 更新`:'每天 06:45 更新';
+document.getElementById('q').oninput=render;bindJump();render();
+}catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
+load();
+</script><script>
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  function cur(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+  function label(){btn.textContent=cur()==='dark'?'淺色':'深色'}
+  btn.addEventListener('click',function(){
+    var next=cur()==='dark'?'light':'dark';
+    document.documentElement.dataset.theme=next;
+    try{localStorage.setItem('theme',next)}catch(e){}
+    label();
+  });
+  label();
+})();
+</script>
+</body></html>
