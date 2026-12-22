@@ -14,9 +14,10 @@ function parseType(x){const m=String(x.note??'').match(/^\s*(越野跑鞋|登山
 if(!m)return{type:'',note:String(x.note??'')};
 return{type:TYPE_ALIAS[m[1]]||m[1],note:String(x.note).slice(m[0].length)}}
 function card(x){const pt=parseType(x);return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
-<div class="release">${esc(x.release)}</div><div class="price">${esc(x.price||'未公布')}</div>
-<div class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}${pt.type?`<span class="tbadge">${esc(pt.type)}</span>`:''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div><div class="name">${esc(x.name)}</div>
-<div>${esc(pt.note)}</div><div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
+<div class="card-meta"><span class="brand">${esc(x.brand)}${x.code?'／'+esc(x.code):''}</span>${pt.type?`<span class="tbadge">${esc(pt.type)}</span>`:''}${x._srcs?`<span class="badge">${esc(x._srcs.join('＋'))}</span>`:''}</div>
+<div class="name">${esc(x.name)}</div>${pt.note?`<div class="desc">${esc(pt.note)}</div>`:''}
+<div class="card-foot"><div class="price">${esc(x.price||'未公布')}</div><div class="release">${esc(x.release)}</div></div>
+<div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a></div></div></article>`}
 function dayGrid(sn,hk){const order=t=>{const i=TYPES.indexOf(parseType(t).type);return i<0?TYPES.length:i};
 const list=[...sn,...[...hk].sort((a,b)=>order(a)-order(b))];
 return list.length?'<div class="grid">'+list.map(card).join('')+'</div>':''}
