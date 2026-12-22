@@ -2,10 +2,10 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>義大利</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body class="page-italy"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI</a><a href="./english.html">英文</a><a href="./dev.html">開發者</a><a href="./italy.html" class="on">義大利</a><a href="./sneakers.html">球鞋</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><div class="it-places" id="places"></div><input id="q" type="search" placeholder="搜尋標題／作者／頻道"></div>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><select id="place" aria-label="景點"><option value="">全部景點</option><option>羅馬</option><option>梵蒂岡</option><option>維蘇威火山</option><option>龐貝</option></select><select id="type" aria-label="類型"><option value="">全部類型</option><option>文章</option><option>影片</option><option>歷史</option><option>文化</option><option>新聞</option><option>冷知識</option><option>節慶</option></select><input id="q" type="search" placeholder="搜尋標題／作者／頻道／內容"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
-const PAGE_SIZE=3;let days=[],place='羅馬';
+const PAGE_SIZE=3;let days=[];
 const PLACES=['羅馬','梵蒂岡','維蘇威火山','龐貝'];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let startIdx=0,shown=PAGE_SIZE;
@@ -28,29 +28,34 @@ function videoItem(v){return `<article class="item"><div class="item-title"><a h
 +(v.summary?`<div class="item-body"><p class="item-summary">${esc(v.summary)}</p></div>`:'')
 +'</article>'}
 const BG=[['history','歷史'],['culture','文化'],['news','新聞'],['trivia','冷知識'],['festival','節慶']];
-function bgHtml(p){const b=p.background||{};const rows=BG.filter(([k])=>b[k]);if(!rows.length)return'';
-return `<section><div class="it-sub">背景</div><article class="item">${rows.map(([k,label])=>`<div class="it-bg"><div class="it-bg-label">${label}</div><p class="item-summary">${esc(b[k])}</p></div>`).join('')}</article></section>`}
-function match(q,texts){return !q||texts.join(' ').toLowerCase().includes(q)}
-function dayHtml(d,q,open){
-const p=(d.places||[]).find(x=>x&&x.place===place);
-if(!p)return'';
-const blogs=(p.blogs||[]).filter(b=>b&&(b.title||b.url)&&match(q,[b.title,b.author,b.updated,...(b.pitfalls||[])]));
-const videos=(p.videos||[]).filter(v=>v&&(v.title||v.url)&&match(q,[v.title,v.channel,v.published,v.summary]));
-const bg=p.background||{};const bgMatch=match(q,Object.values(bg));
-if(q&&!blogs.length&&!videos.length&&!bgMatch)return'';
-const body=`<div class="it-cols">`
-+`<section><div class="it-sub">遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
-+`<section><div class="it-sub">影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
-+'</div>';
+function match(q,texts){return !q||texts.filter(Boolean).join(' ').toLowerCase().includes(q)}
+function placeHtml(p,q,type){
+const show=t=>!type||type===t;
+const blogs=show('文章')?(p.blogs||[]).filter(b=>b&&(b.title||b.url)&&match(q,[p.place,b.title,b.author,b.updated,b.basics,...(b.pitfalls||[])])):[];
+const videos=show('影片')?(p.videos||[]).filter(v=>v&&(v.title||v.url)&&match(q,[p.place,v.title,v.channel,v.published,v.summary])):[];
+const bg=p.background||{};
+const bgRows=BG.filter(([k,label])=>bg[k]&&show(label)&&match(q,[p.place,label,bg[k]]));
+if(!blogs.length&&!videos.length&&!bgRows.length)return'';
+let h=`<section class="it-place-sec"><div class="it-place-head">${esc(p.place)}</div>`;
+if(blogs.length)h+=`<div class="it-sub">文章</div>`+blogs.map(blogItem).join('');
+if(videos.length)h+=`<div class="it-sub">影片</div>`+videos.map(videoItem).join('');
+if(bgRows.length)h+=bgRows.map(([k,label])=>`<article class="item it-bg-item"><div class="it-sub">${label}</div><div class="item-body"><p class="item-summary">${esc(bg[k])}</p></div></article>`).join('');
+return h+'</section>'}
+function dayHtml(d,q,place,type){
+const places=PLACES.map(name=>(d.places||[]).find(x=>x&&x.place===name)).filter(Boolean)
+.filter(p=>!place||p.place===place);
+const body=places.map(p=>placeHtml(p,q,type)).join('');
+if(!body)return'';
 const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+'・06:30 更新'+(d.date===today?'<span class="today">今日</span>':'');
 return `<section class="day it-day"><div class="day-head">${dh}</div>${body}</section>`}
 function render(){
-document.getElementById('places').innerHTML=PLACES.map(p=>`<button type="button" class="it-place${p===place?' on':''}" data-p="${p}">${p}</button>`).join('');
-document.querySelectorAll('.it-place').forEach(btn=>btn.onclick=()=>{place=btn.dataset.p;render()});
 const q=document.getElementById('q').value.trim().toLowerCase();
+const place=document.getElementById('place').value;
+const type=document.getElementById('type').value;
 const app=document.getElementById('app');
 if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
-const filtering=!!q;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q)).join('');
+const filtering=!!(q||place||type);
+const html=pageSlice(days,filtering).map(d=>dayHtml(d,q,place,type)).join('');
 app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
 async function load(){try{
 const r=await fetch('/data/italy.json');
@@ -59,7 +64,7 @@ const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 
-document.getElementById('q').oninput=render;bindJump();render();
+document.getElementById('q').oninput=render;document.getElementById('place').onchange=render;document.getElementById('type').onchange=render;bindJump();render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
 </script><script>
