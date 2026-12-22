@@ -29,7 +29,7 @@ for(const d of days){const sn=(d.sneakers||[]).filter(x=>f(x,'球鞋')),hk=(d.hi
 if(filtering&&!sn.length&&!hk.length)continue;
 const grid=dayGrid(sn,hk);
 const notes=filtering?'':((!sn.length&&d.sneakersNote)?`<p class="note">${esc(d.sneakersNote)}</p>`:'')+((!hk.length&&d.hikingNote)?`<p class="note">${esc(d.hikingNote)}</p>`:'');
-html+=`<section class="day"><h2>${esc(d.date)}</h2>`+grid+notes+'</section>'}
+const today=new Date().toLocaleDateString('en-CA');html+=`<section class="day"><div class="day-head">${esc(d.date)}${d.date===today?'<span class="today">今日</span>':''}</div>`+grid+notes+'</section>'}
 document.getElementById('app').innerHTML=html||'<p class="note">沒有符合的鞋</p>'}
 const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
 const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
