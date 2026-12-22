@@ -3,7 +3,7 @@
   --bg:#f5f8fa;--card:#fcfdfe;--text:#17262f;--heading:#17262f;--muted:#5c7182;
   --border:rgba(23,38,47,.11);--border-strong:rgba(23,38,47,.22);
   --accent:#0087DC;--accent-soft:#e7f2fa;--on-accent:#ffffff;
-  --link:#006cae;--hot:#cf5208;--err:#b3261e;
+  --link:#0284c7;--hot:#cf5208;--err:#b3261e;
   --control:#fcfdfe;--badge-bg:rgba(23,38,47,.04);
   --radius:12px;--radius-s:8px;--radius-pill:999px;
   --fs-title:30px;--fs-section:20px;--fs-item:17px;--fs-body:16px;
@@ -15,7 +15,7 @@
   --bg:#0a0a14;--card:#12121e;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
   --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
   --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ffffff;
-  --link:#ffffff;--hot:#ffffff;--err:#d98a8a;
+  --link:#38bdf8;--hot:#ffffff;--err:#d98a8a;
   --control:#12121e;--badge-bg:rgba(140,150,200,.08);
   --radius:8px;--radius-s:6px;--radius-pill:8px;
   color-scheme:dark;
@@ -25,15 +25,16 @@
     --bg:#0a0a14;--card:#12121e;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
     --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
     --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ffffff;
-    --link:#ffffff;--hot:#ffffff;--err:#d98a8a;
+    --link:#38bdf8;--hot:#ffffff;--err:#d98a8a;
     --control:#12121e;--badge-bg:rgba(140,150,200,.08);
     --radius:8px;--radius-s:6px;--radius-pill:8px;
     color-scheme:dark;
   }
 }
 *{box-sizing:border-box}
+button,input,select,textarea,summary{font:inherit}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif;
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   font-size:var(--fs-body);background:var(--bg);color:var(--text);line-height:1.65;
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:.01em;
   transition:background-color .2s ease,color .2s ease}
@@ -152,5 +153,5 @@ body.page-italy .it-list{margin:8px 0 0;padding-left:20px}
 body.page-italy .it-list li{margin-bottom:4px}
 body.page-italy .it-summary{margin:8px 0 0}
 
-:root[data-theme="dark"] a:hover{color:#ffffff;text-decoration:underline}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a:hover{color:#ffffff;text-decoration:underline}}
+:root[data-theme="dark"] a:hover{color:#7dd3fc;text-decoration:underline}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a:hover{color:#7dd3fc;text-decoration:underline}}
