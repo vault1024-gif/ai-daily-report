@@ -30,8 +30,9 @@ const body=`<div class="it-cols">`
 +`<section><div class="it-sub">部落客遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
 +`<section><div class="it-sub">YouTube 影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
 +'</div>'+(p.note&&!q?`<p class="note">${esc(p.note)}</p>`:'');
-return open?`<section class="it-day"><h2>${esc(d.date)}</h2>${body}</section>`
-:`<details class="it-day it-old"><summary>${esc(d.date)}</summary>${body}</details>`}
+const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+(d.date===today?'<span class="today">今日</span>':'');
+return open?`<section class="it-day"><div class="day-head">${dh}</div>${body}</section>`
+:`<details class="it-day it-old"><summary>${dh}</summary>${body}</details>`}
 function render(){
 document.getElementById('places').innerHTML=PLACES.map(p=>`<button type="button" class="it-place${p===place?' on':''}" data-p="${p}">${p}</button>`).join('');
 document.querySelectorAll('.it-place').forEach(btn=>btn.onclick=()=>{place=btn.dataset.p;render()});
