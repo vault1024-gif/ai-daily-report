@@ -3,24 +3,36 @@
 <title>球鞋情報</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body class="page-sneakers"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html" class="on">球鞋</a><a href="./italy.html">義大利</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
 <header><h1>球鞋情報</h1><div class="meta" id="meta">每天 17:30 更新</div></header>
-<div class="bar"><select id="typesel"><option value="">全部類型</option><option value="越野跑鞋">越野跑鞋</option><option value="登山健走鞋">登山健走鞋</option><option value="訓練鞋">訓練鞋</option><option value="路跑鞋">路跑鞋</option><option value="球鞋">球鞋</option></select><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><select id="typesel"><option value="">全部類型</option><option value="越野跑鞋">越野跑鞋</option><option value="登山健走鞋">登山健走鞋</option><option value="訓練鞋">訓練鞋</option><option value="路跑鞋">路跑鞋</option><option value="球鞋">球鞋</option></select><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option><option value="Gemini">Gemini</option></select><select id="brand"><option value="">全部品牌</option></select><input id="q" type="search" placeholder="搜尋鞋名／型號／看點"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
-let days=[];
+const PAGE_SIZE=7;let days=[];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let startIdx=0,shown=PAGE_SIZE;
+function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}${d===today?'<span class="today">今日</span>':''}</div>`}
+function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
+function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
+function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
+function bindJump(){const j=document.getElementById('jump');j.onchange=()=>{if(!j.value){startIdx=0;shown=PAGE_SIZE;render();return}
+const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE_SIZE;render()}}
+
 const TYPES=['越野跑鞋','登山健走鞋','訓練鞋','路跑鞋'];
 const TYPE_ALIAS={'越野跑':'越野跑鞋','越野':'越野跑鞋','登山健走':'登山健走鞋','登山':'登山健走鞋','健走':'登山健走鞋','訓練':'訓練鞋','路跑':'路跑鞋'};
 function parseType(x){const m=String(x.note??'').match(/^\s*・?\s*(越野跑鞋|登山健走鞋|訓練鞋|路跑鞋|球鞋|越野跑|登山健走|訓練|路跑|登山|健走|越野)\s*[｜|]\s*/);
 if(!m)return{type:'',note:String(x.note??'')};
 return{type:TYPE_ALIAS[m[1]]||m[1],note:String(x.note).slice(m[0].length)}}
+function noteHtml(note){const lines=String(note).split('\n').map(s=>s.trim()).filter(Boolean);
+const bl=lines.filter(l=>l.startsWith('・')).map(l=>l.slice(1).trim());
+const pl=lines.filter(l=>!l.startsWith('・'));
+return (pl.length?`<p>${esc(pl.join(' '))}</p>`:'')+(bl.length?`<ul class="item-list">${bl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:'')}
 function card(x){const pt=parseType(x);
 const meta=[pt.type,x.brand,x.code,x.release].filter(Boolean).join('・');
-return `<article class="sn-item${x.img?'':' noimg'}">${x.img?`<img class="sn-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="sn-body">
-<div class="sn-title">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div>
-${meta?`<div class="sn-meta">${esc(meta)}</div>`:''}
-${pt.note?`<p class="sn-note">${esc(pt.note)}</p>`:''}
-<div class="sn-foot"><span class="sn-price">${esc(x.price||'未公布')}</span><span>來源：${esc(x.source)}${x._srcs?'・'+esc(x._srcs.join('＋')):''}</span></div>
-</div></article>`}
+return `<article class="item">${x.img?`<img class="item-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}
+<div class="item-title">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div>
+${meta?`<div class="item-meta">${esc(meta)}</div>`:''}
+${pt.note?`<div class="item-body">${noteHtml(pt.note)}</div>`:''}
+<div class="item-foot"><span class="item-price">${esc(x.price||'未公布')}</span><span>來源：${esc(x.source)}${x._srcs?'・'+esc(x._srcs.join('＋')):''}</span></div>
+</article>`}
 function dayGrid(sn,hk){const order=t=>{const i=TYPES.indexOf(parseType(t).type);return i<0?TYPES.length:i};
 const list=[...sn,...[...hk].sort((a,b)=>order(a)-order(b))];
 return list.length?list.map(card).join(''):''}
@@ -29,12 +41,12 @@ const sv=document.getElementById('srcsel').value,tv=document.getElementById('typ
 const f=(x,defType)=>{const t=parseType(x).type||defType;
 return(!tv||t===tv)&&(!sv||(x._srcs||[]).includes(sv))&&(!b||x.brand===b)&&(!q||(x.name+' '+x.code+' '+x.note+' '+x.brand+' '+t).toLowerCase().includes(q))};
 const filtering=b||q||sv||tv;let html='';
-for(const d of days){const sn=(d.sneakers||[]).filter(x=>f(x,'球鞋')),hk=(d.hiking||[]).filter(x=>f(x,''));
+for(const d of pageSlice(days,filtering)){const sn=(d.sneakers||[]).filter(x=>f(x,'球鞋')),hk=(d.hiking||[]).filter(x=>f(x,''));
 if(filtering&&!sn.length&&!hk.length)continue;
 const grid=dayGrid(sn,hk);
 const notes=filtering?'':((!sn.length&&d.sneakersNote)?`<p class="note">${esc(d.sneakersNote)}</p>`:'')+((!hk.length&&d.hikingNote)?`<p class="note">${esc(d.hikingNote)}</p>`:'');
 const today=new Date().toLocaleDateString('en-CA');html+=`<section class="day"><div class="day-head">${esc(d.date)}${d.date===today?'<span class="today">今日</span>':''}</div>`+grid+notes+'</section>'}
-document.getElementById('app').innerHTML=html||'<p class="empty">沒有符合的鞋</p>'}
+document.getElementById('app').innerHTML=(html||'<p class="empty">沒有符合的鞋</p>')+moreBtn(days,filtering);bindMore()}
 const TOPICS=[['sneakers','Muse'],['sneakers-muse','Muse'],['sneakers-duet','Duet'],['sneakers-gemini','Gemini']];
 const norm=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const score=x=>(x.img?4:0)+(x.price?2:0)+(x.code?1:0);
@@ -60,7 +72,7 @@ days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 const counts={};days.forEach(d=>[...(d.sneakers||[]),...(d.hiking||[])].forEach(x=>counts[x.brand]=(counts[x.brand]||0)+1));
 const sel=document.getElementById('brand');
 Object.keys(counts).sort().forEach(b=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${counts[b]}）`;sel.appendChild(o)});
-document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 17:30 更新`:'每天 17:30 更新';sel.onchange=render;document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;document.getElementById('typesel').onchange=render;render();
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 17:30 更新`:'每天 17:30 更新';sel.onchange=render;document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;document.getElementById('typesel').onchange=render;bindJump();render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
 </script><script>
