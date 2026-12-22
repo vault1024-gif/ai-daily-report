@@ -23,7 +23,8 @@
     function renderReport(data) {
       const app = document.getElementById('app');
       const updatedEl = document.getElementById('updated-at');
-      updatedEl.textContent = `目前顯示：${data.date || '未標示'}（共 ${reports.length} 份存檔）`;
+      const today=new Date().toLocaleDateString('en-CA');
+      updatedEl.innerHTML = `目前顯示：${data.date || '未標示'}${data.date===today?'<span class="today">今日</span>':''}（共 ${reports.length} 份存檔）`;
 
       const radarHtml = (data.radar || []).map(item => `
         <div class="radar-item">
@@ -53,10 +54,10 @@
       `).join('');
 
       app.innerHTML = `
-        <section class="sec-radar"><h2>🚨 過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p>今日無資料</p>'}</div></section>
-        <section><h2>🌍 全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
-        <section><h2>🛠️ 社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
-        <section><h2>🎬 精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
+        <section class="sec-radar"><h2>過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p>今日無資料</p>'}</div></section>
+        <section class="sec-list"><h2>全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
+        <section class="sec-list"><h2>社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
+        <section class="sec-list"><h2>精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
       `;
     }
 
