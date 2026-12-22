@@ -27,13 +27,17 @@ function videoItem(v){return `<article class="item"><div class="item-title"><a h
 +metaLine([v.channel&&v.channel!=='未知'?v.channel:'',v.published?'上架 '+v.published:''])
 +(v.summary?`<div class="item-body"><p class="item-summary">${esc(v.summary)}</p></div>`:'')
 +'</article>'}
+const BG=[['history','歷史'],['culture','文化'],['news','新聞'],['trivia','冷知識'],['festival','節慶']];
+function bgHtml(p){const b=p.background||{};const rows=BG.filter(([k])=>b[k]);if(!rows.length)return'';
+return `<section><div class="it-sub">背景</div><article class="item">${rows.map(([k,label])=>`<div class="it-bg"><div class="it-bg-label">${label}</div><p class="item-summary">${esc(b[k])}</p></div>`).join('')}</article></section>`}
 function match(q,texts){return !q||texts.join(' ').toLowerCase().includes(q)}
 function dayHtml(d,q,open){
 const p=(d.places||[]).find(x=>x&&x.place===place);
 if(!p)return'';
 const blogs=(p.blogs||[]).filter(b=>b&&(b.title||b.url)&&match(q,[b.title,b.author,b.updated,...(b.pitfalls||[])]));
 const videos=(p.videos||[]).filter(v=>v&&(v.title||v.url)&&match(q,[v.title,v.channel,v.published,v.summary]));
-if(q&&!blogs.length&&!videos.length)return'';
+const bg=p.background||{};const bgMatch=match(q,Object.values(bg));
+if(q&&!blogs.length&&!videos.length&&!bgMatch)return'';
 const body=`<div class="it-cols">`
 +`<section><div class="it-sub">遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
 +`<section><div class="it-sub">影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
