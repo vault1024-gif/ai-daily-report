@@ -19,23 +19,23 @@
 }
 /* ===== 主題色票：深色 ===== */
 :root[data-theme="dark"]{
-  --bg:#0a0a14;--card:#12121e;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
-  --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
-  --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ffffff;
+  --bg:#0a0f1a;--card:#111a2a;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
+  --border:rgba(120,160,220,.14);--border-strong:rgba(120,160,220,.24);
+  --accent:#2f6fed;--accent-soft:#14233d;--on-accent:#ffffff;
   --link:#38bdf8;--link-hover:#7dd3fc;--hot:#ffffff;--err:#d98a8a;
-  --control:#12121e;--badge-bg:rgba(140,150,200,.08);
+  --control:#111a2a;--badge-bg:rgba(120,160,220,.08);
   --radius:8px;--radius-s:6px;--radius-pill:8px;
-  --skel:rgba(140,150,200,.10);--skel-hi:rgba(140,150,200,.20);--scroll:rgba(140,150,200,.35);color-scheme:dark;
+  --skel:rgba(120,160,220,.10);--skel-hi:rgba(120,160,220,.20);--scroll:rgba(120,160,220,.35);color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0a0a14;--card:#12121e;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
-    --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
-    --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ffffff;
+    --bg:#0a0f1a;--card:#111a2a;--text:#ffffff;--heading:#ffffff;--muted:#b5b5b5;
+    --border:rgba(120,160,220,.14);--border-strong:rgba(120,160,220,.24);
+    --accent:#2f6fed;--accent-soft:#14233d;--on-accent:#ffffff;
     --link:#38bdf8;--link-hover:#7dd3fc;--hot:#ffffff;--err:#d98a8a;
-    --control:#12121e;--badge-bg:rgba(140,150,200,.08);
+    --control:#111a2a;--badge-bg:rgba(120,160,220,.08);
     --radius:8px;--radius-s:6px;--radius-pill:8px;
-    --skel:rgba(140,150,200,.10);--skel-hi:rgba(140,150,200,.20);--scroll:rgba(140,150,200,.35);color-scheme:dark;
+    --skel:rgba(120,160,220,.10);--skel-hi:rgba(120,160,220,.20);--scroll:rgba(120,160,220,.35);color-scheme:dark;
   }
 }
 *{box-sizing:border-box}
