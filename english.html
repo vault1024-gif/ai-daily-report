@@ -20,7 +20,7 @@ const hay=[d.title,d.topic,d.channel,...phrases.map(p=>p.phrase+' '+p.example+' 
 if(q&&!hay.includes(q))return'';
 const today=new Date().toLocaleDateString('en-CA');
 const dh=esc(d.date)+'・06:45 更新'+(d.date===today?'<span class="today">今日</span>':'');
-return `<section><div class="day-head">${dh}</div><article class="item">`
+return `<section class="day"><div class="day-head">${dh}</div><article class="item">`
 +`<div class="item-title"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>`
 +metaLine([d.topic,d.channel,d.duration?'片長 '+d.duration:'',d.segment?'片段 '+d.segment:''])
 +(phrases.length?`<div class="item-body"><ul class="item-list">${phrases.map(p=>`<li>${esc(p.phrase)} — ${esc(p.meaning)}<br>${esc(p.example)}</li>`).join('')}</ul></div>`:'')
