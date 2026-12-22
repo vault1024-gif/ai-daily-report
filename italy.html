@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>義大利自由行攻略</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body class="page-italy"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html" class="on">義大利</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-<header><div class="eyebrow">Italy Guide</div><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 06:30 更新</div></header>
+<header><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 06:30 更新</div></header>
 <div class="bar"><div class="it-places" id="places"></div><input id="q" type="search" placeholder="搜尋標題／作者／頻道"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
@@ -13,11 +13,11 @@ function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div cla
 function blogItem(b){const pits=(b.pitfalls||[]).filter(Boolean);
 return `<article class="it-item"><div class="it-title"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a></div>`
 +metaLine([b.author,b.updated?'更新 '+b.updated:''])
-+(pits.length?`<div class="it-fold"><div class="it-fold-title">避坑重點</div><ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`:'')
++(pits.length?`<div class="it-fold"><ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`:'')
 +'</article>'}
 function videoItem(v){return `<article class="it-item"><div class="it-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></div>`
 +metaLine([v.channel&&v.channel!=='未知'?v.channel:'',v.published?'上架 '+v.published:''])
-+(v.summary?`<div class="it-fold"><div class="it-fold-title">重點摘要</div><p class="it-summary">${esc(v.summary)}</p></div>`:'')
++(v.summary?`<div class="it-fold"><p class="it-summary">${esc(v.summary)}</p></div>`:'')
 +'</article>'}
 function match(q,texts){return !q||texts.join(' ').toLowerCase().includes(q)}
 function dayHtml(d,q,open){
@@ -27,8 +27,8 @@ const blogs=(p.blogs||[]).filter(b=>b&&(b.title||b.url)&&match(q,[b.title,b.auth
 const videos=(p.videos||[]).filter(v=>v&&(v.title||v.url)&&match(q,[v.title,v.channel,v.published,v.summary]));
 if(q&&!blogs.length&&!videos.length)return'';
 const body=`<div class="it-cols">`
-+`<section><div class="eyebrow">Blogs</div><div class="it-sub">部落客遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
-+`<section><div class="eyebrow">Videos</div><div class="it-sub">YouTube 影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
++`<section><div class="it-sub">遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
++`<section><div class="it-sub">影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
 +'</div>'+(p.note&&!q?`<p class="note">${esc(p.note)}</p>`:'');
 const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+(d.date===today?'<span class="today">今日</span>':'');
 return open?`<section class="it-day"><div class="day-head">${dh}</div>${body}</section>`
