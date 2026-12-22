@@ -93,12 +93,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   margin-left:var(--sp-2);vertical-align:middle}
 /* ===== 球鞋頁（清單式，同義大利條目） ===== */
 .day{margin-top:var(--sp-7)}.day:first-child{margin-top:0}
-.sn-item{display:grid;grid-template-columns:300px 1fr;gap:var(--sp-5);align-items:start;
-  padding:var(--sp-5) 0;border-bottom:var(--bw) solid var(--border)}
+.sn-item{padding:var(--sp-5) 0;border-bottom:var(--bw) solid var(--border)}
 .sn-item:last-child{border-bottom:none}
-.sn-item.noimg{grid-template-columns:1fr}
-.sn-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:var(--radius);
-  animation:fade-in var(--dur-theme) ease}
+.sn-img{width:100%;max-width:720px;aspect-ratio:16/9;object-fit:cover;display:block;
+  border-radius:var(--radius);margin-bottom:var(--sp-4);animation:fade-in var(--dur-theme) ease}
 .sn-title{font-size:var(--fs-item);font-weight:var(--fw-bold);line-height:var(--lh-item);color:var(--heading)}
 .sn-title a{color:var(--heading);text-decoration:none}
 .sn-title a:hover{color:var(--link);text-decoration:underline}
@@ -107,9 +105,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .sn-foot{display:flex;flex-wrap:wrap;gap:var(--sp-2) var(--sp-4);align-items:baseline;
   color:var(--muted);font-size:var(--fs-meta);margin-top:var(--sp-4)}
 .sn-price{font-variant-numeric:tabular-nums;color:var(--heading);font-size:var(--fs-sub);font-weight:var(--fw-bold)}
-@media (max-width:640px){
-  .sn-item{grid-template-columns:1fr;gap:var(--sp-3)}
-}
 /* ===== AI 早報頁 ===== */
 body.page-ai #app{display:grid;grid-template-columns:1fr;gap:var(--sp-6) var(--sp-7);align-items:start}
 @media (min-width:900px){
