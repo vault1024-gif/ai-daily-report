@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>英文聽力</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI</a><a href="./english.html" class="on">英文</a><a href="./italy.html">義大利</a><a href="./sneakers.html">球鞋</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-<header><h1>英文聽力</h1><div class="meta" id="meta">每天 06:45 更新</div></header>
+<header><h1>英文聽力</h1></header>
 <div class="bar"><input id="jump" type="date" aria-label="跳到日期"><input id="q" type="search" placeholder="搜尋主題／片語／頻道"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
@@ -20,7 +20,7 @@ const phrases=d.phrases||[],lines=d.keyLines||[];
 const hay=[d.title,d.topic,d.channel,...phrases.map(p=>p.phrase+' '+p.example+' '+p.meaning),...lines].join(' ').toLowerCase();
 if(q&&!hay.includes(q))return'';
 const today=new Date().toLocaleDateString('en-CA');
-const dh=esc(d.date)+(d.date===today?'<span class="today">今日</span>':'');
+const dh=esc(d.date)+'・06:45 更新'+(d.date===today?'<span class="today">今日</span>':'');
 return `<section><div class="day-head">${dh}</div><article class="item">`
 +`<div class="item-title"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>`
 +metaLine([d.topic,d.channel,d.duration?'片長 '+d.duration:'',d.segment?'片段 '+d.segment:'',d.level])
@@ -40,7 +40,7 @@ if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
 const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-document.getElementById('meta').textContent=days.length?`最新 ${days[0].date}・每天 06:45 更新`:'每天 06:45 更新';
+
 document.getElementById('q').oninput=render;bindJump();render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
