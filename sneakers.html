@@ -13,23 +13,17 @@ const TYPE_ALIAS={'越野跑':'越野跑鞋','越野':'越野跑鞋','登山健�
 function parseType(x){const m=String(x.note??'').match(/^\s*(越野跑鞋|登山健走鞋|訓練鞋|路跑鞋|球鞋|越野跑|登山健走|訓練|路跑|登山|健走|越野)\s*[｜|]\s*/);
 if(!m)return{type:'',note:String(x.note??'')};
 return{type:TYPE_ALIAS[m[1]]||m[1],note:String(x.note).slice(m[0].length)}}
-function relShort(s){s=String(s??'').trim();if(!s)return'';
-const m=s.match(/(\d{4})[/-](\d{1,2})[/-](\d{1,2})/);
-if(m)return (s.includes('已上市')?'已上市・':'')+m[2]+'/'+m[3];
-const m2=s.match(/(\d{1,2})\/(\d{1,2})/);
-if(m2)return (s.includes('已上市')?'已上市・':'')+m2[1]+'/'+m2[2];
-return s.length>14?s.slice(0,14)+'…':s}
-function card(x){const pt=parseType(x);const rel=relShort(x.release);
-const meta=[pt.type,x.brand].filter(Boolean).join('・');
-return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
-<div class="card-head">${meta?`<div class="card-meta">${esc(meta)}${x.code?'・'+esc(x.code):''}</div>`:''}<div class="name">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div></div>
-<div class="card-text"><div class="desc">${esc(pt.note)}</div></div>
-<div class="card-foot"><div class="foot-row"><span class="price">${esc(x.price||'未公布')}</span>${rel?`<span class="release">${esc(rel)}</span>`:''}</div>
-<div class="src">來源：${esc(x.source)}${x._srcs?'・'+esc(x._srcs.join('＋')):''}</div></div>
+function card(x){const pt=parseType(x);
+const meta=[pt.type,x.brand,x.code,x.release].filter(Boolean).join('・');
+return `<article class="sn-item${x.img?'':' noimg'}">${x.img?`<img class="sn-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="sn-body">
+<div class="sn-title">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div>
+${meta?`<div class="sn-meta">${esc(meta)}</div>`:''}
+${pt.note?`<p class="sn-note">${esc(pt.note)}</p>`:''}
+<div class="sn-foot"><span class="sn-price">${esc(x.price||'未公布')}</span><span>來源：${esc(x.source)}${x._srcs?'・'+esc(x._srcs.join('＋')):''}</span></div>
 </div></article>`}
 function dayGrid(sn,hk){const order=t=>{const i=TYPES.indexOf(parseType(t).type);return i<0?TYPES.length:i};
 const list=[...sn,...[...hk].sort((a,b)=>order(a)-order(b))];
-return list.length?'<div class="grid">'+list.map(card).join('')+'</div>':''}
+return list.length?list.map(card).join(''):''}
 function render(){const b=document.getElementById('brand').value,q=document.getElementById('q').value.trim().toLowerCase();
 const sv=document.getElementById('srcsel').value,tv=document.getElementById('typesel').value;
 const f=(x,defType)=>{const t=parseType(x).type||defType;
