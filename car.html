@@ -19,7 +19,7 @@ const items=d.items||[];
 const hay=[d.note,...items.map(i=>[i.title,i.category,i.source,i.summary,i.why].join(' '))].join(' ').toLowerCase();
 if(q&&!hay.includes(q))return'';
 const today=new Date().toLocaleDateString('en-CA');
-const dh=esc(d.date)+'・07:15 更新'+(d.date===today?'<span class="today">今日</span>':'');
+const dh=esc(d.date)+'・16:00 更新'+(d.date===today?'<span class="today">今日</span>':'');
 let h=`<section class="day"><div class="day-head">${dh}</div>`;
 if(!items.length)h+=`<article class="item"><div class="item-body">${esc(d.note||'今日無重大新車消息')}</div></article>`;
 h+=items.map(i=>`<article class="item">`
