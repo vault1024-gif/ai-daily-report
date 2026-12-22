@@ -7,13 +7,13 @@
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="page-ai">
-  <div class="container">
+  <div class="wrap">
     <nav class="tabs"><a href="./index.html" class="on">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html">義大利</a></nav>
     <header>
       <h1>每日 AI 趨勢與影片早報</h1>
-      <div class="meta" id="updated-at">載入資料中...</div>
+      <div class="meta" id="updated-at">每天 06:00 更新</div>
     </header>
-    <div class="bar"><select id="date-selector" aria-label="選擇早報日期" style="display: none;"></select></div>
+    <div class="bar"><select id="date-selector" aria-label="選擇早報日期"></select></div>
     <main id="app"></main>
   </div>
 
@@ -24,7 +24,7 @@
       const app = document.getElementById('app');
       const updatedEl = document.getElementById('updated-at');
       const today=new Date().toLocaleDateString('en-CA');
-      updatedEl.innerHTML = `目前顯示：${data.date || '未標示'}${data.date===today?'<span class="today">今日</span>':''}（共 ${reports.length} 份存檔）`;
+      updatedEl.textContent = `共 ${reports.length} 天・最新 ${reports[0].date}・每天 06:00 更新`;
 
       const radarHtml = (data.radar || []).map(item => `
         <div class="radar-item">
@@ -48,12 +48,12 @@
       const videosHtml = (data.videos || []).map(v => `
         <li>
           <a href="${v.url}" target="_blank" rel="noopener">${v.title}</a>
-          <div class="meta">${v.channel} ｜ ${v.duration} ｜ ${v.publishDate} ｜ 對應：${v.keyword}</div>
+          <div class="meta">${v.channel}・${v.duration}・${v.publishDate}・對應：${v.keyword}</div>
           <div>${v.summary}</div>
         </li>
       `).join('');
 
-      app.innerHTML = `
+      app.innerHTML = `<div class="day-head">${data.date || ''}${data.date===today?'<span class="today">今日</span>':''}</div>
         <section class="sec-radar"><h2>過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p>今日無資料</p>'}</div></section>
         <section class="sec-list"><h2>全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
         <section class="sec-list"><h2>社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
@@ -88,7 +88,7 @@
         renderReport(reports[0]);
       } catch (err) {
         updatedEl.textContent = '載入失敗';
-        document.getElementById('app').innerHTML = `<div class="error">無法讀取資料：${err.message}</div>`;
+        document.getElementById('app').innerHTML = `<div class="err">無法讀取資料：${err.message}</div>`;
       }
     }
 
