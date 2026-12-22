@@ -37,9 +37,9 @@ if(q&&!blogs.length&&!videos.length)return'';
 const body=`<div class="it-cols">`
 +`<section><div class="it-sub">遊記</div>${blogs.length?blogs.map(blogItem).join(''):'<p class="note">無</p>'}</section>`
 +`<section><div class="it-sub">影片</div>${videos.length?videos.map(videoItem).join(''):'<p class="note">無</p>'}</section>`
-+'</div>'+(p.note&&!q?`<p class="note">${esc(p.note)}</p>`:'');
++'</div>';
 const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+'・06:30 更新'+(d.date===today?'<span class="today">今日</span>':'');
-return `<section class="it-day"><div class="day-head">${dh}</div>${body}</section>`}
+return `<section class="day it-day"><div class="day-head">${dh}</div>${body}</section>`}
 function render(){
 document.getElementById('places').innerHTML=PLACES.map(p=>`<button type="button" class="it-place${p===place?' on':''}" data-p="${p}">${p}</button>`).join('');
 document.querySelectorAll('.it-place').forEach(btn=>btn.onclick=()=>{place=btn.dataset.p;render()});
