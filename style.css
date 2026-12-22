@@ -107,7 +107,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 /* 鞋卡三區：標題／內文／文末資訊 */
 .card-text{flex-grow:1;margin-top:var(--sp-4)}
 .desc{color:var(--text);font-size:var(--fs-sub);line-height:var(--lh-body);
-  min-height:calc(var(--fs-sub)*var(--lh-body)*2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  min-height:calc(var(--fs-sub)*var(--lh-body)*2)}
 .card-foot{margin-top:var(--sp-4);padding-top:var(--sp-3);border-top:var(--bw) solid var(--border)}
 .foot-row{display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3)}
 .price{font-variant-numeric:tabular-nums;color:var(--heading);font-size:var(--fs-sub);font-weight:var(--fw-bold);line-height:var(--lh-meta);letter-spacing:0;white-space:nowrap}
@@ -169,8 +169,6 @@ body.page-italy .it-summary{font-size:var(--fs-body);margin:var(--sp-2) 0 0}
 
 
 /* ===== Eyebrow 小標籤 ===== */
-.eyebrow{font-family:var(--font-mono);font-size:var(--fs-eyebrow);font-weight:var(--fw-bold);
-  letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--muted);margin:0 0 var(--sp-2)}
 /* ===== 動效 ===== */
 @keyframes fade-in{from{opacity:0}to{opacity:1}}
 @keyframes rise-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
