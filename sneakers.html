@@ -10,7 +10,7 @@ let days=[];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const TYPES=['越野跑鞋','登山健走鞋','訓練鞋','路跑鞋'];
 const TYPE_ALIAS={'越野跑':'越野跑鞋','越野':'越野跑鞋','登山健走':'登山健走鞋','登山':'登山健走鞋','健走':'登山健走鞋','訓練':'訓練鞋','路跑':'路跑鞋'};
-function parseType(x){const m=String(x.note??'').match(/^\s*(越野跑鞋|登山健走鞋|訓練鞋|路跑鞋|球鞋|越野跑|登山健走|訓練|路跑|登山|健走|越野)\s*[｜|]\s*/);
+function parseType(x){const m=String(x.note??'').match(/^\s*・?\s*(越野跑鞋|登山健走鞋|訓練鞋|路跑鞋|球鞋|越野跑|登山健走|訓練|路跑|登山|健走|越野)\s*[｜|]\s*/);
 if(!m)return{type:'',note:String(x.note??'')};
 return{type:TYPE_ALIAS[m[1]]||m[1],note:String(x.note).slice(m[0].length)}}
 function card(x){const pt=parseType(x);
