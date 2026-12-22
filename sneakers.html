@@ -26,9 +26,9 @@ const pl=lines.filter(l=>!l.startsWith('・'));
 return (pl.length?`<p>${esc(pl.join(' '))}</p>`:'')+(bl.length?`<ul class="item-list">${bl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:'')}
 function card(x){const pt=parseType(x);
 const meta=[pt.type,x.brand,x.code,x.release].filter(Boolean).join('・');
-return `<article class="item">${x.img?`<img class="item-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}
-<div class="item-title">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div>
+return `<article class="item"><div class="item-title">${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}</div>
 ${meta?`<div class="item-meta">${esc(meta)}</div>`:''}
+${x.img?(x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener"><img class="item-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy"></a>`:`<img class="item-img" src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`):''}
 ${pt.note?`<div class="item-body">${noteHtml(pt.note)}</div>`:''}
 <div class="item-foot"><span class="item-price">${esc(x.price||'未公布')}</span><span>來源：${esc(x.source)}${x._srcs?'・'+esc(x._srcs.join('＋')):''}</span></div>
 </article>`}
