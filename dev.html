@@ -36,7 +36,7 @@ if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
 const filtering=!!q;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q)).join('');
 app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
 async function load(){try{
-const r=await fetch('/api/entries?topic=dev');
+const r=await fetch('/data/dev.json');
 if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
 const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
