@@ -20,7 +20,7 @@ const hay=[d.note,...items.map(i=>[i.title,i.category,i.source,i.summary,i.why].
 if(q&&!hay.includes(q))return'';
 const today=new Date().toLocaleDateString('en-CA');
 const dh=esc(d.date)+'・07:00 更新'+(d.date===today?'<span class="today">今日</span>':'');
-let h=`<section><div class="day-head">${dh}</div>`;
+let h=`<section class="day"><div class="day-head">${dh}</div>`;
 if(!items.length)h+=`<article class="item"><div class="item-body">${esc(d.note||'今日無重大消息')}</div></article>`;
 h+=items.map(i=>`<article class="item">`
 +`<div class="item-title"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`
