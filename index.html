@@ -19,6 +19,7 @@ const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE
 
 function item(title,url,meta,body,cls){return `<article class="item${cls?' '+cls:''}"><div class="item-title">${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>`:esc(title)}</div>`
 +(meta?`<div class="item-meta">${esc(meta)}</div>`:'')+(body?`<div class="item-body">${body}</div>`:'')+'</article>'}
+function numItem(n,title,url,meta,desc){return `<li class="num-item"><span class="num">${n}.</span><div class="num-main"><span class="num-title">${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(title)}</a>`:esc(title)}</span>`+(meta?` <span class="num-meta">${esc(meta)}</span>`:'')+(desc?`<div class="num-desc">${esc(desc)}</div>`:'')+'</div></li>'}
 function bullets(lines){const ls=lines.filter(Boolean);return ls.length?`<ul class="item-list">${ls.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}
 function dayHtml(d,q){
 const m=t=>!q||String(t??'').toLowerCase().includes(q);
@@ -29,8 +30,8 @@ const vid=(d.videos||[]).filter(x=>m(x.title+' '+x.channel+' '+x.keyword+' '+x.s
 if(q&&!radar.length&&!kw.length&&!com.length&&!vid.length)return'';
 let h=`<section class="day">${dayHead(d.date)}`;
 if(radar.length)h+=`<h2 class="sec-title">過去 48 小時爆紅／重磅新發布雷達</h2>`+radar.map(x=>item(x.title,'','',bullets([x.what,x.why,x.availability]),'item-radar')).join('');
-if(kw.length)h+=`<h2 class="sec-title">全球 AI 10 大熱門關鍵字</h2>`+kw.map(x=>item(x.keyword,x.url,'',esc(x.summary))).join('');
-if(com.length)h+=`<h2 class="sec-title">社群實測／開源與玩家圈熱議</h2>`+com.map(x=>item(x.title,x.url,x.source,esc(x.summary))).join('');
+if(kw.length)h+=`<h2 class="sec-title">全球 AI 10 大熱門關鍵字</h2><ol class="num-list">`+kw.map((x,i)=>numItem(i+1,x.keyword,x.url,'',x.summary)).join('')+'</ol>';
+if(com.length)h+=`<h2 class="sec-title">社群實測／開源與玩家圈熱議</h2><ol class="num-list">`+com.map((x,i)=>numItem(i+1,x.title,x.url,x.source,x.summary)).join('')+'</ol>';
 if(vid.length)h+=`<h2 class="sec-title">精選台灣創作者影片</h2>`+vid.map(x=>item(x.title,x.url,[x.channel,x.duration,x.publishDate,x.keyword].filter(Boolean).join('・'),esc(x.summary))).join('');
 return h+'</section>'}
 function render(){const q=document.getElementById('q').value.trim().toLowerCase();const filtering=!!q;
