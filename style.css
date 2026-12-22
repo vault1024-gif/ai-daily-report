@@ -172,3 +172,6 @@ html{scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
 .num-title a:hover{color:var(--link);text-decoration:underline}
 .num-meta{color:var(--muted);font-size:var(--fs-meta)}
 .num-desc{font-size:var(--fs-body);line-height:var(--lh-body);margin-top:var(--sp-1)}
+
+.it-bg{margin:0 0 var(--sp-3)}
+.it-bg-label{font-size:var(--fs-meta);color:var(--muted);margin:0 0 var(--sp-1)}
