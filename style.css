@@ -148,6 +148,7 @@ body.page-italy .it-title a:hover{color:var(--link);text-decoration:underline}
 body.page-italy .it-meta{font-variant-numeric:tabular-nums;color:var(--muted);font-size:var(--fs-meta);margin-top:var(--sp-1)}
 body.page-italy .it-fold{margin-top:var(--sp-2)}
 body.page-italy .it-fold-title{color:var(--muted);font-size:var(--fs-sub);font-weight:var(--fw-bold);margin-top:var(--sp-2)}
+body.page-italy .it-basics{color:var(--muted);font-size:var(--fs-meta);margin-top:var(--sp-1)}
 body.page-italy .it-list{margin:var(--sp-2) 0 0;padding-left:var(--indent)}
 body.page-italy .it-list li{font-size:var(--fs-body);margin-bottom:var(--sp-1)}
 body.page-italy .it-summary{font-size:var(--fs-body);margin:var(--sp-2) 0 0}
