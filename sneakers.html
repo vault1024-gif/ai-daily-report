@@ -22,11 +22,10 @@ return s.length>14?s.slice(0,14)+'…':s}
 function card(x){const pt=parseType(x);const rel=relShort(x.release);
 const meta=[pt.type,x.brand].filter(Boolean).join('・');
 return `<article class="card">${x.img?`<img src="${esc(x.img)}" alt="${esc(x.name)}" loading="lazy">`:''}<div class="body">
-${meta?`<div class="card-meta">${esc(meta)}${x.code?'・'+esc(x.code):''}</div>`:''}
-<div class="name">${esc(x.name)}</div>
-<div class="price-row"><span class="price">${esc(x.price||'未公布')}</span>${rel?`<span class="release">${esc(rel)}</span>`:''}</div>
-<div class="desc">${esc(pt.note)}</div>
-<div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>${x._srcs?'・'+esc(x._srcs.join('＋')):''}</div>
+<div class="card-head">${meta?`<div class="card-meta">${esc(meta)}${x.code?'・'+esc(x.code):''}</div>`:''}<div class="name">${esc(x.name)}</div></div>
+<div class="card-text"><div class="desc">${esc(pt.note)}</div></div>
+<div class="card-foot"><div class="foot-row"><span class="price">${esc(x.price||'未公布')}</span>${rel?`<span class="release">${esc(rel)}</span>`:''}</div>
+<div class="src">來源：<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>${x._srcs?'・'+esc(x._srcs.join('＋')):''}</div></div>
 </div></article>`}
 function dayGrid(sn,hk){const order=t=>{const i=TYPES.indexOf(parseType(t).type);return i<0?TYPES.length:i};
 const list=[...sn,...[...hk].sort((a,b)=>order(a)-order(b))];
