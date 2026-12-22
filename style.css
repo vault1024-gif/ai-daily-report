@@ -1,31 +1,33 @@
 /* ===== 主題色票：淺色（預設） ===== */
 :root{
-  --bg:#f5f8fa;--card:#fcfdfe;--text:#17262f;--muted:#5c7182;
+  --bg:#f5f8fa;--card:#fcfdfe;--text:#17262f;--heading:#17262f;--muted:#5c7182;
   --border:rgba(23,38,47,.11);--border-strong:rgba(23,38,47,.22);
   --accent:#0087DC;--accent-soft:#e7f2fa;--on-accent:#ffffff;
   --link:#006cae;--hot:#cf5208;--err:#b3261e;
   --control:#fcfdfe;--badge-bg:rgba(23,38,47,.04);
-  --radius:12px;--radius-s:8px;
+  --radius:12px;--radius-s:8px;--radius-pill:999px;
   --fs-title:30px;--fs-section:20px;--fs-item:17px;--fs-body:16px;
   --fs-meta:13px;--fs-sub:15px;--fs-badge:12px;
   color-scheme:light;
 }
 /* ===== 主題色票：深色 ===== */
 :root[data-theme="dark"]{
-  --bg:#0d151d;--card:#16212c;--text:#e7eff6;--muted:#9db1c1;
-  --border:rgba(231,239,246,.13);--border-strong:rgba(231,239,246,.26);
-  --accent:#0f97e6;--accent-soft:#13324a;--on-accent:#ffffff;
-  --link:#63bbf3;--hot:#ffa25e;--err:#f2b8b5;
-  --control:#16212c;--badge-bg:rgba(231,239,246,.06);
+  --bg:#0a0a14;--card:#12121e;--text:#a7abc0;--heading:#d6d9e8;--muted:#767b96;
+  --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
+  --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ececf6;
+  --link:#8b93e8;--hot:#a8aee8;--err:#d98a8a;
+  --control:#12121e;--badge-bg:rgba(140,150,200,.08);
+  --radius:8px;--radius-s:6px;--radius-pill:8px;
   color-scheme:dark;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0d151d;--card:#16212c;--text:#e7eff6;--muted:#9db1c1;
-    --border:rgba(231,239,246,.13);--border-strong:rgba(231,239,246,.26);
-    --accent:#0f97e6;--accent-soft:#13324a;--on-accent:#ffffff;
-    --link:#63bbf3;--hot:#ffa25e;--err:#f2b8b5;
-    --control:#16212c;--badge-bg:rgba(231,239,246,.06);
+    --bg:#0a0a14;--card:#12121e;--text:#a7abc0;--heading:#d6d9e8;--muted:#767b96;
+    --border:rgba(140,150,200,.14);--border-strong:rgba(140,150,200,.24);
+    --accent:#554fd0;--accent-soft:#1a1a2c;--on-accent:#ececf6;
+    --link:#8b93e8;--hot:#a8aee8;--err:#d98a8a;
+    --control:#12121e;--badge-bg:rgba(140,150,200,.08);
+    --radius:8px;--radius-s:6px;--radius-pill:8px;
     color-scheme:dark;
   }
 }
@@ -39,21 +41,21 @@ body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans
 @media (max-width:640px){.wrap{padding:16px 12px 48px}:root{--fs-title:26px}}
 /* ===== Tab 列＋主題切換 ===== */
 .tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap;align-items:center}
-.tabs a{padding:8px 18px;border:1px solid var(--border);border-radius:999px;background:var(--card);
+.tabs a{padding:8px 18px;border:1px solid var(--border);border-radius:var(--radius-pill);background:var(--card);
   color:var(--muted);text-decoration:none;font-size:var(--fs-sub);font-weight:600;line-height:1.4;
   transition:border-color .15s ease,color .15s ease,background-color .15s ease}
-.tabs a:hover{color:var(--text);border-color:var(--border-strong)}
+.tabs a:hover{color:var(--heading);border-color:var(--border-strong)}
 .tabs a.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.theme-toggle{margin-left:auto;height:38px;padding:0 16px;border:1px solid var(--border);border-radius:999px;
+.theme-toggle{margin-left:auto;height:38px;padding:0 16px;border:1px solid var(--border);border-radius:var(--radius-pill);
   background:var(--card);color:var(--muted);font-family:inherit;font-size:var(--fs-meta);font-weight:600;
   cursor:pointer;transition:border-color .15s ease,color .15s ease}
-.theme-toggle:hover{color:var(--text);border-color:var(--border-strong)}
+.theme-toggle:hover{color:var(--heading);border-color:var(--border-strong)}
 /* ===== 標題與 meta ===== */
 header{margin-bottom:16px}
-header h1,h1{margin:0;font-size:var(--fs-title);font-weight:700;line-height:1.25;letter-spacing:.005em}
+header h1,h1{margin:0;color:var(--heading);font-size:var(--fs-title);font-weight:700;line-height:1.25;letter-spacing:.005em}
 .meta{color:var(--muted);font-size:var(--fs-meta);line-height:1.5;margin-top:4px}
-h2{font-size:var(--fs-section);font-weight:700;line-height:1.35;letter-spacing:.005em}
-h3{font-size:var(--fs-item);font-weight:700;line-height:1.45}
+h2{color:var(--heading);font-size:var(--fs-section);font-weight:700;line-height:1.35;letter-spacing:.005em}
+h3{color:var(--heading);font-size:var(--fs-item);font-weight:700;line-height:1.45}
 a{color:var(--link)}
 /* ===== 篩選列與控件 ===== */
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;
@@ -70,11 +72,11 @@ select:focus-visible,input[type=search]:focus-visible,
   outline:2px solid var(--accent);outline-offset:2px}
 /* ===== 共用元件 ===== */
 .day-head{color:var(--muted);font-size:var(--fs-meta);font-weight:700;letter-spacing:.04em;margin:0 0 12px}
-.today{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--accent);
+.today{display:inline-block;padding:1px 8px;border-radius:var(--radius-pill);background:var(--accent);
   color:var(--on-accent);font-size:var(--fs-meta);font-weight:700;margin-left:8px;vertical-align:middle}
 .note{color:var(--muted);margin:4px 0}
 .err{color:var(--err)}
-.badge,.tbadge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:999px;
+.badge,.tbadge{display:inline-block;padding:1px 8px;border:1px solid var(--border);border-radius:var(--radius-pill);
   background:var(--badge-bg);color:var(--muted);font-size:var(--fs-badge);font-weight:600;
   margin-left:8px;vertical-align:middle}
 /* ===== 球鞋頁 ===== */
@@ -88,9 +90,9 @@ select:focus-visible,input[type=search]:focus-visible,
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .body{padding:16px}
 .release{color:var(--muted);font-size:var(--fs-meta);font-weight:600}
-.price{font-size:26px;font-weight:800;line-height:1.3;letter-spacing:.01em}
+.price{color:var(--heading);font-size:26px;font-weight:800;line-height:1.3;letter-spacing:.01em}
 .brand{color:var(--muted);font-size:var(--fs-meta)}
-.name{font-size:var(--fs-item);font-weight:700;line-height:1.45;margin:4px 0}
+.name{color:var(--heading);font-size:var(--fs-item);font-weight:700;line-height:1.45;margin:4px 0}
 .src{font-size:var(--fs-meta);margin-top:8px}
 .src a{color:var(--link);text-decoration:none;font-weight:600}
 .src a:hover{text-decoration:underline}
@@ -120,9 +122,9 @@ body.page-ai .sec-list{border-top:1px solid var(--border-strong);padding-top:16p
 /* ===== 義大利頁 ===== */
 body.page-italy .it-places{display:flex;gap:8px;flex-wrap:wrap}
 body.page-italy .it-place{height:40px;padding:0 16px;font-size:var(--fs-sub);font-weight:600;font-family:inherit;
-  border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted);cursor:pointer;
+  border:1px solid var(--border);border-radius:var(--radius-pill);background:var(--card);color:var(--muted);cursor:pointer;
   transition:border-color .15s ease,color .15s ease,background-color .15s ease}
-body.page-italy .it-place:hover{color:var(--text);border-color:var(--border-strong)}
+body.page-italy .it-place:hover{color:var(--heading);border-color:var(--border-strong)}
 body.page-italy .it-place.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 body.page-italy .it-day{margin-top:8px}
 body.page-italy details.it-old{margin-top:24px;border-top:1px solid var(--border-strong);padding-top:16px}
@@ -137,7 +139,7 @@ body.page-italy .it-sub{color:var(--muted);font-weight:700;font-size:var(--fs-su
 body.page-italy .it-item{padding:16px 0;border-bottom:1px solid var(--border)}
 body.page-italy .it-item:last-child{border-bottom:none}
 body.page-italy .it-title{font-size:var(--fs-item);font-weight:700;line-height:1.45}
-body.page-italy .it-title a{color:var(--text);text-decoration:none}
+body.page-italy .it-title a{color:var(--heading);text-decoration:none}
 body.page-italy .it-title a:hover{color:var(--link);text-decoration:underline}
 body.page-italy .it-meta{color:var(--muted);font-size:var(--fs-meta);margin-top:4px}
 body.page-italy .it-fold{margin-top:8px}
