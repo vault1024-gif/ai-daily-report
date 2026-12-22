@@ -2,8 +2,8 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>義大利自由行攻略</title><link rel="stylesheet" href="/style.css"></head><body class="page-italy"><div class="wrap">
 <nav class="tabs"><a href="./index.html">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html" class="on">義大利</a></nav>
-<header><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 6:30 更新</div></header>
-<div class="bar it-bar"><div class="it-places" id="places"></div><input id="q" type="search" placeholder="搜尋標題／作者／頻道"></div>
+<header><h1>義大利自由行攻略</h1><div class="meta" id="meta">每天 06:30 更新</div></header>
+<div class="bar"><div class="it-places" id="places"></div><input id="q" type="search" placeholder="搜尋標題／作者／頻道"></div>
 <main id="app">載入中…</main></div>
 <script>
 let days=[],place='羅馬';
@@ -47,7 +47,7 @@ if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
 const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
-document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 6:30 更新`:'每天 6:30 更新';
+document.getElementById('meta').textContent=days.length?`共 ${days.length} 天・最新 ${days[0].date}・每天 06:30 更新`:'每天 06:30 更新';
 document.getElementById('q').oninput=render;render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
