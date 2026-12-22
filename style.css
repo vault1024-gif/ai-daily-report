@@ -76,10 +76,32 @@ h3{font-size:1.05rem;font-weight:700;line-height:1.4}
     }
 
 /* 義大利頁 */
-body.page-italy .it-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
-@media (min-width:900px){body.page-italy .it-grid{grid-template-columns:repeat(2,1fr)}}
-body.page-italy .it-link{color:var(--link);text-decoration:none;font-weight:700}
-body.page-italy .it-link:hover{text-decoration:underline}
-body.page-italy .it-list{margin:8px 0 0;padding-left:20px}
+body.page-italy .it-bar{gap:12px}
+body.page-italy .it-places{display:flex;gap:8px;flex-wrap:wrap}
+body.page-italy .it-place{height:40px;padding:0 16px;font-size:.95rem;font-weight:600;font-family:inherit;
+  border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted);cursor:pointer}
+body.page-italy .it-place.on{background:var(--accent);border-color:var(--accent);color:#fff}
+body.page-italy .it-day{margin-top:8px}
+body.page-italy .it-day h2{margin:0 0 6px;font-size:1rem;color:var(--muted);font-weight:700}
+body.page-italy details.it-old{margin-top:20px;border-top:2px solid var(--border);padding-top:12px}
+body.page-italy details.it-old>summary{cursor:pointer;font-size:1rem;color:var(--muted);font-weight:700;list-style:none}
+body.page-italy details.it-old>summary::-webkit-details-marker{display:none}
+body.page-italy details.it-old>summary::after{content:" ▸"}
+body.page-italy details.it-old[open]>summary::after{content:" ▾"}
+body.page-italy .it-cols{display:grid;grid-template-columns:1fr;gap:8px 40px;align-items:start}
+@media (min-width:900px){body.page-italy .it-cols{grid-template-columns:1fr 1fr}}
+body.page-italy .it-sub{color:var(--muted);font-weight:700;font-size:.95rem;margin:14px 0 2px}
+body.page-italy .it-item{padding:14px 0;border-bottom:1px solid var(--border)}
+body.page-italy .it-item:last-child{border-bottom:none}
+body.page-italy .it-title{font-size:1.05rem;font-weight:700;line-height:1.45}
+body.page-italy .it-title a{color:var(--text);text-decoration:none}
+body.page-italy .it-title a:hover{color:var(--link);text-decoration:underline}
+body.page-italy .it-meta{color:var(--muted);font-size:.9rem;margin-top:3px}
+body.page-italy .it-fold{margin-top:6px}
+body.page-italy .it-fold>summary{cursor:pointer;color:var(--link);font-size:.9rem;font-weight:600;list-style:none}
+body.page-italy .it-fold>summary::-webkit-details-marker{display:none}
+body.page-italy .it-fold>summary::after{content:" ▸"}
+body.page-italy .it-fold[open]>summary::after{content:" ▾"}
+body.page-italy .it-list{margin:8px 0 2px;padding-left:20px}
 body.page-italy .it-list li{margin-bottom:6px}
-body.page-italy .it-sub{color:var(--muted);font-weight:700;font-size:.95rem;line-height:1.4;margin:12px 0 8px}
+body.page-italy .it-summary{margin:8px 0 2px}
