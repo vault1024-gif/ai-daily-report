@@ -9,7 +9,7 @@
 <body class="page-ai">
   <div class="wrap">
     <nav class="tabs"><a href="./index.html" class="on">AI 早報</a><a href="./sneakers.html">球鞋</a><a href="./italy.html">義大利</a><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題">深色</button></nav>
-    <header><div class="eyebrow">AI Daily Briefing</div>
+    <header>
       <h1>每日 AI 趨勢與影片早報</h1>
       <div class="meta" id="updated-at">每天 06:00 更新</div>
     </header>
@@ -54,10 +54,10 @@
       `).join('');
 
       app.innerHTML = `<div class="day-head">${data.date || ''}${data.date===today?'<span class="today">今日</span>':''}</div>
-        <section class="sec-radar"><div class="eyebrow">Radar</div><h2>過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p class="empty">今日無資料</p>'}</div></section>
-        <section class="sec-list"><div class="eyebrow">Keywords</div><h2>全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
-        <section class="sec-list"><div class="eyebrow">Community</div><h2>社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
-        <section class="sec-list"><div class="eyebrow">Videos</div><h2>精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
+        <section class="sec-radar"><h2>過去 48 小時爆紅／重磅新發布雷達</h2><div class="radar-grid">${radarHtml || '<p class="empty">今日無資料</p>'}</div></section>
+        <section class="sec-list"><h2>全球 AI 10 大熱門關鍵字</h2><ol>${globalHtml}</ol></section>
+        <section class="sec-list"><h2>社群實測／開源與玩家圈熱議</h2><ul>${communityHtml}</ul></section>
+        <section class="sec-list"><h2>精選台灣創作者影片</h2><ol>${videosHtml}</ol></section>
       `;
     }
 
