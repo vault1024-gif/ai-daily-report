@@ -13,11 +13,11 @@ function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div cla
 function blogItem(b){const pits=(b.pitfalls||[]).filter(Boolean);
 return `<article class="it-item"><div class="it-title"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a></div>`
 +metaLine([b.author,b.updated?'更新 '+b.updated:''])
-+(pits.length?`<details class="it-fold"><summary>避坑重點</summary><ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>`:'')
++(pits.length?`<div class="it-fold"><div class="it-fold-title">避坑重點</div><ul class="it-list">${pits.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`:'')
 +'</article>'}
 function videoItem(v){return `<article class="it-item"><div class="it-title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></div>`
 +metaLine([v.channel&&v.channel!=='未知'?v.channel:'',v.published?'上架 '+v.published:''])
-+(v.summary?`<details class="it-fold"><summary>重點摘要</summary><p class="it-summary">${esc(v.summary)}</p></details>`:'')
++(v.summary?`<div class="it-fold"><div class="it-fold-title">重點摘要</div><p class="it-summary">${esc(v.summary)}</p></div>`:'')
 +'</article>'}
 function match(q,texts){return !q||texts.join(' ').toLowerCase().includes(q)}
 function dayHtml(d,q,open){
