@@ -117,15 +117,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
   border:var(--bw) solid var(--border);border-radius:var(--radius-pill);background:var(--control);color:var(--text);
   transition:border-color var(--dur) ease,color var(--dur) ease}
 .load-more:hover{border-color:var(--border-strong);color:var(--heading)}
-/* ===== 義大利頁（景點切換與雙欄，條目用共用 item） ===== */
+/* ===== 義大利頁（景點切換，單欄清單，條目用共用 item） ===== */
 body.page-italy .it-places{display:flex;gap:var(--sp-2);flex-wrap:wrap}
 body.page-italy .it-place{height:var(--control-h);padding:0 var(--sp-4);font-size:var(--fs-sub);font-weight:var(--fw-medium);font-family:inherit;
   border:var(--bw) solid var(--border);border-radius:var(--radius-pill);background:var(--card);color:var(--muted);cursor:pointer;
   transition:border-color var(--dur) ease,color var(--dur) ease,background-color var(--dur) ease}
 body.page-italy .it-place:hover{color:var(--heading);border-color:var(--border-strong)}
 body.page-italy .it-place.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-body.page-italy .it-cols{display:grid;grid-template-columns:1fr;gap:var(--sp-2) var(--sp-7);align-items:start}
-@media (min-width:900px){body.page-italy .it-cols{grid-template-columns:1fr 1fr}}
+body.page-italy .it-cols{display:block}
 body.page-italy .it-sub{color:var(--muted);font-weight:var(--fw-bold);font-size:var(--fs-sub);margin:var(--sp-4) 0 0}
 /* ===== Eyebrow 小標籤 ===== */
 /* ===== 動效 ===== */
@@ -161,3 +160,15 @@ html{scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
   body.page-italy .it-places{flex:1 1 100%}
   body.page-italy .it-place{flex:1 1 0;height:var(--control-h-m);padding:0 var(--sp-1);font-size:var(--fs-control-m);white-space:nowrap}
 }
+
+/* ===== 編號清單（關鍵字／社群） ===== */
+.num-list{list-style:none;margin:0;padding:0}
+.num-item{display:flex;gap:var(--sp-3);padding:var(--sp-3) 0;border-bottom:var(--bw) solid var(--border)}
+.num-item:last-child{border-bottom:none}
+.num{font-family:var(--font-mono);font-size:var(--fs-meta);color:var(--muted);min-width:2em;text-align:right;padding-top:var(--sp-1)}
+.num-main{flex:1}
+.num-title{font-size:var(--fs-item);font-weight:var(--fw-bold);line-height:var(--lh-item);color:var(--heading)}
+.num-title a{color:var(--heading);text-decoration:none}
+.num-title a:hover{color:var(--link);text-decoration:underline}
+.num-meta{color:var(--muted);font-size:var(--fs-meta)}
+.num-desc{font-size:var(--fs-body);line-height:var(--lh-body);margin-top:var(--sp-1)}
