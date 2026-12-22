@@ -27,7 +27,7 @@ h+=items.map(i=>`<article class="item">`
 +`<div class="item-title"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`
 +metaLine([i.category])
 +(i.img?(i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener"><img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy"></a>`:`<img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy">`):'')
-+(i.summary?`<div class="item-body">${esc(i.summary)}</div>`:'')
++(i.summary?`<div class="item-body">${esc(i.summary).replace(/\n/g,'<br>')}</div>`:'')
 +`<div class="item-foot">${i.why?esc(i.why)+'・':''}來源：${esc(i.source||'')}${i._srcs?'・'+esc(i._srcs.join('＋')):''}</div>`
 +'</article>').join('');
 return h+'</section>'}
