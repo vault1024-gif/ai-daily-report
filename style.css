@@ -104,12 +104,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .card-meta{color:var(--muted);font-size:var(--fs-badge);font-weight:var(--fw-medium);line-height:var(--lh-control);letter-spacing:var(--ls-wide)}
 .name{margin-top:var(--sp-2);color:var(--heading);font-size:var(--fs-item);font-weight:var(--fw-bold);line-height:var(--lh-tight);
   min-height:calc(var(--fs-item)*var(--lh-tight)*2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.desc{flex-grow:1;margin-top:var(--sp-4);color:var(--muted);font-size:var(--fs-sub);line-height:var(--lh-meta);
-  min-height:calc(var(--fs-sub)*var(--lh-meta)*2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.price-row{display:flex;align-items:baseline;gap:var(--sp-3);margin-top:var(--sp-2)}
-.price{font-variant-numeric:tabular-nums;color:var(--heading);font-size:var(--fs-price);font-weight:var(--fw-xbold);line-height:var(--lh-tight);letter-spacing:0;white-space:nowrap}
-.release{font-family:var(--font-mono);font-variant-numeric:tabular-nums;color:var(--muted);font-size:var(--fs-meta);font-weight:var(--fw-medium);line-height:var(--lh-meta);letter-spacing:0}
-.src{margin-top:var(--sp-4);color:var(--muted);font-size:var(--fs-badge);line-height:var(--lh-meta)}
+/* 鞋卡三區：標題／內文／文末資訊 */
+.card-text{flex-grow:1;margin-top:var(--sp-4)}
+.desc{color:var(--text);font-size:var(--fs-sub);line-height:var(--lh-body);
+  min-height:calc(var(--fs-sub)*var(--lh-body)*2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-foot{margin-top:var(--sp-4);padding-top:var(--sp-3);border-top:var(--bw) solid var(--border)}
+.foot-row{display:flex;align-items:baseline;justify-content:space-between;gap:var(--sp-3)}
+.price{font-variant-numeric:tabular-nums;color:var(--heading);font-size:var(--fs-sub);font-weight:var(--fw-bold);line-height:var(--lh-meta);letter-spacing:0;white-space:nowrap}
+.release{font-family:var(--font-mono);font-variant-numeric:tabular-nums;color:var(--muted);font-size:var(--fs-meta);font-weight:var(--fw-medium);line-height:var(--lh-meta);letter-spacing:0;white-space:nowrap}
+.src{margin-top:var(--sp-1);color:var(--muted);font-size:var(--fs-meta);line-height:var(--lh-meta)}
 .src a{color:var(--muted);text-decoration:underline;text-underline-offset:2px;font-weight:var(--fw-medium)}
 .src a:hover{color:var(--link)}
 /* ===== AI 早報頁 ===== */
