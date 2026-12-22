@@ -1,5 +1,150 @@
 [
   {
+    "date": "2026-12-23",
+    "radar": [
+      {
+        "title": "Kimi K3.2 Flash 上線：1M 上下文、看圖看影片，API 價先公布但還沒開",
+        "what": "Moonshot AI 12 月 22 日推出首款 Flash 模型 K3.2 Flash，主打速度與低成本，保留 1M token 上下文與圖片、影片輸入，已在 Kimi Work、Kimi Code、Kimi.ai 與 Kimi App 陸續上線",
+        "why": "日常寫程式、整理文件與平行子代理可用便宜快檔，難題再交給 K3.1 Pro；官方也提醒它愛過度解釋、Max 推理容易想太多，指定長度與格式會比較好用",
+        "availability": "台灣用戶可在 Kimi 網站、App、Work 與 Code 選用（推送最多約 12 小時）；API 與開放權重還沒開放，預定 API 價每百萬 token 輸入 0.30 美元、輸出 1.20 美元、快取輸入 0.006 美元，權重與授權待未來幾週公布"
+      },
+      {
+        "title": "Google Antigravity 出手機 App，免費版也能遠端派工給寫程式代理",
+        "what": "Google 12 月 21 日推出 Antigravity 原生 Android 與 iOS App，可在手機啟動雲端 Remote Agents、遙控桌面或 CLI 工作階段，看進度、審 diff 與核准操作",
+        "why": "電腦關著也能讓雲端代理繼續跑，手機變成派工與驗收的控制台；選 Remote 才在雲端執行，選本機則電腦關機就停",
+        "availability": "台灣可用：不在 EEA、英國、瑞士的排除名單，App Store 有台灣版；需 Android 14 或 iOS 26 以上，個人 Google 帳號免費方案即可，Gemini Enterprise 帳號不支援"
+      },
+      {
+        "title": "Mistral Voxtral 3.1 四款語音模型公開預覽，轉錄一小時約 0.21 美元起",
+        "what": "Mistral 12 月 21 日把 Voxtral 3.1 四款模型放上 API 與 AI Studio 公開預覽：兩款離線轉錄、一款即時串流轉錄、一款文字轉語音，價格與上一代相同",
+        "why": "離線轉錄支援 54 種語言並新增粵語與多語言候選指定，即時版延遲低於 500 毫秒；做會議紀錄、字幕與語音代理的成本很低",
+        "availability": "台灣開發者可透過 Mistral API 與 AI Studio 使用，屬 Public Preview、無正式版日期也無下載權重；Mini Transcribe 每分鐘 0.0035 美元、即時版 0.008 美元、TTS 每百萬字元 13 美元"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash",
+        "summary": "Moonshot 首款 Flash 快檔模型，1M 上下文看圖看影片，API 與權重待開放"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "summary": "Anthropic 新旗艦價格不變，預訓練研究等請求會被攔截或轉回舊模型"
+      },
+      {
+        "keyword": "Google Antigravity",
+        "url": "https://www.google.com/search?q=Google+Antigravity+mobile+app",
+        "summary": "原生手機 App 上線，免費版也能用手機派工與核准寫程式代理"
+      },
+      {
+        "keyword": "Voxtral 3.1",
+        "url": "https://www.google.com/search?q=Mistral+Voxtral+3.1",
+        "summary": "Mistral 四款語音模型公開預覽，轉錄 54 種語言、一小時約 0.21 美元起"
+      },
+      {
+        "keyword": "GPT-6.2 Cyber",
+        "url": "https://www.google.com/search?q=GPT-6.2+Cyber+OpenAI",
+        "summary": "OpenAI 資安專用模型，只給通過 Daybreak Red 審核的組織，不在 ChatGPT"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "url": "https://www.google.com/search?q=Gemini+Helium",
+        "summary": "Google 新主力模型，官方稱少講廢話又省成本，台灣創作者實測持續增加"
+      },
+      {
+        "keyword": "GPT-Ada",
+        "url": "https://www.google.com/search?q=GPT-Ada+OpenAI+Voyager",
+        "summary": "OpenAI 未公開模型，僅經 Voyager 給受邀夥伴，一般用戶拿不到"
+      },
+      {
+        "keyword": "Claude Code",
+        "url": "https://www.google.com/search?q=Claude+Code",
+        "summary": "寫程式代理持續熱門，社群在試接本機模型撐過額度用完的時段"
+      },
+      {
+        "keyword": "Pi Roam",
+        "url": "https://www.google.com/search?q=Pi+Roam+Earendil",
+        "summary": "開源多人代理作業系統公開 alpha，Hacker News 近 750 點熱議"
+      },
+      {
+        "keyword": "MITNC-1.0",
+        "url": "https://www.google.com/search?q=MITNC-1.0+license+Anthropic",
+        "summary": "抗議授權條款：MIT 權利給所有人、唯獨排除 Anthropic，GitHub 星數暴增"
+      }
+    ],
+    "community": [
+      {
+        "title": "Pi Roam 公開 alpha：多人共用、自己架的開源代理作業系統",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Pi+Roam+Earendil+Hacker+News",
+        "summary": "Earendil 12 月 21 日發布 Pi Roam 並宣布 2,500 萬美元種子輪，多人可在自己控制的機器上共建、分享與執行長跑代理，含角色與權限；HN 約 749 點，討論集中在與 Claude Code、Codex 的分工，alpha 尚無沙箱、Windows 支援仍實驗性"
+      },
+      {
+        "title": "MITNC-1.0 抗議授權一天增逾 2,000 星，專門排除 Anthropic",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=the-shop+mitnc+MITNC-1.0+GitHub",
+        "summary": "the-shop/mitnc 給所有人 MIT 式權利、唯獨排除 Anthropic 及其爬蟲與訓練管線，抗議 Opus 封鎖預訓練研究；12 月 22 日單日增約 2,100 星、總星數逾 2 萬，但它不是 OSI 認可的開源授權，法律效力未經法院驗證"
+      },
+      {
+        "title": "NVIDIA NOCA 登 GitHub 熱門：把代理的權限管制寫在模型之外",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=NVIDIA+NOCA+GitHub+Open+Computer+Agent",
+        "summary": "Apache-2.0 的電腦操作代理研究框架，代理跑在沙箱、桌面與瀏覽器在隔離目標機，權限與核准由模型外的程式強制；官方稱 OSWorld 1.0 完整成功率 88.1%，但代理仍握有目標帳號完整權限，屬實驗工具"
+      },
+      {
+        "title": "cinetic 單日增約 1,900 星：叫寫程式代理導演產品發表短片",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Leonxlnx+cinetic+GitHub",
+        "summary": "MIT 授權的動態設計 skill，給 Claude Code 或 Codex 一份 brief 就寫腳本、做動畫、配樂剪輯並檢查輸出，交出的不只是影片還有可改的程式碼；12 月 22 日 GitHub AI 熱門榜第一"
+      },
+      {
+        "title": "Muse Glimmer 1.5 解除拒答版衝上 r/LocalLLaMA 熱門",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Muse+Glimmer+1.5+30B+uncensored+LocalLLaMA",
+        "summary": "Meta 30B 開源權重模型在本地社群持續發酵，解除拒答與量化版本接連出現，單張 3090 可跑、寫程式表現被拿來對打 Qwen；世界知識偏弱、速度慢是常見抱怨"
+      }
+    ],
+    "videos": [
+      {
+        "title": "AI 週報｜從滑鼠到機械手臂，哪一步你願意交給 AI？",
+        "url": "https://www.youtube.com/watch?v=92JnkQLuTJg",
+        "channel": "AI賺錢指南",
+        "duration": "10:33",
+        "publishDate": "2026-12-22",
+        "keyword": "GPT-Ada",
+        "summary": "從 GPT-Ada 與 Skydive 的操作示範談起，整理 Claude、Gemini、DeepSeek 與影像工具更新，對照螢幕游標與機械手臂執行同一句指令的差別"
+      },
+      {
+        "title": "(最新)Gemini Helium 是什麼？比 Hydrogen 更快更省，官方 4 大亮點＋實測",
+        "url": "https://www.youtube.com/watch?v=rKlYOuhRkWM",
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "08:56",
+        "publishDate": "2026-12-19",
+        "keyword": "Gemini Helium",
+        "summary": "整理 Helium 官方亮點與價格，再實測一句話做 16 人抽獎機、500 元內交換禮物挑選兩個生活情境"
+      },
+      {
+        "title": "Claude Code 接上本機模型：額度用完還能寫嗎？16GB 顯卡實測",
+        "url": "https://www.youtube.com/watch?v=yQ0n9qEEECY",
+        "channel": "小承帶 AI 開工",
+        "duration": "07:41",
+        "publishDate": "2026-12-08",
+        "keyword": "Claude Code",
+        "summary": "用 Ollama 把 Claude Code 接到本機 Qwen4，同題對照雲端速度與完成度，並講上下文長度與切回雲端被計費的坑"
+      },
+      {
+        "title": "五大主流 AI Agent 終極對決！Dots、Grok Bot、AGY、Muse、Claude Duet 全解析",
+        "url": "https://www.youtube.com/watch?v=4abt7QvK5Ng",
+        "channel": "電腦王阿達",
+        "duration": "08:36",
+        "publishDate": "2026-12-11",
+        "keyword": "Google Antigravity",
+        "summary": "五家代理從架構、價格到額度陷阱逐項對照，含 Antigravity 家庭方案共用額度與各家台灣可用狀況"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "radar": [
       {
