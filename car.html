@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>車</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body><div class="wrap">
 <nav class="tabs"><div class="tab-scroll"><a href="./index.html">AI</a><a href="./dev.html">開發</a><a href="./english.html">語言</a><a href="./italy.html">旅遊</a><a href="./sneakers.html">鞋</a><a href="./car.html" class="on">車</a></div><button type="button" class="bar-toggle" id="bar-toggle" aria-label="搜尋與篩選" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg></button><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題"><svg class="icon-contrast" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path class="icon-half" d="M12 3a9 9 0 0 1 0 18z"></path></svg></button></nav>
-<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option></select><input id="q" type="search" placeholder="搜尋標題／分類／來源"></div>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><select id="brand"><option value="">全部品牌</option></select><select id="srcsel"><option value="">全部來源</option><option value="Muse">Muse</option><option value="Duet">Duet</option></select><input id="q" type="search" placeholder="搜尋標題／分類／來源"></div>
 <main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
 <script>
 const PAGE_SIZE=7;let days=[];
@@ -18,11 +18,13 @@ const bl=lines.filter(l=>l.startsWith('・')).map(l=>l.slice(1).trim());
 const pl=lines.filter(l=>!l.startsWith('・'));
 return (pl.length?`<p>${esc(pl.join(' '))}</p>`:'')+(bl.length?`<ul class="item-list">${bl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:'')}
 function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div class="item-meta">${p.map(esc).join('・')}</div>`:''}
-function dayHtml(d,q,sv){
+function brandOf(i){const p=String(i.category||'').split(/[／/]/).map(s=>s.trim()).filter(Boolean);if(p.length>1)return p[p.length-1];const m=String(i.title||'').match(/^[A-Za-z][A-Za-z0-9-]*/);return m?m[0]:''}
+function dayHtml(d,q,sv,bv){
 let items=d.items||[];
 if(sv)items=items.filter(i=>(i._srcs||['Muse']).includes(sv));
+if(bv)items=items.filter(i=>brandOf(i)===bv);
 if(q)items=items.filter(i=>[i.title,i.category,i.source,i.summary,i.why,(i._srcs||[]).join(' ')].join(' ').toLowerCase().includes(q));
-if((q||sv)&&!items.length)return'';
+if((q||sv||bv)&&!items.length)return'';
 const today=new Date().toLocaleDateString('en-CA');
 const dh=esc(d.date)+' 16:00';
 let h=`<section class="day"><div class="day-head">${dh}</div>`;
@@ -39,7 +41,7 @@ function render(){
 const q=document.getElementById('q').value.trim().toLowerCase();
 const app=document.getElementById('app');
 if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
-const sv=document.getElementById('srcsel').value;const filtering=!!q||!!sv;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q,sv)).join('');
+const sv=document.getElementById('srcsel').value;const bv=document.getElementById('brand').value;const filtering=!!q||!!sv||!!bv;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q,sv,bv)).join('');
 app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
 async function load(){try{
 const r=await fetch('/data/car.json');
@@ -48,7 +50,9 @@ const rows=await r.json();
 days=(Array.isArray(rows)?rows:[]).filter(d=>d&&d.date);
 days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 
-document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;bindJump();render();
+const counts={};days.forEach(d=>(d.items||[]).forEach(i=>{const b=brandOf(i);if(b)counts[b]=(counts[b]||0)+1}));
+const bsel=document.getElementById('brand');Object.keys(counts).sort().forEach(b=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${counts[b]}）`;bsel.appendChild(o)});
+document.getElementById('q').oninput=render;document.getElementById('srcsel').onchange=render;bsel.onchange=render;bindJump();render();
 }catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
 load();
 </script><script>
