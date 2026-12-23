@@ -19,7 +19,7 @@ const phrases=d.phrases||[],lines=d.keyLines||[];
 const hay=[d.title,d.topic,d.channel,...phrases.map(p=>p.phrase+' '+p.example+' '+p.meaning),...lines].join(' ').toLowerCase();
 if(q&&!hay.includes(q))return'';
 const today=new Date().toLocaleDateString('en-CA');
-const dh=esc(d.date)+'・06:45';
+const dh=esc(d.date)+' 06:45';
 return `<section class="day"><div class="day-head">${dh}</div><article class="item">`
 +`<div class="item-title"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>`
 +metaLine([d.topic,d.channel,d.duration?'片長 '+d.duration:'',d.segment?'片段 '+d.segment:''])
