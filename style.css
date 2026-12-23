@@ -10,7 +10,7 @@
   --fs-meta:13px;--fs-sub:15px;--fs-badge:12px;--fs-price:20px;
   --link-hover:#1e40af;
   --font:"PingFang TC","Microsoft JhengHei","Noto Sans TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:40px;--pad-bottom:64px;--pad-bottom-m:48px;--tab-pad-x:18px;--search-min:140px;--focus-w:2px;--badge-pad-y:1px;
+  --sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:40px;--pad-bottom:64px;--pad-bottom-m:48px;--tab-pad-x:18px;--search-min:140px;--nav-h:46px;--focus-w:2px;--badge-pad-y:1px;
   --bw:1px;--control-h:40px;--control-h-m:36px;--fs-control-m:14px;--wrap:1280px;--indent:20px;
   --lh-body:1.65;--lh-title:1.25;--lh-section:1.35;--lh-item:1.45;--lh-meta:1.5;--lh-tight:1.3;--lh-control:1.4;
   --fw-medium:600;--fw-bold:700;--fw-xbold:800;
@@ -48,7 +48,7 @@ body{margin:0;font-family:var(--font);
 .wrap{max-width:var(--wrap);margin:0 auto;padding:var(--sp-5) var(--sp-5) var(--pad-bottom)}
 @media (max-width:640px){.wrap{padding:var(--sp-4) var(--sp-3) var(--pad-bottom-m)}:root{--fs-title:26px}}
 /* ===== 頂部導覽列 ===== */
-.tabs{display:flex;gap:var(--sp-2);margin-bottom:var(--sp-6);flex-wrap:nowrap;align-items:stretch;
+.tabs{position:sticky;top:0;z-index:20;background:var(--bg);display:flex;gap:var(--sp-2);margin-bottom:var(--sp-6);flex-wrap:nowrap;align-items:stretch;
   border-bottom:var(--bw) solid var(--border-strong)}
 .tab-scroll{position:relative;display:flex;gap:var(--sp-5);flex:1 1 auto;min-width:0;
   overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -66,13 +66,7 @@ body{margin:0;font-family:var(--font);
 .theme-toggle:hover{color:var(--heading)}
 .theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;
   stroke-linecap:round;stroke-linejoin:round}
-.theme-toggle .icon-sun{display:none}
-:root[data-theme="dark"] .theme-toggle .icon-sun{display:block}
-:root[data-theme="dark"] .theme-toggle .icon-moon{display:none}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]) .theme-toggle .icon-sun{display:block}
-  :root:not([data-theme="light"]) .theme-toggle .icon-moon{display:none}
-}
+.theme-toggle .icon-half{fill:currentColor;stroke:none}
 /* ===== 標題與 meta ===== */
 header{margin-bottom:var(--sp-4)}
 header h1,h1{margin:0;color:var(--heading);font-size:var(--fs-title);font-weight:var(--fw-bold);line-height:var(--lh-title);letter-spacing:var(--ls-title)}
@@ -95,16 +89,14 @@ select:focus-visible,input[type=search]:focus-visible,input[type=date]:focus-vis
 a:focus-visible,button:focus-visible,summary:focus-visible{
   outline:var(--focus-w) solid var(--accent);outline-offset:var(--focus-w)}
 /* ===== 共用元件 ===== */
-.day-head{font-family:var(--font-mono);color:var(--muted);font-size:var(--fs-meta);font-weight:var(--fw-bold);letter-spacing:var(--ls-wide);margin:0 0 var(--sp-3)}
-.today{display:inline-block;padding:var(--badge-pad-y) var(--sp-2);border-radius:var(--radius-pill);background:var(--accent);
-  color:var(--on-accent);font-size:var(--fs-badge);font-weight:var(--fw-bold);margin-left:var(--sp-2);vertical-align:middle}
+.day-head{position:sticky;top:var(--nav-h);z-index:10;background:var(--bg);font-family:var(--font-mono);color:var(--heading);font-size:var(--fs-section);font-weight:var(--fw-xbold);letter-spacing:var(--ls-wide);border-left:calc(var(--focus-w) * 2) solid var(--accent);padding:var(--sp-3) 0 var(--sp-3) var(--sp-3);margin:0 0 var(--sp-4);border-bottom:calc(var(--bw) * 2) solid var(--border-strong)}
 .note{color:var(--muted);font-size:var(--fs-sub);margin:var(--sp-1) 0}
 .err{color:var(--err);font-size:var(--fs-sub)}
 .badge,.tbadge{display:inline-block;padding:var(--badge-pad-y) var(--sp-2);border:var(--bw) solid var(--border);border-radius:var(--radius-pill);
   background:var(--badge-bg);color:var(--muted);font-size:var(--fs-badge);font-weight:var(--fw-medium);
   margin-left:var(--sp-2);vertical-align:middle}
 /* ===== 共用 item 骨架（無框清單，三頁同一套） ===== */
-.day{margin-top:var(--sp-7)}.day:first-child{margin-top:0}
+.day{margin-top:var(--sp-7);padding-top:var(--sp-2)}.day:first-child{margin-top:0}
 .sec-title{margin:var(--sp-6) 0 var(--sp-2)}
 .item{padding:var(--sp-5) 0;border-bottom:var(--bw) solid var(--border)}
 .item:last-child{border-bottom:none}
