@@ -168,16 +168,17 @@ html{scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
 .it-bg{margin:0 0 var(--sp-3)}
 .it-bg-label{font-size:var(--fs-meta);color:var(--muted);margin:0 0 var(--sp-1)}
 
-/* ===== 手機版搜尋篩選收合（icon 開關） ===== */
-.bar-toggle{display:none}
+/* ===== 搜尋篩選收合（icon 開關，桌面與手機一致） ===== */
+.bar-toggle{display:inline-flex;align-items:center;justify-content:center;align-self:center;
+  width:var(--control-h);height:var(--control-h);margin-left:auto;padding:0;
+  border:none;background:none;color:var(--muted);cursor:pointer}
+.bar-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.bar-toggle:hover{color:var(--heading)}
+.bar-toggle[aria-expanded="true"]{color:var(--accent)}
+.theme-toggle{margin-left:0}
+.bar{display:none}
+.bar.open{display:flex}
 @media (max-width:640px){
   .tabs{gap:var(--sp-4)}
-  .bar-toggle{display:inline-flex;align-items:center;justify-content:center;align-self:center;
-    width:var(--control-h-m);height:var(--control-h-m);margin-left:auto;padding:0;
-    border:none;background:none;color:var(--muted);cursor:pointer}
-  .bar-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-  .bar-toggle[aria-expanded="true"]{color:var(--accent)}
-  .theme-toggle{margin-left:0}
-  .bar{display:none}
-  .bar.open{display:flex}
+  .bar-toggle{width:var(--control-h-m);height:var(--control-h-m)}
 }
