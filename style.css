@@ -100,7 +100,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{
 .sec-title{margin:var(--sp-6) 0 var(--sp-2)}
 .item{padding:var(--sp-5) 0;border-bottom:var(--bw) solid var(--border)}
 .item:last-child{border-bottom:none}
-.item-radar{border-left:calc(var(--focus-w) * 2) solid var(--accent);padding-left:var(--sp-4)}
 .item-img{width:100%;max-width:720px;aspect-ratio:16/9;object-fit:cover;display:block;
   border-radius:var(--radius);margin-bottom:var(--sp-4);animation:fade-in var(--dur-theme) ease}
 .item-title{font-size:var(--fs-item);font-weight:var(--fw-bold);line-height:var(--lh-item);color:var(--heading)}
