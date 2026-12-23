@@ -56,8 +56,9 @@ body{margin:0;font-family:var(--font);
 .tabs a{position:relative;flex:0 0 auto;white-space:nowrap;padding:var(--sp-3) var(--sp-1);color:var(--muted);text-decoration:none;
   font-size:var(--fs-sub);font-weight:var(--fw-medium);line-height:var(--lh-control);
   transition:color var(--dur) ease}
-.tabs a:hover{color:var(--heading)}
-.tabs a.on{color:var(--heading);font-weight:var(--fw-bold)}
+.tabs a:not(.on),.tabs a:not(.on):visited,.tabs a:not(.on):focus,.tabs a:not(.on):active{color:var(--muted)}
+@media (hover:hover){.tabs a:hover{color:var(--heading)}}
+.tabs a.on,.tabs a.on:visited{color:var(--heading);font-weight:var(--fw-bold)}
 .tabs a.on::after{content:"";position:absolute;left:0;right:0;bottom:0;
   height:var(--focus-w);background:var(--accent)}
 .theme-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;
