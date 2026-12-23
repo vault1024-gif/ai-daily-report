@@ -9,7 +9,7 @@ const PAGE_SIZE=3;let days=[];
 const PLACES=['羅馬','梵蒂岡','維蘇威火山','龐貝'];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let startIdx=0,shown=PAGE_SIZE;
-function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}・06:30</div>`}
+function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)} 06:30</div>`}
 function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
 function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
 function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
@@ -46,7 +46,7 @@ const places=PLACES.map(name=>(d.places||[]).find(x=>x&&x.place===name)).filter(
 .filter(p=>!place||p.place===place);
 const body=places.map(p=>placeHtml(p,q,type)).join('');
 if(!body)return'';
-const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+'・06:30';
+const today=new Date().toLocaleDateString('en-CA');const dh=esc(d.date)+' 06:30';
 return `<section class="day it-day"><div class="day-head">${dh}</div>${body}</section>`}
 function render(){
 const q=document.getElementById('q').value.trim().toLowerCase();
