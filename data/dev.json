@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-24",
+    "note": "",
+    "items": [
+      {
+        "url": "https://www.privacyaffairs.com/forgejo-codeberg-unpatched-flaw/",
+        "why": "自架 Forgejo 且開放註冊的人要立刻把 Actions 關掉，等修復版出來再開",
+        "title": "Forgejo Actions 未修漏洞被用來入侵自家 Codeberg 倉庫，官方籲先關 Actions",
+        "source": "PrivacyAffairs",
+        "summary": "12/22 Forgejo 在 Codeberg 的倉庫出現未授權提交，Codeberg 確認是透過 Forgejo Actions 的未修漏洞入侵，其他組織與用戶未受影響並已暫停 Actions，攻擊者只需有登入帳號，目前沒有修復版也沒有 CVE",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://socket.dev/blog/pymilvus-compromise",
+        "why": "有裝到 3.0.6 的環境要清掉並檢查快取與映像檔，憑證也要評估輪換",
+        "title": "pymilvus 3.0.6 被植入憑證竊取程式，經官方發佈流程上架 PyPI",
+        "source": "Socket",
+        "summary": "Milvus 官方 Python SDK 的 3.0.6 版 12/22 經專案自己的自動化帳號與 Trusted Publishing 上架 PyPI，import 時就會在背景收集雲端、Git 與 AI 工具憑證，雖因程式錯誤疑似未能成功外傳，該版已被 PyPI 下架，乾淨版是 3.0.5",
+        "category": "資安／Python"
+      },
+      {
+        "url": "http://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "why": "自架 Grafana 的人要升級到對應分支修復版，來不及就先關 sqlExpressions",
+        "title": "Grafana 重大漏洞 CVE-2026-142621：Viewer 權限就可能執行任意程式碼",
+        "source": "The Hacker News",
+        "summary": "Grafana SQL Expressions 的競態條件（CVSS 9.2）可讓 Viewer 甚至匿名訪客弄壞伺服器記憶體、可能以 Grafana 程序身分執行程式碼，13.1 起該功能預設開啟，官方已出六條分支的修復版",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://securityboulevard.com/2026/12/escape-research-found-a-network-only-role-in-proxmox-ve-could-get-root-on-every-node-its-now-cve-2026-158251/",
+        "why": "有把 SDN 權限分給非完整管理員的叢集要全節點升級並檢查子網路設定",
+        "title": "Proxmox VE 重大漏洞 CVE-2026-158251：只有網路管理權限就能在全叢集以 root 執行指令",
+        "source": "Security Boulevard",
+        "summary": "Proxmox VE 的 SDN 子網路 ID 檢查與後續解析不一致，持有 PVESDNAdmin 或 SDN.Allocate 的帳號可把 shell 指令藏進 ID，套用設定時在每個節點以 root 執行（CVSS 4.0 為 9.4），libpve-network-api-perl 1.6.16 已修復",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://itsfoss.com/news/document-foundation-statutes-update/",
+        "why": "大型開源專案的治理用詞會牽動社群信任，但使用者實際授權與免費下載都不受影響",
+        "title": "LibreOffice 章程改寫「免費使用」引發 freeware 疑慮，基金會澄清授權不變",
+        "source": "It's FOSS",
+        "summary": "The Document Foundation 新章程明定 LibreOffice 須免費提供含可執行檔，但「free of charge」用詞讓兩名董事投反對票、擔心把自由軟體重新定義成 freeware，基金會澄清不是改授權或走向 freemium，仍維持 MPL 2.0",
+        "category": "開源"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "note": "",
     "items": [
