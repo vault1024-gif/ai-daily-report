@@ -9,7 +9,7 @@ const PAGE_SIZE=7;let days=[];
 
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let startIdx=0,shown=PAGE_SIZE;
-function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)}・06:00</div>`}
+function dayHead(d){const today=new Date().toLocaleDateString('en-CA');return `<div class="day-head">${esc(d)} 06:00</div>`}
 function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
 function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
 function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
