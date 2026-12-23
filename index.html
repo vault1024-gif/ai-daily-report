@@ -28,7 +28,7 @@ const com=(d.community||[]).filter(x=>m(x.title+' '+x.source+' '+x.summary));
 const vid=(d.videos||[]).filter(x=>m(x.title+' '+x.channel+' '+x.keyword+' '+x.summary));
 if(q&&!radar.length&&!kw.length&&!com.length&&!vid.length)return'';
 let h=`<section class="day">${dayHead(d.date)}`;
-if(radar.length)h+=`<h2 class="sec-title">過去 48 小時爆紅／重磅新發布雷達</h2>`+radar.map(x=>item(x.title,'','',bullets([x.what,x.why,x.availability]),'item-radar')).join('');
+if(radar.length)h+=`<h2 class="sec-title">過去 48 小時爆紅／重磅新發布雷達</h2>`+radar.map(x=>item(x.title,'','',bullets([x.what,x.why,x.availability]))).join('');
 if(kw.length)h+=`<h2 class="sec-title">全球 AI 10 大熱門關鍵字</h2><ol class="num-list">`+kw.map((x,i)=>numItem(i+1,x.keyword,x.url,'',x.summary)).join('')+'</ol>';
 if(com.length)h+=`<h2 class="sec-title">社群實測／開源與玩家圈熱議</h2><ol class="num-list">`+com.map((x,i)=>numItem(i+1,x.title,x.url,x.source,x.summary)).join('')+'</ol>';
 if(vid.length)h+=`<h2 class="sec-title">精選台灣創作者影片</h2>`+vid.map(x=>item(x.title,x.url,[x.channel,x.duration,x.publishDate,x.keyword].filter(Boolean).join('・'),esc(x.summary))).join('');
