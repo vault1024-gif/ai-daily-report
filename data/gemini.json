@@ -1,5 +1,141 @@
 [
   {
+    "community": [
+      {
+        "source": "Hacker News",
+        "summary": "12 月 21 日上線、HN 逾 460 點熱議，開啟後請求只送到通過每季獨立稽核或 Stripe 安全評估的供應商，首日 127 個模型，Modal 是首家稽核通過者；但它只管推論路由，外掛與搜尋工具不在範圍內",
+        "title": "OpenRouter Verified ZDR：零保留不再只靠廠商自己說",
+        "url": "https://www.google.com/search?q=OpenRouter+Verified+ZDR+Hacker+News"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "Google 12 月 21 日放出 GNM Body 預覽，Apache-2.0 參數化人體模型含頭、手、眼球與牙齒，CPU 就能生成網格；單日增約 2,300 星，人臉幾何屬生物特徵資料、使用他人照片前要注意授權",
+        "title": "google/GNM 釋出全身預覽：930 個數字生成可擺姿勢的 3D 人體",
+        "url": "https://www.google.com/search?q=google+GNM+Body+GitHub"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "MIT 授權的 Granola 替代品，聽裝置音訊、在本機轉錄、筆記存本地 SQLite，可自帶金鑰或接 Ollama 等本地模型；提醒是轉錄與摘要要兩邊都選本地才算全本地，Windows 與 Linux 版仍是 beta",
+        "title": "anarlog 本地優先會議筆記衝上熱門：不派機器人進會議",
+        "url": "https://www.google.com/search?q=fastrepl+anarlog+GitHub"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "AGPL-3.0 的本機掃描器審原始碼、也在 Docker 沙箱滲透自己有權測試的網站，候選漏洞要經其他代理挑戰與重現才成立；掃描片段會送到你選的 AI 供應商，不是離線推論",
+        "title": "OpenHack 本地 AI 安全掃描：找到漏洞還要附可重現證據",
+        "url": "https://www.google.com/search?q=openhackai+OpenHack+GitHub"
+      },
+      {
+        "source": "Hacker News",
+        "summary": "Dynamic 2.0 GGUF 量化整組上架 Hugging Face，下載逾 90 萬次，可進 llama.cpp、Ollama、LM Studio；模型能看圖、原生上下文 262K，但最小量化檔的實際品質要自己在裝置上驗",
+        "title": "Unsloth 把 Qwen3.5-0.8B 壓到 338 MB，端側視覺模型再縮一號",
+        "url": "https://www.google.com/search?q=Unsloth+Qwen3.5-0.8B+GGUF+338+MB"
+      }
+    ],
+    "date": "2026-12-24",
+    "globalKeywords": [
+      {
+        "keyword": "Mistral Discovery",
+        "summary": "Mistral 開放科學研究團隊登上 HN 熱門，主張前沿模型不該只給少數公司決定誰能用",
+        "url": "https://www.google.com/search?q=Mistral+Discovery"
+      },
+      {
+        "keyword": "MiniCPM-o 5.5",
+        "summary": "面壁全雙工全模態模型邊聊邊呼叫工具，先開 API、權重還沒放",
+        "url": "https://www.google.com/search?q=MiniCPM-o+5.5"
+      },
+      {
+        "keyword": "GPT-6.2 Cyber",
+        "summary": "OpenAI 資安模型交給 Daybreak Red 審核客戶，能修編譯後韌體漏洞",
+        "url": "https://www.google.com/search?q=GPT-6.2+Cyber+OpenAI"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "summary": "價格不變的新旗艦，台灣創作者實測 3D 建模與報表整理持續增加",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6"
+      },
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "summary": "Moonshot 首款 Flash 快檔模型，1M 上下文看圖看影片，API 與權重待開放",
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash"
+      },
+      {
+        "keyword": "Google Antigravity",
+        "summary": "原生手機 App 上線，免費版也能用手機派工與核准寫程式代理",
+        "url": "https://www.google.com/search?q=Google+Antigravity+mobile+app"
+      },
+      {
+        "keyword": "GPT-6.3 Astra",
+        "summary": "OpenAI 把 Astra 塞進金融版 ChatGPT，新增公司篩選器與金融搜尋索引",
+        "url": "https://www.google.com/search?q=GPT-6.3+Astra"
+      },
+      {
+        "keyword": "Devin iOS",
+        "summary": "Cognition 寫程式代理登上 iPhone 與 iPad，可在手機派工、審 PR 並合併",
+        "url": "https://www.google.com/search?q=Devin+iPhone+iPad+app+Cognition"
+      },
+      {
+        "keyword": "OpenRouter Verified ZDR",
+        "summary": "零資料保留升級為每季獨立稽核，首日涵蓋 127 個模型",
+        "url": "https://www.google.com/search?q=OpenRouter+Verified+ZDR"
+      },
+      {
+        "keyword": "NVIDIA NOCA",
+        "summary": "NVIDIA 開源電腦操作代理登 GitHub 熱門，權限管制寫在模型之外",
+        "url": "https://www.google.com/search?q=NVIDIA+NOCA+GitHub"
+      }
+    ],
+    "radar": [
+      {
+        "availability": "這不是新 App，台灣一般用戶今天沒有新產品可用；Mistral 5 Flash 與 Nano 的開放權重在 Hugging Face 可下載，台灣研究者與大學可透過 Mistral 聯絡頁談 Discovery 合作",
+        "title": "Mistral Discovery 登場：把前沿科學模型做成開放權重，HN 熱議第一",
+        "what": "Mistral 12 月 22 日宣布成立 Mistral Discovery 研究團隊與夥伴計畫，與 CNRS、INRIA、CERN、ASML 等合作做物理、化學、材料與數學的開放 AI，承諾公開方法、資料集與推理軌跡",
+        "why": "它直接對著大廠把前沿模型鎖在審核門後的趨勢，宣稱 Mistral 5 Flash 與 Nano 已是開放權重裡數理推理領先者，Nano 在一台筆電上以不到 3 美元成本解出 4 道 Erdős 問題"
+      },
+      {
+        "availability": "目前先開放 API 與線上體驗，權重、程式碼與部署文件標示即將發布、授權與 API 價格未公布；台灣用戶可試官方體驗平台，但還不能下載權重本地部署",
+        "title": "MiniCPM-o 5.5 發表：邊聽邊看邊說，還能同時呼叫工具",
+        "what": "面壁智能與 OpenBMB 12 月 23 日發布 MiniCPM-o 5.5，35B-A3B MoE 全雙工全模態模型，持續接收音訊與畫面時能思考、呼叫工具再把結果帶回對話，並推出 CPM-o Desktop 框架",
+        "why": "即時語音模型多半只做到邊聽邊說，這次把工具呼叫塞進同一段連續互動，官方稱端側記憶體占用從 42.4 GiB 降到 7.58 GiB、P95 決策延遲 0.88 秒，但都是廠商自測"
+      },
+      {
+        "availability": "台灣一般用戶與 ChatGPT 都用不到，須先申請 Daybreak 並通過審核、再另外核准此模型；API 價每百萬 token 輸入 40 美元、輸出 200 美元，OpenAI 稱新年會擴大給更多防禦方",
+        "title": "GPT-6.2 Cyber 開放給 Daybreak Red：能修沒有原始碼的韌體漏洞",
+        "what": "OpenAI 12 月 21 日把資安專用模型 GPT-6.2 Cyber 交給通過 Daybreak Red 審核的客戶，含 Amazon Bedrock 通道，能在編譯後軟體與韌體找漏洞、寫修補並驗證是否被繞過",
+        "why": "官方稱 ExploitBench Plus 成功率 82.7%，高於 Gemini Titanium 的 63.5%；同批 Daybreak Red 客戶也拿到拒答較少的 GPT-6.3 Astra，Daybreak Blue 則擴大邀請測試"
+      }
+    ],
+    "videos": [
+      {
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "08:23",
+        "keyword": "Claude Opus 5.6",
+        "publishDate": "2026-12-23",
+        "summary": "先分清 Opus 做難題、Sonnet 做日常，再實測一句話做台灣黑熊手機架與同一份 31 頁報告兩模型對照，附可直接複製的提示詞",
+        "title": "(最新)Claude 5.6 來了！Opus vs Sonnet 怎麼選？6大升級、4大模型比較＋3D建模與報表實測",
+        "url": "https://www.youtube.com/watch?v=5e5dyFN8_X0"
+      },
+      {
+        "channel": "聽故事, 聊工作",
+        "duration": "06:55",
+        "keyword": "Claude Opus 5.6",
+        "publishDate": "2026-12-23",
+        "summary": "從官方恐龍與拼圖作品看到自製的台灣辦桌、貨櫃港等四件網頁動畫，全是 Opus 5.6 寫程式畫出來的，並聊誰值得換、誰不用急",
+        "title": "Claude Opus 5.6上架：恐龍到台灣辦桌",
+        "url": "https://www.youtube.com/watch?v=bktJ5C-eW8c"
+      },
+      {
+        "channel": "iPAS陪跑師 X Stan",
+        "duration": "05:17",
+        "keyword": "Google Antigravity",
+        "publishDate": "2026-12-22",
+        "summary": "依官方文件查證手機 App 怎麼派工給雲端代理、讀雲端硬碟與 /swarm 分工，含權限改要求審查等上手步驟與免費額度提醒",
+        "title": "【EP87】🆕Google Antigravity 手機 App 來了！電腦關著也能叫 AI 做網頁、讀雲端硬碟，免費帳號就能用",
+        "url": "https://www.youtube.com/watch?v=433mC4ril6Y"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "radar": [
       {
