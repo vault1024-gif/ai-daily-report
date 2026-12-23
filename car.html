@@ -13,6 +13,10 @@ function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)retur
 function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
 function bindJump(){const j=document.getElementById('jump');j.onchange=()=>{if(!j.value){startIdx=0;shown=PAGE_SIZE;render();return}
 const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE_SIZE;render()}}
+function noteHtml(note){const lines=String(note).split('\n').map(s=>s.trim()).filter(Boolean);
+const bl=lines.filter(l=>l.startsWith('・')).map(l=>l.slice(1).trim());
+const pl=lines.filter(l=>!l.startsWith('・'));
+return (pl.length?`<p>${esc(pl.join(' '))}</p>`:'')+(bl.length?`<ul class="item-list">${bl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:'')}
 function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div class="item-meta">${p.map(esc).join('・')}</div>`:''}
 function dayHtml(d,q,sv){
 let items=d.items||[];
@@ -20,14 +24,14 @@ if(sv)items=items.filter(i=>(i._srcs||['Muse']).includes(sv));
 if(q)items=items.filter(i=>[i.title,i.category,i.source,i.summary,i.why,(i._srcs||[]).join(' ')].join(' ').toLowerCase().includes(q));
 if((q||sv)&&!items.length)return'';
 const today=new Date().toLocaleDateString('en-CA');
-const dh=esc(d.date)+'・16:00';
+const dh=esc(d.date)+' 16:00';
 let h=`<section class="day"><div class="day-head">${dh}</div>`;
 if(!items.length)h+=`<article class="item"><div class="item-body">${esc(d.note||'今日無重大新車消息')}</div></article>`;
 h+=items.map(i=>`<article class="item">`
 +`<div class="item-title"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>`
 +metaLine([i.category])
 +(i.img?(i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener"><img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy"></a>`:`<img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy">`):'')
-+(i.summary?`<div class="item-body">${esc(i.summary).replace(/\n/g,'<br>')}</div>`:'')
++(i.summary?`<div class="item-body">${noteHtml(i.summary)}</div>`:'')
 +`<div class="item-foot">${i.why?esc(i.why)+'・':''}來源：${esc(i.source||'')}${i._srcs?'・'+esc(i._srcs.join('＋')):''}</div>`
 +'</article>').join('');
 return h+'</section>'}
