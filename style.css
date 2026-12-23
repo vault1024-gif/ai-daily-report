@@ -89,7 +89,7 @@ select:focus-visible,input[type=search]:focus-visible,input[type=date]:focus-vis
 a:focus-visible,button:focus-visible,summary:focus-visible{
   outline:var(--focus-w) solid var(--accent);outline-offset:var(--focus-w)}
 /* ===== 共用元件 ===== */
-.day-head{position:sticky;top:var(--nav-h);z-index:10;background:var(--bg);font-family:var(--font-mono);color:var(--heading);font-size:var(--fs-section);font-weight:var(--fw-xbold);letter-spacing:var(--ls-wide);border-left:calc(var(--focus-w) * 2) solid var(--accent);padding:var(--sp-3) 0 var(--sp-3) var(--sp-3);margin:0 0 var(--sp-4);border-bottom:calc(var(--bw) * 2) solid var(--border-strong)}
+.day-head{position:sticky;top:var(--nav-h);z-index:10;background:var(--bg);font-family:var(--font-mono);color:var(--muted);font-size:var(--fs-meta);font-weight:var(--fw-medium);letter-spacing:var(--ls-wide);border-left:calc(var(--focus-w) * 2) solid var(--accent);padding:var(--sp-2) 0 var(--sp-2) var(--sp-3);margin:0 0 var(--sp-3);border-bottom:calc(var(--bw) * 2) solid var(--border-strong)}
 .note{color:var(--muted);font-size:var(--fs-sub);margin:var(--sp-1) 0}
 .err{color:var(--err);font-size:var(--fs-sub)}
 .badge,.tbadge{display:inline-block;padding:var(--badge-pad-y) var(--sp-2);border:var(--bw) solid var(--border);border-radius:var(--radius-pill);
