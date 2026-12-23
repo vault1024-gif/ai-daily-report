@@ -1,5 +1,53 @@
 [
   {
+    "url": "https://www.youtube.com/watch?v=LdVSAmOZ2jg&t=180s",
+    "date": "2026-12-24",
+    "level": "基礎日常",
+    "title": "Speak With Me: English Conversation Practice",
+    "topic": "聊旅行：怎麼回答旅程如何",
+    "channel": "Speak English With Vanessa",
+    "phrases": [
+      {
+        "phrase": "How was your trip? How did it go?",
+        "example": "How was your trip to Rome? How did it go?",
+        "meaning": "你的旅行怎麼樣、還順利嗎"
+      },
+      {
+        "phrase": "It was breathtaking",
+        "example": "The view of the sea was breathtaking",
+        "meaning": "美到令人屏息"
+      },
+      {
+        "phrase": "soak in the atmosphere",
+        "example": "We walked around the city and soaked in the atmosphere",
+        "meaning": "慢慢感受當地的氛圍"
+      },
+      {
+        "phrase": "get off the beaten path",
+        "example": "We decided to get off the beaten path and visit a small village",
+        "meaning": "去比較少人去、非熱門景點的地方"
+      },
+      {
+        "phrase": "travel light",
+        "example": "I traveled light and only packed a carry-on",
+        "meaning": "輕裝旅行、行李帶很少"
+      },
+      {
+        "phrase": "it was worth it",
+        "example": "It took some work, but it was worth it",
+        "meaning": "雖然費工，但很值得"
+      }
+    ],
+    "segment": "03:00–06:00",
+    "duration": "18:48",
+    "keyLines": [
+      "So, how was your trip? How did it go?",
+      "For the first few days, Dan and I just walked around the city and soaked in the atmosphere",
+      "We decided to get off the beaten path and visit a small medieval village",
+      "A lot of people recommended to travel light and only pack a carry-on"
+    ]
+  },
+  {
     "url": "https://www.youtube.com/watch?v=l3NWXQq1OJM&t=124s",
     "date": "2026-12-23",
     "level": "基礎日常",
