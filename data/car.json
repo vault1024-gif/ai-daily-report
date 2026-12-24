@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-24",
+  "note": "",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
+    "url": "https://c.8891.com.tw/news/bmw/x5/23059",
+    "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
+    "title": "大改款 BMW X5／iX5 預告 2027/1/15 台灣上市，iX5 經銷預售 398 萬起",
+    "source": "8891新車",
+    "summary": "・汎德發出媒體邀請函，新世代 X5 將於 2027 年 1 月 15 日在台發表，首批或趕農曆年前交車\n・燃油與純電各 2 等級：X5 40 xDrive Excellence／M Sport 預售價待公布，iX5 60 xDrive Excellence 398 萬、M Sport 428 萬（經銷端情報）\n・X5 40 搭載 3.0 升直六渦輪 400hp／55.1kgm，加 18hp 48V 輕油電，8 速手自排四驅\n・iX5 60 雙馬達四驅 578hp／82.1kgm，145.8kWh 電池、WLTP 續航最高 850km，獨享前行李廂與 V2L 供電\n・全車系標配飾光水箱護罩、17.9 吋中控加 14.6 吋副駕螢幕、全景天窗、360 度環景與 Level 2 駕駛輔助",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "https://speed.ettoday.net/news/3292597",
+    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
+    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
+    "source": "ETtoday 車雲",
+    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
+    "category": "汽車／Benz",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "note": "",
   "items": [
