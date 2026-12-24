@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陶</title><script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="/style.css"></head><body><div class="wrap">
+<nav class="tabs"><div class="tab-scroll"><a href="./index.html">AI</a><a href="./dev.html">開發</a><a href="./english.html">語言</a><a href="./italy.html">旅遊</a><a href="./sneakers.html">鞋</a><a href="./car.html">車</a><a href="./ceramics.html" class="on">陶</a></div><button type="button" class="bar-toggle" id="bar-toggle" aria-label="搜尋與篩選" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg></button><button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換淺色深色主題"><svg class="icon-contrast" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path class="icon-half" d="M12 3a9 9 0 0 1 0 18z"></path></svg></button></nav>
+<div class="bar"><input id="jump" type="date" aria-label="跳到日期"><select id="cat"><option value="">全部類型</option><option value="台灣展覽">台灣展覽</option><option value="世界陶瓷地">世界陶瓷地</option><option value="國際新聞">國際新聞</option></select><input id="q" type="search" placeholder="搜尋標題／分類／來源"></div>
+<main id="app"><div class="skel" aria-label="載入中"><div class="skel-block"></div><div class="skel-block"></div><div class="skel-block"></div></div></main></div>
+<script>
+const PAGE_SIZE=7;let days=[];
+const esc=s=>String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let startIdx=0,shown=PAGE_SIZE;
+function pageSlice(list,filtering){return filtering?list:list.slice(startIdx,startIdx+shown)}
+function moreBtn(list,filtering){if(filtering||startIdx+shown>=list.length)return'';return `<button type="button" class="load-more" id="load-more">載入更多</button>`}
+function bindMore(){const b=document.getElementById('load-more');if(b)b.onclick=()=>{shown+=PAGE_SIZE;render()}}
+function bindJump(){const j=document.getElementById('jump');j.onchange=()=>{if(!j.value){startIdx=0;shown=PAGE_SIZE;render();return}
+const i=days.findIndex(d=>d.date<=j.value);startIdx=i<0?days.length:i;shown=PAGE_SIZE;render()}}
+function summaryHtml(s){const lines=String(s).split('\n').map(x=>x.trim().replace(/^[・\-•]\s*/, '')).filter(Boolean);
+if(lines.length>1)return `<ul class="item-list">${lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`;
+return lines.length?`<p>${esc(lines[0])}</p>`:''}
+function metaLine(parts){const p=parts.filter(Boolean);return p.length?`<div class="item-meta">${p.map(esc).join('・')}</div>`:''}
+function dayHtml(d,q,cv){
+let items=d.items||[];
+if(cv)items=items.filter(i=>i.category===cv);
+if(q)items=items.filter(i=>[i.title,i.category,i.source,i.summary].join(' ').toLowerCase().includes(q));
+if((q||cv)&&!items.length)return'';
+const dh=esc(d.date)+(d.time?' '+esc(d.time):'');
+let h=`<section class="day"><div class="day-head">${dh}</div>`;
+if(!items.length)h+=`<article class="item"><div class="item-body">${esc(d.note||'今日無陶瓷消息')}</div></article>`;
+h+=items.map(i=>`<article class="item">`
++`<div class="item-title">${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>`:esc(i.title)}</div>`
++metaLine([i.category])
++(i.img?(i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener"><img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy"></a>`:`<img class="item-img" src="${esc(i.img)}" alt="${esc(i.title)}" loading="lazy">`):'')
++(i.summary?`<div class="item-body">${summaryHtml(i.summary)}</div>`:'')
++(i.source?`<div class="item-foot">來源：${esc(i.source)}</div>`:'')
++'</article>').join('');
+return h+'</section>'}
+function render(){
+const q=document.getElementById('q').value.trim().toLowerCase();
+const app=document.getElementById('app');
+if(!days.length){app.innerHTML='<p class="empty">尚無資料</p>';return}
+const cv=document.getElementById('cat').value;const filtering=!!q||!!cv;const html=pageSlice(days,filtering).map(d=>dayHtml(d,q,cv)).join('');
+app.innerHTML=(html||'<p class="empty">沒有符合的資料</p>')+moreBtn(days,filtering);bindMore()}
+async function load(){try{
+const r=await fetch('/data/ceramics.json');
+if(!r.ok)throw new Error(`讀取失敗 (HTTP ${r.status})`);
+const rows=await r.json();
+days=(Array.isArray(rows)?rows:[rows]).filter(d=>d&&d.date);
+days.sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+const counts={};days.forEach(d=>(d.items||[]).forEach(i=>{if(i.category)counts[i.category]=(counts[i.category]||0)+1}));
+const csel=document.getElementById('cat');
+[...csel.options].forEach(o=>{if(o.value&&counts[o.value])o.textContent=`${o.value}（${counts[o.value]}）`});
+Object.keys(counts).sort().forEach(c=>{if(![...csel.options].some(o=>o.value===c)){const o=document.createElement('option');o.value=c;o.textContent=`${c}（${counts[c]}）`;csel.appendChild(o)}});
+document.getElementById('q').oninput=render;csel.onchange=render;bindJump();render();
+}catch(e){document.getElementById('app').innerHTML=`<p class="err">載入失敗：${esc(e.message)}</p>`}}
+load();
+</script><script>
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  function cur(){return document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+  btn.addEventListener('click',function(){
+    var next=cur()==='dark'?'light':'dark';
+    document.documentElement.dataset.theme=next;
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+})();
+</script>
+<script>(function(){var on=document.querySelector(".tab-scroll a.on");if(on){var sc=on.parentNode;sc.scrollLeft=on.offsetLeft-(sc.clientWidth-on.offsetWidth)/2}})();document.getElementById("bar-toggle").addEventListener("click",function(){var b=document.querySelector(".bar");var open=b.classList.toggle("open");this.setAttribute("aria-expanded",open);if(open){var q=document.getElementById("q");if(q)q.focus()}})</script></body></html>
