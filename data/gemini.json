@@ -1,5 +1,144 @@
 [
   {
+    "date": "2026-12-25",
+    "radar": [
+      {
+        "title": "OpenAI Sound 上線：ChatGPT 與 Codex 直接生成立體聲音效與配樂",
+        "what": "12 月 24 日 OpenAI 為 ChatGPT 與 Codex 換上專門從文字生成聲音的模型，可生成並分層疊加音效、環境聲、純音樂與照稿唸的對白，輸出高傳真立體聲，單次最長約 3 分鐘，搭配能看畫面聽聲音的 GPT-6.3 Astra 可把音效對齊畫面動作再修改",
+        "why": "做遊戲、影片或互動網頁不用再另外找音效庫與配樂工具，寫程式的同一個工作區就能把聲音一起做完並反覆調整",
+        "availability": "全球付費 ChatGPT 方案網頁與桌面版陸續開放，台灣付費帳號可用，ChatGPT 需用 Work 並開啟較高推理、Instant 模式不能用，API 尚未開放，不支援唱歌、歌詞、指定歌手風格與聲音複製，也不能編輯上傳的錄音"
+      },
+      {
+        "title": "騰訊 Hy4.1 Flash 開源：220B 多模態模型只啟用約 12B",
+        "what": "12 月 24 日騰訊混元開放 Hy4.1 Flash 權重，總參數 220B、每 token 啟用約 12B，支援圖片輸入與 1M 上下文，同日提供完整權重與 INT4 版，vLLM 與 SGLang 都有 Day-0 部署映像，官方宣稱 OSWorld 2.1 電腦操作成功率 74.9%",
+        "why": "用 Flash 的啟用規模做電腦操作、前端與試算表等日常代理工作，開源權重讓團隊能自己部署，不必全靠雲端 API",
+        "availability": "權重已公開在 Hugging Face 等平台，台灣可直接下載自架，但完整版約 440 GB、官方配方仍以多 GPU 為主，一般個人電腦跑不動，授權是 Tencent Hy License 而非 Apache，大型模型服務商要另談授權，跑分目前多為官方自測"
+      },
+      {
+        "title": "GLM-5.4 開放權重：754B 旗艦首用 Loop Transformer",
+        "what": "12 月 23 日智譜 Z.ai 在 Hugging Face 開放 GLM-5.4 權重，總參數約 754B、每 token 啟用約 32B，支援 1M 上下文，架構把中間 28 層共享區塊循環跑兩輪，讓 78 個物理層等效 106 個有效層，同步支援 vLLM、SGLang、TokenSpeed 與 Transformers",
+        "why": "不靠單純堆參數，而是讓同一組權重多算一輪換更深的多步推理，給開源旗艦多了一條架構路線",
+        "availability": "權重公開、台灣可下載，但約 780 GB 需要大型 GPU 叢集才能自架，個人使用者實際多半還是用 API，授權允許免費商用，但年營收達門檻的大型模型服務商須通過安全審查"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "OpenAI Sound",
+        "url": "https://www.google.com/search?q=OpenAI+Sound",
+        "summary": "ChatGPT 與 Codex 新增專用聲音模型，用文字生成可分層的立體聲音效、環境聲、純音樂與對白"
+      },
+      {
+        "keyword": "Tencent Hy4.1 Flash",
+        "url": "https://www.google.com/search?q=Tencent+Hy4.1+Flash",
+        "summary": "騰訊開源 220B 多模態 MoE、每 token 只啟用約 12B，支援 1M 上下文與 INT4 權重"
+      },
+      {
+        "keyword": "GLM-5.4",
+        "url": "https://www.google.com/search?q=GLM-5.4",
+        "summary": "智譜開放 754B 旗艦權重，首用 Loop Transformer 把 78 個物理層跑成 106 個有效層"
+      },
+      {
+        "keyword": "Agent-Venus",
+        "url": "https://www.google.com/search?q=Agent-Venus",
+        "summary": "螞蟻 inclusionAI 開源 125B 與 35B 兩款多模態代理模型，主打不越過使用者授權邊界"
+      },
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash",
+        "summary": "月之暗面首款 Flash 模型支援 1M 上下文與圖片影片輸入，登上 Code Arena WebDev 開源權重榜首"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "summary": "Anthropic 新旗艦強化寫程式、視覺與空間推理，價格與前代相同"
+      },
+      {
+        "keyword": "Claude 3D Builds",
+        "url": "https://www.google.com/search?q=Claude+3D+Builds",
+        "summary": "用文字描述尺寸與用途就能建 3D 模型、先模擬測試，再匯出列印或紙板模板"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "url": "https://www.google.com/search?q=Gemini+Helium",
+        "summary": "Google 又快又省的主力模型，支援 1M 上下文並適合平行派多個子代理"
+      },
+      {
+        "keyword": "Neutrino-2",
+        "url": "https://www.google.com/search?q=Neutrino-2",
+        "summary": "Fermion 把 26.4B 推理模型壓到 4.8 GB，宣稱在無風扇筆電跑出每秒約 102 token"
+      },
+      {
+        "keyword": "Claude Code",
+        "url": "https://www.google.com/search?q=Claude+Code",
+        "summary": "寫程式代理持續熱議，焦點轉向先想清楚要做什麼與怎樣才算驗收通過"
+      }
+    ],
+    "community": [
+      {
+        "title": "Inferrax 用 Rust 與 Metal 把 95B MoE 塞進 23 GiB 記憶體",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Inferrax+Rust+Metal+95B+MoE+Hacker+News",
+        "summary": "Show HN 熱議逾 300 點，作者從零寫 Rust 與 Metal 4.1 推論引擎，不載入全部專家、改用有上限的快取按需抓取，宣稱 95B-A7B 模型在 Apple Silicon 只用 23.19 GiB 且比 MLX 快 1.55 倍，限制是僅支援 macOS 與少數模型家族"
+      },
+      {
+        "title": "Neutrino-2 把 26B 推理模型壓到 4.8 GB，社群要求獨立驗證",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Neutrino-2+Fermion+4.8+GB+LocalLLaMA",
+        "summary": "Fermion 宣稱壓縮後保留官方版 98.8% 準確率、16 GB 無風扇 MacBook Air 可跑每秒約 102 token 且 131K 上下文只用 6.3 GB 記憶體，但數字全為廠商自測、無 GGUF 版且授權限制商用，r/LocalLLaMA 與 HN 都在等第三方複測"
+      },
+      {
+        "title": "NVIDIA NOCA 登 GitHub 熱門：把電腦代理關進隔離桌面跑",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=NVIDIA+NOCA+GitHub+Trending",
+        "summary": "12 月 24 日單日新增約 2,957 星，Apache-2.0 研究工具包把代理放在隔離虛擬機與沙箱裡操作桌面、瀏覽器與終端，權限管制寫在模型之外且每步可稽核，但仍是 0.0.2 版研究軟體、不是一般桌面助理"
+      },
+      {
+        "title": "alibaba/open-code-review 持續熱門：該 deterministic 的步驟不交給模型猜",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=alibaba+open-code-review+GitHub+Trending",
+        "summary": "阿里內部用了兩年的 AI 審查 CLI 已開源並在 12 月 24 日釋出 v1.15.1，選檔、規則比對與留言定位由 Go 程式固定執行，模型只負責讀檔與推理，可獨立跑也可掛進 Claude Code、Codex 等代理，需要 Git 2.41 以上"
+      }
+    ],
+    "videos": [
+      {
+        "title": "【EP88】🆕Google Gemini Helium 來了！我叫它做 3D 外送遊戲，3 分鐘就能玩，不用寫程式",
+        "url": "https://www.youtube.com/watch?v=QgoFEgFrsT8",
+        "channel": "iPAS陪跑師 X Stan",
+        "duration": "05:21",
+        "publishDate": "2026-12-23",
+        "keyword": "Gemini Helium",
+        "summary": "一段話做出能玩的 3D 台灣夜市外送遊戲、再一句話改跨年版，並實測讀勞動基準法回答問題，也提醒同題連跑三次 Helium 反而比前代慢"
+      },
+      {
+        "title": "別再只會丟一句話給 AI！Claude Code 時代，工程師真正該做的事｜AI知識點",
+        "url": "https://www.youtube.com/watch?v=uW1V1EgnKUA",
+        "channel": "Dent | 工程懶一點",
+        "duration": "07:53",
+        "publishDate": "2026-12-23",
+        "keyword": "Claude Code",
+        "summary": "從 Claude Code 程式幾乎全由 AI 寫、負責人半年不讀程式碼談起，整理工程師該把時間花在開工前想清楚需求與定驗收標準"
+      },
+      {
+        "title": "Gemini Helium 教學：長文件與簡報 3 招實測，隱私與防盜刷提醒",
+        "url": "https://www.youtube.com/watch?v=OVk_gdHSEtc",
+        "channel": "AI 條條通",
+        "duration": "05:13",
+        "publishDate": "2026-12-21",
+        "keyword": "Gemini Helium",
+        "summary": "用讀長 PDF 標頁碼、做簡報大綱只改指定頁、先問再改三招教你自己測 Helium，並提醒免費版資料使用與 API 金鑰防盜刷"
+      },
+      {
+        "title": "ChatGPT、Gemini、Claude 免費版怎麼選？上班族 5 大任務官方規格比較＋訓練設定與回饋例外一次看",
+        "url": "https://www.youtube.com/watch?v=rjrKrdnwnS4",
+        "channel": "派派AI實用研究所",
+        "duration": "10:52",
+        "publishDate": "2026-12-18",
+        "keyword": "Claude",
+        "summary": "攤開三家免費版官方規格，用寫信、長文件、互動報告等五大上班任務比較，並逐家拆訓練設定與意見回饋的資料保留例外"
+      }
+    ]
+  },
+  {
     "community": [
       {
         "source": "Hacker News",
