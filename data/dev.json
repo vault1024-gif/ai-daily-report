@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-25",
+    "note": "",
+    "items": [
+      {
+        "url": "https://vinish.dev/rust-1-101-0-released-optimize-trim-paths",
+        "why": "trim-paths 讓發佈的執行檔不再洩漏建置者的家目錄路徑，也讓不同機器建置更容易重現",
+        "title": "Rust 1.101.0 發佈：#[optimize] 逐函式最佳化、Cargo trim-paths 穩定",
+        "source": "Vinish.Dev",
+        "summary": "12/24 發佈的穩定版讓 #[optimize(size|speed|none)] 正式可用，Cargo 的 trim-paths 可把絕對路徑從 panic 訊息與除錯資訊移除，git 相依改用系統 git CLI 抓取，另新增 std::sync::SyncView",
+        "category": "Rust"
+      },
+      {
+        "url": "https://blog.ostorlab.co/forgejo-actions-flaw-secrets-cve-2026-159194.html",
+        "why": "自架 Forgejo 且開著 Actions 的人要立刻升級，升級前先關 Actions 並檢查有無 base 不是真分支的 PR",
+        "title": "Forgejo 已被利用漏洞 CVE-2026-159194 修復版出爐：15.0.15／17.0.5",
+        "source": "Ostorlab",
+        "summary": "昨天還沒有修復版的 Forgejo Actions 漏洞已編號 CVE-2026-159194（CVSS 9.9），PR 可把 base 設成非分支的 commit 參照，讓 pull_request_target workflow 帶著倉庫 secrets 執行，12/23 晚間已發佈 15.0.15 與 17.0.5 修復，16.x 無修復版須升 17.0.5",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
+        "why": "舊 ARM32 板子的主線支援正式收尾，Apple 與 RISC-V 新晶片則開始有主線路徑可用",
+        "title": "Linux 7.5 合併大批 SoC 更新：刪 5.4 萬行舊 ARM32、Apple M5 與 RISC-V 新平台進主線",
+        "source": "Phoronix",
+        "summary": "Linux 7.5 的 SoC tree 合併比 7.4 週期大約五成，移除多數 Device Tree 之前的 ARM32 board files 與 No MMU、ARM1136r2 平台支援共約 5.4 萬行，同時加入 Apple M4 Pro／M4 Max／M5 初期支援、Tenstorrent Atlantis 等 RISC-V 平台，樹莓派 PMIC 驅動也終於進主線",
+        "category": "Linux／ARM64／RISC-V"
+      },
+      {
+        "url": "https://www.phoronix.com/news/Mold-3.1-Linker",
+        "why": "大型專案的連結時間常是建置瓶頸，Mold 現在三大平台都能試",
+        "title": "高速 linker Mold 3.1 支援 macOS 與 Windows（beta），Chromium 連結快 1.7 到 5 倍",
+        "source": "Phoronix",
+        "summary": "以 Rust 重寫的 Mold 3.1 在 Linux／ELF 之外新增 macOS 與 Windows beta 支援，已能連結 Chromium 與 Clang，專案數據顯示 macOS 連 Chromium 比 Apple ld 快 1.7 倍、Windows 比 lld-link 快 4 到 5 倍，另加 ARM64 control flow protection 與 --compact-debug",
+        "category": "開源／Rust"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "note": "",
     "items": [
