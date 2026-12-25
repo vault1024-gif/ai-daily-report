@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-26",
+    "note": "",
+    "items": [
+      {
+        "url": "https://tsnmedia.org/anacron-debian-backdoor-cve/",
+        "why": "用 Debian testing、Ubuntu 26.10 或 Kali 的人要確認 anacron 已升到修復版，這是供應鏈審查的警訊",
+        "title": "Debian anacron 後門藏了一年：CVE-2026-159651 可用特定檔案以 root 執行",
+        "source": "TSN",
+        "summary": "Google Security 12/24 揭露 anacron 2.3-46 到 2.3-53 藏有後門，2025 年 12 月藉修 bug 的變更進到 Debian testing／unstable、Ubuntu 26.10 與 Kali，特定 4KB 檔案符合藏在錯誤訊息裡的 hash 時會以 root 執行且不留日誌，Debian 已在 2.3-53.1 還原該變更，Debian stable 未受影響",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "why": "Temurin 是最常用的免費 JDK 之一，CI 有抓 Temurin 的人要核對下載來源與 checksum",
+        "title": "Eclipse Adoptium 簽章金鑰外洩，Temurin 17 下載連結曾被改向外部主機",
+        "source": "The Hacker News",
+        "summary": "12/24 兩個 Adoptium bot 帳號把 CI secrets（含 marketplace 簽章金鑰）印進公開 GitHub Actions 日誌，隨後 Temurin 17.0.21.1+2 Linux x64 的下載連結被改到外部主機約四分鐘並帶有效簽章，官方已輪換受影響 secrets，研究人員未發現 Temurin 發佈檔被改",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://www.linuxcompatible.org/story/distrobox-20-release-complete-go-rewrite-of-popular-linux-container-tool/",
+        "why": "在主系統裡跑其他發行版工具鏈的人，升級不用改既有腳本與容器",
+        "title": "Distrobox 2.0 發佈：shell scripts 全面改寫成 Go 單一執行檔",
+        "source": "Linux Compatible",
+        "summary": "12/25 發佈的 Distrobox 2.0 把原本的 POSIX shell scripts 改寫成單一靜態連結 Go binary，CLI 參數、設定檔與 v1 容器保持相容，新增 distrobox migrate、真正的端到端測試與更好的 NVIDIA／AMD ROCm 支援",
+        "category": "Linux／開源"
+      },
+      {
+        "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
+        "why": "SVT-AV1 是 AV1 編碼主力，SVT-AV2 是 AV2 能否普及的關鍵一塊",
+        "title": "SVT-AV2 v0.1 首個正式版：AV2 CPU 編碼器支援 x86_64 與 ARM64",
+        "source": "Phoronix",
+        "summary": "AOMedia 的 SVT-AV2 在平安夜標記 v0.1，成為新一代 AV2 影片格式的首個正式版 CPU 編碼器，由 Intel 等組織開發，x86_64 與 ARM64 都可運作，目標涵蓋 VOD、即時通訊、直播與靜態圖片",
+        "category": "開源／x86-64／ARM64"
+      },
+      {
+        "url": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
+        "why": "RVA23 是 Ubuntu 等發行版認定的 RISC-V 現代基準，之後判斷板子夠不夠格一行指令就好",
+        "title": "Linux 7.5 讓 RISC-V 查 RVA23 支援變簡單：grep /proc/cpuinfo 就好",
+        "source": "Phoronix",
+        "summary": "Linux 7.5 合併 RISC-V RVA23 報告，/proc/cpuinfo 新增 isa bases 與 hart isa bases 兩行，符合的機器會出現 rva23u64，也可透過 hwprobe 查詢，不必再逐項檢查每個必要 extension，穩定版預計 2 月底推出",
+        "category": "Linux／RISC-V"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "note": "",
     "items": [
