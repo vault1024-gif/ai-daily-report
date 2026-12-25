@@ -1,5 +1,153 @@
 [
   {
+    "community": [
+      {
+        "source": "Hacker News",
+        "summary": "官方稱 16GB 無風扇 MacBook Air 可跑逾 100 tok/s 並保留 98.8% 精度，社群實測提醒它是 Inkling-2-Mini 再量化、無 GGUF、商用有營收與募資門檻",
+        "title": "Neutrino-2：26B 推理壓進 4.8GB，HN 質疑授權與閉源 runtime",
+        "url": "https://www.google.com/search?q=Neutrino-2+Hacker+News"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "12 月 25 日熱門專案，用作業系統沙箱限制程序可讀寫的資料夾與可連的網域，給代理與本機 MCP 伺服器加邊界，仍是 beta 研究預覽",
+        "title": "anthropics/sandbox-runtime 登上 GitHub Trending",
+        "url": "https://www.google.com/search?q=anthropics%2Fsandbox-runtime"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "在隔離目標機上執行桌面、瀏覽器與終端任務的研究工具，社群提醒先用備用 VM 試，不要直接給主力筆電",
+        "title": "NVIDIA/NOCA：開源電腦操作代理單日新增約 1,669 星",
+        "url": "https://www.google.com/search?q=NVIDIA%2FNOCA"
+      },
+      {
+        "source": "GitHub Trending",
+        "summary": "12 月 25 日 GitHub Trending 增星最高，桌面、手機與遠端都能指揮 Claude Code、Codex 等代理艦隊",
+        "title": "stablyai/orca：用自己的訂閱跑一整隊寫程式代理",
+        "url": "https://www.google.com/search?q=stablyai%2Forca"
+      }
+    ],
+    "date": "2026-12-26",
+    "globalKeywords": [
+      {
+        "keyword": "Ling-3.3-flash",
+        "summary": "螞蟻 inclusionAI 以 MIT 授權開放的 560B 多模態模型，1M 上下文但自架需多張大顯存 GPU",
+        "url": "https://www.google.com/search?q=Ling-3.3-flash"
+      },
+      {
+        "keyword": "HappyShrimp 2.0",
+        "summary": "阿里音樂生成模型新版，一次最長 10 分鐘且可局部改單句歌詞",
+        "url": "https://www.google.com/search?q=HappyShrimp+2.0"
+      },
+      {
+        "keyword": "vLLM v0.36.0",
+        "summary": "開源推論引擎新版，Qwen4 MoE 跨三家硬體並加 Anthropic 相容端點",
+        "url": "https://www.google.com/search?q=vLLM+v0.36.0"
+      },
+      {
+        "keyword": "Neutrino-2",
+        "summary": "26.4B 推理模型壓到 4.8GB，HN 熱議速度與授權限制",
+        "url": "https://www.google.com/search?q=Neutrino-2"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "summary": "Anthropic 旗艦新版，台灣創作者持續實測 3D 與文件任務",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "summary": "Google 快速主力模型，免費版自動選用與長文件表現受關注",
+        "url": "https://www.google.com/search?q=Gemini+Helium"
+      },
+      {
+        "keyword": "ChatGPT Skydive",
+        "summary": "用語音叫 ChatGPT 操作電腦，台灣實測打遊戲、比價與改簡報",
+        "url": "https://www.google.com/search?q=ChatGPT+Skydive"
+      },
+      {
+        "keyword": "GLM-5.4",
+        "summary": "Z.ai 754B 旗艦開放權重，硬體需求與授權條款成討論焦點",
+        "url": "https://www.google.com/search?q=GLM-5.4"
+      },
+      {
+        "keyword": "NVIDIA NOCA",
+        "summary": "NVIDIA 開源電腦操作代理，在隔離機器上跑桌面與瀏覽器任務",
+        "url": "https://www.google.com/search?q=NVIDIA+NOCA"
+      },
+      {
+        "keyword": "anthropics sandbox-runtime",
+        "summary": "Anthropic 開源沙箱工具，不用容器就限制代理的檔案與網路存取",
+        "url": "https://www.google.com/search?q=anthropics+sandbox-runtime"
+      }
+    ],
+    "radar": [
+      {
+        "availability": "台灣可直接從 Hugging Face 下載權重自架，尚無官方 API 與價格，完整 1M 上下文需約 8 張 141GB 等級 GPU，一般電腦跑不動",
+        "title": "螞蟻 inclusionAI 開放 Ling-3.3-flash 權重：560B 多模態、1M 上下文、MIT 授權",
+        "what": "12 月 24 日權重上 Hugging Face、25 日模型卡補齊，560B 總參數、每 token 啟用 25B，文字、圖片、影片輸入，1M 上下文，FP8 權重約 566.7GB，官方自報 Artificial Analysis 指數 41 分",
+        "why": "MIT 授權可自由下載商用，大型多模態模型自架門檻再降，但分數多為自報、獨立驗證還少"
+      },
+      {
+        "availability": "目前以中國大陸 PC 網頁、Android 與北京區 API 為主、無免費額度，台灣能不能直接註冊使用未公布，先不要假設可用",
+        "title": "阿里 HappyShrimp 2.0 上線：一次生成 10 分鐘歌曲、單句歌詞可局部改",
+        "what": "12 月 25 日發布的音樂生成模型，文字或最多 3 段參考音訊生成 10 秒到 10 分鐘、44.1kHz MP3／WAV，支援人聲模仿、雙人合唱與秒級局部改歌詞旋律，API 每首 0.2 元人民幣、加參考音訊 0.4 元",
+        "why": "音樂生成從抽卡式整首重生走向可逐句修改，價格也低到可大量試作短影音與 Podcast 配樂"
+      },
+      {
+        "availability": "台灣可免費下載開源版與 Docker 映像自架，Qwen4 MoE 的 NVFP4 KV cache 目前限 SM90／SM100，GLM-5.4 仍要 v0.37 nightly，升級前先看移除項目",
+        "title": "vLLM v0.36.0 發布：Qwen4 MoE 跨 NVIDIA、AMD、Intel 都能跑",
+        "what": "12 月 25 日釋出，1,055 個 commits，新增 Qwen4 MoE 跨硬體支援、Hopper 原生 FP8 KV cache、Rust 前端 Anthropic /v1/messages 端點，並移除部分舊 kernel",
+        "why": "自架開源模型的人升級後能用更少顯存跑長上下文，也能用 Claude 相容介面接既有工具"
+      }
+    ],
+    "videos": [
+      {
+        "channel": "追日Gucci-AI效率革命聯盟",
+        "duration": "13:37",
+        "keyword": "Claude Opus 5.6",
+        "publishDate": "2026-12-25",
+        "summary": "逐項示範 Claude 8 個新功能在哪開、哪些方案能用與台灣可用範圍，含語音快速撰寫改回繁體的實測提醒",
+        "title": "Claude 一口氣又多了 8 個新功能，打字改用講的、手機桌面也能放｜逐項教你怎麼開，13 分鐘看完",
+        "url": "https://www.youtube.com/watch?v=4aKNqf-EyfQ"
+      },
+      {
+        "channel": "Dennis 工程日常 EngDaily",
+        "duration": "05:53",
+        "keyword": "GLM-5.4",
+        "publishDate": "2026-12-25",
+        "summary": "整理 Claude 5.6 進 Copilot 的資料保留條件、ChatGPT 生成音效與 GLM-5.4 開放權重條款變化",
+        "title": "Claude Opus 5.6、Sonnet 5.6 進 Copilot：部分公司開 Opus 要先同意留資料｜ChatGPT 生成音效｜GLM-5.4 開放權重｜AI 日報 12/25",
+        "url": "https://www.youtube.com/watch?v=5DsxI5WfUms"
+      },
+      {
+        "channel": "小賴我想想",
+        "duration": "19:09",
+        "keyword": "ChatGPT Skydive",
+        "publishDate": "2026-12-22",
+        "summary": "全程用講的叫 Skydive 操作 Windows 做六件事，含打暗黑 2 改存檔、三家比價、AutoCAD 與試算表，並提醒 Plus 每週額度",
+        "title": "叫 ChatGPT 打暗黑 2，沒錢買紅水它自己去改存檔？Skydive 中文實測 | 動手做",
+        "url": "https://www.youtube.com/watch?v=Yy6e5E5hGIA"
+      },
+      {
+        "channel": "野懂了",
+        "duration": "07:37",
+        "keyword": "Claude Opus 5.6",
+        "publishDate": "2026-12-22",
+        "summary": "對照 Claude 5.6 與只給受邀企業的 GPT-Ada，講清免費版換 Sonnet 5.6、3D Builds 方案與高風險題轉舊模型的爭議",
+        "title": "Claude Opus 5.6 同天回擊 GPT-Ada！免費版能用什麼？｜AI 野懂快報 B09",
+        "url": "https://www.youtube.com/watch?v=m5dpD4SIYsE"
+      },
+      {
+        "channel": "AI 好友實驗室",
+        "duration": "07:44",
+        "keyword": "Gemini Helium",
+        "publishDate": "2026-12-20",
+        "summary": "說明 Gemini App 各方案可讀長度、台灣可用入口與 Agent 尚未開放，並提醒獨立評測錯誤率上升要逐項核對",
+        "title": "Gemini Helium 五週就換主力！台灣哪裡用得到、要小心什麼",
+        "url": "https://www.youtube.com/watch?v=QbiCNLKouBo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "radar": [
       {
