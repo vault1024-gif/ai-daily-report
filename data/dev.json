@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-27",
+    "note": "",
+    "items": [
+      {
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "why": "有對外開 Adminer 的人要換成 6.3.4 並確認容器裡的實際版本，只拉 latest 不夠",
+        "title": "Adminer 重大漏洞 GHSA-ppcf-545x-q33p：免帳號可從登入頁執行程式碼，6.3.4 已修復",
+        "source": "The Hacker News",
+        "summary": "12/25 發佈的 Adminer 6.3.4 修復 CVSS 9.8 的免登入遠端執行漏洞，6.3.3 以前全受影響，攻擊經 PDO PostgreSQL 驅動在驗證登入前就連線，官方 Docker 映像 latest 當時仍是受影響的 6.3.2",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+        "why": "有裝到這些版本並 import 過的環境要當成已入侵，輪換憑證並重建，光解除安裝清不掉持久化",
+        "title": "AdalFlow 遭植入憑證竊取程式：PyPI 上 1.1.5 到 1.1.13 共 9 版 import 就中招",
+        "source": "StepSecurity",
+        "summary": "12/24 晚間有人用維護者帳號在兩小時內上架 9 個 GitHub 倉庫不存在的 adalflow 版本，import 時會下載第二階段程式竊取雲端、Git、SSH 等憑證並植入持久化，PyPI 已在 12/25 凌晨下架，乾淨版是 1.1.4",
+        "category": "資安／Python"
+      },
+      {
+        "url": "https://www.swarchitect.net/en/linux-kernel-dirty-wrap-cve-2026-145930-2026-12/",
+        "why": "Ubuntu 多人共用或跑 CI 的機器要先擋 tls 模組載入，等修復核心出來再更新重開機",
+        "title": "Linux 核心 Dirty Wrap CVE-2026-145930：公開提權 exploit 已出，Ubuntu 到 12/26 仍無修復核心",
+        "source": "SW Architect",
+        "summary": "kTLS 複製游標錯誤讓一般使用者能改寫唯讀檔的 page cache 取得 root（CVSS 7.8），12/16 已公開 exploit，Debian、RHEL 等已出修復核心，但 12/26 查核時 Ubuntu 20.04、22.04、24.04 仍標示 Vulnerable，26.04 與 26.10 修復準備中",
+        "category": "資安／Linux"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "note": "",
     "items": [
