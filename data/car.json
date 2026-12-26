@@ -1,145 +1,150 @@
 [
- {
-  "date": "2026-12-25",
-  "note": "今日無重大新車消息",
-  "items": []
- },
- {
-  "date": "2026-12-24",
-  "note": "",
-  "items": [
-   {
-    "img": "",
-    "url": "https://speed.ettoday.net/news/3292597",
-    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
-    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
-    "source": "ETtoday 車雲",
-    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
-    "category": "汽車／Benz",
-    "_srcs": [
-     "Duet"
+  {
+    "date": "2026-12-26",
+    "note": "今日無重大新車消息",
+    "items": []
+  },
+  {
+    "date": "2026-12-25",
+    "note": "今日無重大新車消息",
+    "items": []
+  },
+  {
+    "date": "2026-12-24",
+    "note": "",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
+        "url": "https://c.8891.com.tw/news/bmw/x5/23059",
+        "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
+        "title": "大改款 BMW X5／iX5 預告 2027/1/15 台灣上市，iX5 經銷預售 398 萬起",
+        "source": "8891新車",
+        "summary": "・汎德發出媒體邀請函，新世代 X5 將於 2027 年 1 月 15 日在台發表，首批或趕農曆年前交車\n・燃油與純電各 2 等級：X5 40 xDrive Excellence／M Sport 預售價待公布，iX5 60 xDrive Excellence 398 萬、M Sport 428 萬（經銷端情報）\n・X5 40 搭載 3.0 升直六渦輪 400hp／55.1kgm，加 18hp 48V 輕油電，8 速手自排四驅\n・iX5 60 雙馬達四驅 578hp／82.1kgm，145.8kWh 電池、WLTP 續航最高 850km，獨享前行李廂與 V2L 供電\n・全車系標配飾光水箱護罩、17.9 吋中控加 14.6 吋副駕螢幕、全景天窗、360 度環景與 Level 2 駕駛輔助",
+        "category": "汽車／BMW",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "",
+        "url": "https://speed.ettoday.net/news/3292597",
+        "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
+        "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
+        "source": "ETtoday 車雲",
+        "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
+        "category": "汽車／Benz",
+        "_srcs": [
+          "Duet"
+        ]
+      }
     ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
-    "url": "https://c.8891.com.tw/news/bmw/x5/23059",
-    "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
-    "title": "大改款 BMW X5／iX5 預告 2027/1/15 台灣上市，iX5 經銷預售 398 萬起",
-    "source": "8891新車",
-    "summary": "・汎德發出媒體邀請函，新世代 X5 將於 2027 年 1 月 15 日在台發表，首批或趕農曆年前交車\n・燃油與純電各 2 等級：X5 40 xDrive Excellence／M Sport 預售價待公布，iX5 60 xDrive Excellence 398 萬、M Sport 428 萬（經銷端情報）\n・X5 40 搭載 3.0 升直六渦輪 400hp／55.1kgm，加 18hp 48V 輕油電，8 速手自排四驅\n・iX5 60 雙馬達四驅 578hp／82.1kgm，145.8kWh 電池、WLTP 續航最高 850km，獨享前行李廂與 V2L 供電\n・全車系標配飾光水箱護罩、17.9 吋中控加 14.6 吋副駕螢幕、全景天窗、360 度環景與 Level 2 駕駛輔助",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Muse"
+  },
+  {
+    "date": "2026-12-23",
+    "note": "",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/1.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/342856",
+        "why": "經典 CB400 四缸以黃牌級距回歸台灣，399c.c. 加電子離合器是同級少見組合",
+        "title": "Honda CB400 Super Four／CBR400R Four 四缸黃牌 39.9 萬起，12 月到港",
+        "source": "地球黃金線",
+        "summary": "・2027 年式 CB400 Super Four E-Clutch 與 CBR400R Four E-Clutch 首度在台公開亮相，台灣本田已釋出預售資訊，預計 2026 年 12 月到港\n・兩款皆搭載 399c.c. 次世代四缸引擎，結合 E-Clutch 電子離合器與 TBW 電子油門，保留四缸運轉質感又降低操作負擔\n・CB400 Super Four 售價 39.9 萬元，三色；CBR400R Four 售價 43.9 萬元，兩色\n・前 100 名下訂者可獲限量專屬傳奇紀念套組",
+        "category": "黃牌檔車／Honda",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/2.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/343154",
+        "why": "旗艦七人座休旅改款接單啟動，座艙與 Maybach 動力都大幅升級",
+        "title": "賓士 GLS 二度改款台灣準備接單，Maybach 升級 GLS 680 V8（12/15）",
+        "source": "地球黃金線",
+        "summary": "・二度小改款 GLS 經銷端已傳出接單資訊，維持 GLS 450 4Matic 單一編成，2027 年 1 月起生產，接單價待揭曉，正式登台時間未公布\n・GLS 450 首度標配三芒星立標、發光鍍鉻橫柵水箱護罩與 21 吋輪圈，AMG Line 外觀套件免費選配\n・座艙換 MBUX Superscreen 三螢幕（含副駕 12.3 吋防窺螢幕），標配 Nappa 真皮、5 區恆溫、Burmester 3D 音響與全景天窗\n・動力 3.0 升直六渦輪 381 匹＋48V 輕油電 23 匹，9 速手自排、4Matic、Airmatic 氣壓懸吊\n・Maybach GLS 由 600 升級為 680 4Matic，新 4.0 升 V8 雙渦輪 612 匹、86.7 公斤米",
+        "category": "汽車／Benz",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "",
+        "url": "https://auto.ltn.com.tw/news/33769",
+        "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
+        "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
+        "source": "自由時報汽車頻道",
+        "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
+        "category": "汽車／BMW",
+        "_srcs": [
+          "Duet"
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "date": "2026-12-23",
-  "note": "",
-  "items": [
-   {
-    "img": "",
-    "url": "https://auto.ltn.com.tw/news/33769",
-    "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
-    "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
-    "source": "自由時報汽車頻道",
-    "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Duet"
+  },
+  {
+    "date": "2026-12-22",
+    "note": "",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/1.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/343185",
+        "why": "BMW 旗艦房車在台改款，純電 i7 電池科技同步升級",
+        "title": "小改款 BMW 7 Series 台灣上市，485 萬起（12/16）",
+        "source": "地球黃金線",
+        "summary": "・定位：G70 旗艦房車小改款，燃油與純電 i7 同步上市，外觀小修、座艙大改\n・售價級距：燃油 735 Luxury 485 萬、740 Luxury 609 萬、740 Excellence 649 萬；i7 50 xDrive 619 萬、i7 M70 928 萬\n・動力規格：燃油 3.0 升直六加 48V，735 為 272hp、740 為 400hp；i7 雙馬達四驅 455hp 起，M70 達 680ps、零百 3.8 秒\n・與舊款差異：換 Neue Klasse 全景座艙與 17.9 吋中控，副駕首創 14.6 吋專屬螢幕；i7 電池增至 118.1kWh，續航最高 726 公里、快充升至 250kW\n・上市交車：12/16 台灣上市接單，最快 2027 年 1 月交車",
+        "category": "汽車／BMW",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/2.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/342793",
+        "why": "Benz 純電休旅陣容一次補齊，入手門檻降到 199 萬",
+        "title": "賓士純電 GLC 與大改款 GLB 台灣發表，199 萬起（11/19）",
+        "source": "地球黃金線",
+        "summary": "・定位：賓士純電休旅雙線齊發，純電 GLC 走豪華中型級距，大改款 GLB 補齊入門七座市場\n・售價級距：純電 GLC 四車型 254–333 萬，新增單馬達後驅 GLC 250 拉低門檻；GLB 純電 199–241 萬、油電 215–236 萬\n・動力規格：GLC 全系 800V 架構、快充最高 330kW，雙馬達版 421–489 匹，GLC 400 續航 715 公里；GLB 純電 224–272 匹、續航最高 633 公里，油電為 1.5 升渦輪加 48V\n・與舊款差異：GLC 為純電專屬平台、車身放大，發光水箱護罩與三芒星頭燈是招牌；GLB 提供五座與 5+2 七座，行李廂最大 1,715 公升\n・上市交車：11/19 台灣發表，新增車型預計 2027 年第二季起陸續交車",
+        "category": "汽車／Benz",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/3.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/342978",
+        "why": "等 Cybertruck 的台灣買家確定等不到，屬停產層級大事",
+        "title": "Tesla Cybertruck 台灣取消訂單，訂金全退（11 月）",
+        "source": "地球黃金線",
+        "summary": "・定位：純電皮卡 Cybertruck 確定無緣台灣，屬停產層級大事，早期預購者等不到車\n・原因：台灣法規限制一直無法上市，加上原廠準備停產，台灣特斯拉全面取消訂單\n・補償方式：訂金全額退還，轉訂 Model 3 或 Model Y 可享 8 年免費頂級連線服務\n・後續動向：台灣特斯拉另安排無人計程車 Cybercab 來台巡迴展出，延續話題熱度",
+        "category": "汽車／Tesla",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/4.webp",
+        "url": "https://speed.ettoday.net/news/3284395",
+        "why": "白牌冒險檔車新選擇，市區通勤加假日輕越野",
+        "title": "Honda Hunter Cub CT125 首度引進台灣，16.3 萬（12/07）",
+        "source": "ETtoday 車雲",
+        "summary": "・定位：白牌冒險檔車，Hunter Cub CT125 首度由台灣本田正式引進，南臺車展實車亮相\n・售價與車色：建議售價 16.3 萬，閃耀紅、消光棕、行星黑三色，預計 2027 年 2 月到港交車\n・車款特色：少了 Super Cub 的腿部護板，上繞排氣管、下護板、鋼絲框與巧克力胎，市區通勤之餘具備輕越野身手\n・同場加映：Monkey 酷洛米限量聯名版 16.8 萬、僅 30 輛，油箱左右兩側表情不同\n・陣容變化：台灣本田白牌車款擴大到 4 款，臘腸狗 DAX 125 已送驗、預期接續登場",
+        "category": "白牌檔車／Honda",
+        "_srcs": [
+          "Muse"
+        ]
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/5.webp",
+        "url": "https://cars.tvbs.com.tw/car-news/343140",
+        "why": "白牌復古檔車熱門款延後，預購的人要多等三個月",
+        "title": "Kawasaki W230／Meguro S1 認證出包，交車延至 2027 年 2 月（12/14）",
+        "source": "地球黃金線",
+        "summary": "・定位：白牌復古檔車雙車型，W230 售價 21.8 萬、Meguro S1 售價 23.8 萬，年度配額 599 輛限量供應\n・延誤原因：認證單位誤用大型重機測試數據送審，遭主管機關退回要求重新提交，原訂 11 月交車跳票\n・處理進度：台崎改採多輛車分項同步送測壓縮時程，力拚農曆年前取得證書，2027 年 2 月交車是目前相對有把握的時間點\n・補償方案：2026/4/15 前預購並完成交車者，前 3 次回廠保養免費，含機油、機油芯、點檢與工資\n・車主反應：不少人 3 月就訂車、等近一年，抱怨熱情消退並詢問轉單，補償範圍也被要求放寬",
+        "category": "白牌檔車／Kawasaki",
+        "_srcs": [
+          "Muse"
+        ]
+      }
     ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/1.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/342856",
-    "why": "經典 CB400 四缸以黃牌級距回歸台灣，399c.c. 加電子離合器是同級少見組合",
-    "title": "Honda CB400 Super Four／CBR400R Four 四缸黃牌 39.9 萬起，12 月到港",
-    "source": "地球黃金線",
-    "summary": "・2027 年式 CB400 Super Four E-Clutch 與 CBR400R Four E-Clutch 首度在台公開亮相，台灣本田已釋出預售資訊，預計 2026 年 12 月到港\n・兩款皆搭載 399c.c. 次世代四缸引擎，結合 E-Clutch 電子離合器與 TBW 電子油門，保留四缸運轉質感又降低操作負擔\n・CB400 Super Four 售價 39.9 萬元，三色；CBR400R Four 售價 43.9 萬元，兩色\n・前 100 名下訂者可獲限量專屬傳奇紀念套組",
-    "category": "黃牌檔車／Honda",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/2.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/343154",
-    "why": "旗艦七人座休旅改款接單啟動，座艙與 Maybach 動力都大幅升級",
-    "title": "賓士 GLS 二度改款台灣準備接單，Maybach 升級 GLS 680 V8（12/15）",
-    "source": "地球黃金線",
-    "summary": "・二度小改款 GLS 經銷端已傳出接單資訊，維持 GLS 450 4Matic 單一編成，2027 年 1 月起生產，接單價待揭曉，正式登台時間未公布\n・GLS 450 首度標配三芒星立標、發光鍍鉻橫柵水箱護罩與 21 吋輪圈，AMG Line 外觀套件免費選配\n・座艙換 MBUX Superscreen 三螢幕（含副駕 12.3 吋防窺螢幕），標配 Nappa 真皮、5 區恆溫、Burmester 3D 音響與全景天窗\n・動力 3.0 升直六渦輪 381 匹＋48V 輕油電 23 匹，9 速手自排、4Matic、Airmatic 氣壓懸吊\n・Maybach GLS 由 600 升級為 680 4Matic，新 4.0 升 V8 雙渦輪 612 匹、86.7 公斤米",
-    "category": "汽車／Benz",
-    "_srcs": [
-     "Muse"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-12-22",
-  "note": "",
-  "items": [
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/1.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/343185",
-    "why": "BMW 旗艦房車在台改款，純電 i7 電池科技同步升級",
-    "title": "小改款 BMW 7 Series 台灣上市，485 萬起（12/16）",
-    "source": "地球黃金線",
-    "summary": "・定位：G70 旗艦房車小改款，燃油與純電 i7 同步上市，外觀小修、座艙大改\n・售價級距：燃油 735 Luxury 485 萬、740 Luxury 609 萬、740 Excellence 649 萬；i7 50 xDrive 619 萬、i7 M70 928 萬\n・動力規格：燃油 3.0 升直六加 48V，735 為 272hp、740 為 400hp；i7 雙馬達四驅 455hp 起，M70 達 680ps、零百 3.8 秒\n・與舊款差異：換 Neue Klasse 全景座艙與 17.9 吋中控，副駕首創 14.6 吋專屬螢幕；i7 電池增至 118.1kWh，續航最高 726 公里、快充升至 250kW\n・上市交車：12/16 台灣上市接單，最快 2027 年 1 月交車",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/2.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/342793",
-    "why": "Benz 純電休旅陣容一次補齊，入手門檻降到 199 萬",
-    "title": "賓士純電 GLC 與大改款 GLB 台灣發表，199 萬起（11/19）",
-    "source": "地球黃金線",
-    "summary": "・定位：賓士純電休旅雙線齊發，純電 GLC 走豪華中型級距，大改款 GLB 補齊入門七座市場\n・售價級距：純電 GLC 四車型 254–333 萬，新增單馬達後驅 GLC 250 拉低門檻；GLB 純電 199–241 萬、油電 215–236 萬\n・動力規格：GLC 全系 800V 架構、快充最高 330kW，雙馬達版 421–489 匹，GLC 400 續航 715 公里；GLB 純電 224–272 匹、續航最高 633 公里，油電為 1.5 升渦輪加 48V\n・與舊款差異：GLC 為純電專屬平台、車身放大，發光水箱護罩與三芒星頭燈是招牌；GLB 提供五座與 5+2 七座，行李廂最大 1,715 公升\n・上市交車：11/19 台灣發表，新增車型預計 2027 年第二季起陸續交車",
-    "category": "汽車／Benz",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/3.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/342978",
-    "why": "等 Cybertruck 的台灣買家確定等不到，屬停產層級大事",
-    "title": "Tesla Cybertruck 台灣取消訂單，訂金全退（11 月）",
-    "source": "地球黃金線",
-    "summary": "・定位：純電皮卡 Cybertruck 確定無緣台灣，屬停產層級大事，早期預購者等不到車\n・原因：台灣法規限制一直無法上市，加上原廠準備停產，台灣特斯拉全面取消訂單\n・補償方式：訂金全額退還，轉訂 Model 3 或 Model Y 可享 8 年免費頂級連線服務\n・後續動向：台灣特斯拉另安排無人計程車 Cybercab 來台巡迴展出，延續話題熱度",
-    "category": "汽車／Tesla",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/4.webp",
-    "url": "https://speed.ettoday.net/news/3284395",
-    "why": "白牌冒險檔車新選擇，市區通勤加假日輕越野",
-    "title": "Honda Hunter Cub CT125 首度引進台灣，16.3 萬（12/07）",
-    "source": "ETtoday 車雲",
-    "summary": "・定位：白牌冒險檔車，Hunter Cub CT125 首度由台灣本田正式引進，南臺車展實車亮相\n・售價與車色：建議售價 16.3 萬，閃耀紅、消光棕、行星黑三色，預計 2027 年 2 月到港交車\n・車款特色：少了 Super Cub 的腿部護板，上繞排氣管、下護板、鋼絲框與巧克力胎，市區通勤之餘具備輕越野身手\n・同場加映：Monkey 酷洛米限量聯名版 16.8 萬、僅 30 輛，油箱左右兩側表情不同\n・陣容變化：台灣本田白牌車款擴大到 4 款，臘腸狗 DAX 125 已送驗、預期接續登場",
-    "category": "白牌檔車／Honda",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-22/5.webp",
-    "url": "https://cars.tvbs.com.tw/car-news/343140",
-    "why": "白牌復古檔車熱門款延後，預購的人要多等三個月",
-    "title": "Kawasaki W230／Meguro S1 認證出包，交車延至 2027 年 2 月（12/14）",
-    "source": "地球黃金線",
-    "summary": "・定位：白牌復古檔車雙車型，W230 售價 21.8 萬、Meguro S1 售價 23.8 萬，年度配額 599 輛限量供應\n・延誤原因：認證單位誤用大型重機測試數據送審，遭主管機關退回要求重新提交，原訂 11 月交車跳票\n・處理進度：台崎改採多輛車分項同步送測壓縮時程，力拚農曆年前取得證書，2027 年 2 月交車是目前相對有把握的時間點\n・補償方案：2026/4/15 前預購並完成交車者，前 3 次回廠保養免費，含機油、機油芯、點檢與工資\n・車主反應：不少人 3 月就訂車、等近一年，抱怨熱情消退並詢問轉單，補償範圍也被要求放寬",
-    "category": "白牌檔車／Kawasaki",
-    "_srcs": [
-     "Muse"
-    ]
-   }
-  ]
- }
+  }
 ]
