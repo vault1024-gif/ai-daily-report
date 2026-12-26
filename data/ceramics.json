@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-26",
+    "note": "台灣展覽2則、世界陶瓷地2則、國際新聞1則",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/1.webp",
+        "url": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001117",
+        "title": "《不可回收的時尚。視錯覺》高蓮秀陶藝個展，台中免費展到1/6",
+        "source": "臺中市大墩文化中心",
+        "summary": "・展期2026/12/19至2027/1/6，9:00至21:00，臺中市大墩文化中心大墩藝廊（六），英才路600號，不售票\n・高蓮秀從加拿大返台定居出生地鶯歌，專研陶瓷捏塑、雕刻與釉藥，以半無光釉與仿真皮革風格建立識別，曾入選台灣陶藝獎與台灣國際陶藝雙年展\n・「不可回收的時尚」以陶仿皮革，談皮革製品不可回收、地球資源透支與物質欲望，主張減法生活",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/2.webp",
+        "url": "https://newtaipei.travel/zh-tw/calendar/detail/4138",
+        "title": "2027《親密之土．多孔邊界》臺日韓當代陶藝展，鶯歌1/20開展",
+        "source": "新北市觀光旅遊網",
+        "summary": "・展期2027/1/20至4/25，鶯歌陶瓷博物館3F特展室，文化路200號，票價依陶博館入館規定\n・相隔20年再次與日本岐阜縣現代陶藝美術館、韓國京畿道陶瓷美術館合作，三地創作者同場\n・主題談創作者與生長土地的羈絆，以及地方、文化、媒材與身份邊界如何被跨越，適合先排進行程",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/3.webp",
+        "url": "https://gomdoritravel.com/dest-icheon-activities/",
+        "title": "韓國利川 Icheon：600間工坊的陶瓷村，首爾出發約90分鐘",
+        "source": "Gomdori Travel",
+        "summary": "・京畿道利川是韓國陶瓷首都，2010年列UNESCO工藝創意城市，陶瓷村逾600間工坊，朝鮮白瓷曾供王室，高麗青瓷與白瓷是代表\n・陶瓷村免費逛，多數工坊可直接看拉坯；鄰近Cerapia與韓國陶瓷博物館聯票12,000韓元，週二至週日9:30至18:00，館藏約12,000件\n・首爾搭京江線加在地巴士約90分鐘，4至5月陶瓷節工坊開放最熱鬧，住宿會漲價",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/4.webp",
+        "url": "https://turkeytripplanner.com/guides/turkiye-hand-painted-tile-ceramic-villages-iznik-kutahya",
+        "title": "土耳其伊茲尼克 İznik：鄂圖曼藍白磁磚的故鄉",
+        "source": "Turkey Trip Planner",
+        "summary": "・伊斯坦堡東南湖畔小鎮，16世紀黃金期為蘇丹燒製宮殿與清真寺磁磚，藍色清真寺與托普卡匹宮都用它的磚\n・代表工藝是白色石英胎、鈷藍與綠松石色，後期加番茄紅，紋樣多鬱金香、康乃馨、風信子與saz葉，18世紀衰落後近幾十年復興\n・先看İznik Museum再逛主街工坊，多可看示範或1至3小時彩繪體驗；伊斯坦堡出發約2小時，適合一日遊或湖邊住一晚",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/5.webp",
+        "url": "https://loveinpottery.com/artist-opportunities/10th-marratxi-international-ceramics-biennial-call-for-entries-10th-marratxi-international-ceramics-biennial/",
+        "title": "西班牙第10屆Marratxí國際陶瓷雙年展徵件，12/30截止",
+        "source": "Love in Pottery",
+        "summary": "・馬略卡島Marratxí國際陶瓷競賽，12/30截止，全球個人與團體可投，每人一件未參賽過的原創陶瓷作品，含底座最大2公尺\n・單一獎金€10,000，得獎者須出席頒獎，作品歸市議會收藏；入選名單2027/1/19前通知\n・展覽2027/3/18至4/30在Sa Refinadora，入選作品須於2027/1/29至2/19送達",
+        "category": "國際新聞"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "note": "今日無國際陶瓷大事",
     "items": [
