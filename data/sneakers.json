@@ -1,726 +1,748 @@
 [
-  {
-    "date": "2026-12-25",
-    "sneakers": [
-      {
-        "img": "https://static.nike.com/a/images/t_prod_ls/w_1920,c_limit/5eff2e3b-7858-4022-a598-3aaf7550ac14/air-jordan-3-black-and-fire-red-ix0198-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
-        "url": "https://www.nike.com/tw/launch/r/IX0198-001",
-        "code": "IX0198-001",
-        "name": "Air Jordan 3 'Black and Fire Red'",
-        "note": "球鞋｜黑色皮革搭配反光麂皮爆裂紋飾片與火焰紅圓鞋帶的 Air Jordan 3 新配色",
-        "brand": "Jordan",
-        "price": "NT$7,600",
-        "source": "Nike SNKRS 台灣",
-        "release": "發售日 2027/1/2 02:00（Nike SNKRS 台灣，頁面未標年份與販售方式）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://static.nike.com/a/images/t_prod_ls/w_1920,c_limit/a33c890d-ee23-44d5-9791-ac9a79cb80ed/blazy-canvas-white-and-dark-team-red-iz5398-600-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
-        "url": "https://www.nike.com/tw/launch/r/IZ5398-600",
-        "code": "IZ5398-600／IZ5398-200",
-        "name": "Nike Blazy Canvas 'White and Dark Team Red'／'Baroque Brown and Gum Medium Brown'",
-        "note": "球鞋｜源自 Blazer 的隨性版型，加寬鞋頭、雙層飾條中底，帆布鞋面新推兩色",
-        "brand": "Nike",
-        "price": "NT$3,400（IZ5398-600 頁面定價）",
-        "source": "Nike SNKRS 台灣",
-        "release": "發售日 2027/1/1 04:00（Nike SNKRS 台灣，頁面未標年份；04:00 為 IZ5398-600 頁面所載）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/nike-lebron-xxiv-24-lunar-new-year-news-cover-1280x742.jpg",
-        "url": "https://kenlu.net/2026/12/nike-lebron-xxiv-24-lunar-new-year-news/",
-        "code": "IX0390-500",
-        "name": "Nike LeBron XXIV EP 'Lunar New Year'",
-        "note": "球鞋｜LeBron XXIV 羊年配色，紫色鞋面配紅色外底，鞋帶扣掛中國結與鈴鐺、羊角紋 Swoosh",
-        "brand": "Nike",
-        "price": "",
-        "source": "KENLU.net",
-        "release": "成人款已上架 Nike SNKRS 台灣，發售時間未標示；大童款發售日 2027/1/1（NT$4,800）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/nike-book-2-christmas-ep-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/nike-book-2-christmas-ep-release-info/",
-        "code": "IO7940-600",
-        "name": "Nike Book 2 'Christmas' EP",
-        "note": "球鞋｜Devin Booker 簽名鞋 Book 2 聖誕配色 EP 版，目前公布摩曼頓花花 Nike Jordan 籃球體驗店販售",
-        "brand": "Nike",
-        "price": "NT$4,400",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/24 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "hiking": [],
-    "sneakersNote": "",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-24",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-24/1.webp",
-        "url": "https://bouncin.net/p/news/new-stuff/6363/jordan-luka-6-release-reactx-ls-zoom-air-strobel",
-        "code": "",
-        "name": "Jordan Luka 6 PF「Rojo」",
-        "note": "球鞋｜Luka Dončić 第六代簽名籃球鞋，造型更簡潔輕量流線，首發 Rojo 紅色\n・雙密度中底：內側 ReactX LS 泡棉主回彈緩震，外側 Cushlon 泡棉強化側向支撐與落地穩定\n・前掌首度配置 Zoom Air Strobel 氣墊整合於鞋墊下方，貼地回饋，針對變速、歐洲步與側向切入\n・工程網布鞋面減料輕量化，中足 TPU 抗扭片提升剛性，外底 Hart Rubber 2.0 強化前掌包覆\n・2027 年 1 月 1 日率先在中國發售，台灣 Nike.com 已釋出販售預告，定價 NT$4,500",
-        "brand": "Jordan",
-        "price": "NT$4,500",
-        "source": "Bounce",
-        "release": "台灣 Nike.com 已釋出販售預告，上市日期未公布",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/aime-leon-dore-x-new-balance-made-in-usa-993-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/aime-leon-dore-x-new-balance-made-in-usa-993-release-info/",
-        "code": "U993359（黑）、U9938EE（棕）",
-        "name": "Aimé Leon Dore x New Balance Made in USA 993",
-        "note": "球鞋｜Aimé Leon Dore 與 New Balance 再度聯名 Made in USA 993，推出黑、棕兩色，台灣官網與 NB GREY 旗艦店販售",
-        "brand": "New Balance",
-        "price": "NT$13,800",
-        "source": "KENLU.net",
-        "release": "發售日 2026/12/24 11:00（台灣 New Balance 官網）；NB GREY 台北、台中旗艦店同日販售，時間未標示",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "hiking": [
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/2026-adidas-adizero-ekiden-collection-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/2026-adidas-adizero-ekiden-collection-release-info/",
-        "code": "ADIOS PRO 5 男 LC1624／女 LC1621；EVO SL 2 男 LB8797／女 LB8801；BOSTON 13 男 LA5307／女 LA5283",
-        "name": "adidas ADIZERO「箱根驛傳 EKIDEN」系列：ADIOS PRO 5／EVO SL 2／BOSTON 13",
-        "note": "路跑鞋｜adidas ADIZERO 年度箱根驛傳配色，涵蓋競速碳板 ADIOS PRO 5、EVO SL 2 與 BOSTON 13，台灣 adidas 官網與指定門市販售",
-        "brand": "adidas",
-        "price": "NT$4,290–NT$7,900（BOSTON 13 NT$4,290、EVO SL 2 NT$4,890、ADIOS PRO 5 NT$7,900）",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/23 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "sneakersNote": "",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-23",
-    "sneakers": [],
-    "hiking": [],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-22",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-22/1.webp",
-        "url": "https://www.facebook.com/NewBalanceTaiwan/posts/pfbid02Ey2dEQ5DLLwqh9Hx4nRBd6tNL6j1zc9gHrYdj2JR38LuSabzgFjp1aPPs8df3jrzl",
-        "code": "",
-        "name": "Aimé Leon Dore x New Balance 993「Horween Leather」",
-        "note": "・球鞋｜Aimé Leon Dore 與 New Balance 再度回歸 99x 經典鞋型，Made in USA 993 首度改用全 Horween 皮革鞋面，推出棕、黑兩色\n・棕色採全棕皮革鞋面，強調每塊裁片未修邊的原始質感；黑色以同色中底與大底搭配白色對比車縫，低調中見細節\n・兩色皆以黃色品牌標誌與金色 993 刺繡收尾，附 Horween 皮革吊牌，整體走高級正裝混搭路線，適合喜歡皮革質感與經典跑鞋輪廓的族群\n・New Balance Taiwan 官方社群 12/22 公布，12/24 台灣零售上市，定價 NT$13,800",
-        "brand": "New Balance",
-        "price": "NT$13,800",
-        "source": "New Balance Taiwan 官方 Facebook／Hypebeast",
-        "release": "2026/12/24 台灣零售上市",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "",
-        "url": "https://www.nike.com/tw/launch/upcoming",
-        "code": "IW2872-700",
-        "name": "Air Jordan 4 x J Balvin 'Amazonas'",
-        "note": "球鞋｜J Balvin 與 Jordan Brand 聯名 Air Jordan 4 新作「Amazonas」，列在 Nike SNKRS 台灣即將推出名單，台灣定價與發售方式頁面未標示",
-        "brand": "Jordan",
-        "price": "",
-        "source": "Nike SNKRS 台灣",
-        "release": "發售日 2026/12/22（Nike SNKRS 台灣即將推出列表，時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/puma-hali-2-night-vision-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/puma-hali-2-night-vision-release-info/",
-        "code": "314902_01",
-        "name": "PUMA Hali 2 'Night Vision'",
-        "note": "球鞋｜Tyrese Haliburton 簽名籃球鞋二代新配色，以夜視鏡為設計靈感，台灣 PUMA 官網販售",
-        "brand": "Puma",
-        "price": "NT$4,980",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/21 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "hiking": [],
-    "sneakersNote": "",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-21",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/3.webp",
-        "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
-        "code": "",
-        "name": "On Cloudtilt Moon「Year of the Goat」羊年限定",
-        "note": "・球鞋｜On Cloudtilt Moon「Year of the Goat」羊年限定，偏好都會日常定位，為 On 羊年限定系列三款焦點鞋履之一，靈感來自山羊敏捷不受拘束的身手。\n・搭載 CloudTec Phase 緩震科技與升級版 Helion 超級泡棉。\n・配色跳脫鮮豔大紅，改用大地色：男款荒原棕配神秘黑，女款拿鐵褐搭薄霧灰；系列以荒原棕、拿鐵褐、薄霧灰、紅木褐與百日草紅襯托，並從羊角彎曲弧度取材，以簡潔幾何線條勾勒羊年圖騰。\n・圖片標示男女款各 6,580 元，同步系列另有休閒服飾與配件",
-        "brand": "On",
-        "price": "NT$6,580",
-        "source": "壹蘋新聞網／ETtoday",
-        "release": "台灣已上市（2026/12/19 公布即日起上市）",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/1.webp",
-        "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
-        "code": "",
-        "name": "On Cloud X 5「Year of the Goat」羊年限定",
-        "note": "・訓練鞋｜On Cloud X 5「Year of the Goat」羊年限定，適合綜合訓練，為 On 羊年限定系列三款焦點鞋履之一，靈感來自山羊敏捷不受拘束的身手。\n・這回調整中底與鞋身結構，帶來更貼地的自然腳感。\n・男女款皆以拿鐵褐與薄霧灰為主調，低調點綴節慶色系；系列跳脫鮮豔大紅，改用荒原棕、拿鐵褐、薄霧灰、紅木褐等大地色與百日草紅襯托，並從羊角弧度取材，以幾何線條勾勒羊年圖騰。\n・圖片標示定價 5,380 元，同步系列另有休閒服飾與配件",
-        "brand": "On",
-        "price": "NT$5,380",
-        "source": "壹蘋新聞網",
-        "release": "台灣已上市（2026/12/19 公布即日起上市）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/2.webp",
-        "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
-        "code": "",
-        "name": "On Cloudmonster 3 Hyper「Year of the Goat」羊年限定",
-        "note": "・路跑鞋｜On Cloudmonster 3 Hyper「Year of the Goat」羊年限定，主打長距離訓練，為 On 羊年限定系列首要焦點，靈感來自山羊敏捷不受拘束的身手。\n・腳感緩震又具回饋力，厚底輪廓腳底踩一抹搶眼深紅大底，替鞋款添上過年氣氛。\n・男款荒原棕配拿鐵褐，女款拿鐵褐搭薄霧灰；系列跳脫鮮豔大紅，改用大地色與百日草紅襯托，並從羊角彎曲弧度取材，以簡潔幾何線條勾勒羊年圖騰，呼應山羊溫順卻充滿力量的特質。\n・圖片標示男女款各 7,280 元，同步系列另有休閒服飾與配件",
-        "brand": "On",
-        "price": "NT$7,280",
-        "source": "壹蘋新聞網",
-        "release": "台灣已上市（2026/12/19 公布即日起上市）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "",
-        "url": "http://news.owlting.com/articles/1508589",
-        "code": "",
-        "name": "adidas ADIZERO EKIDEN 箱根驛傳系列：EVO SL 2／ADIOS PRO 5／BOSTON 13",
-        "note": "・路跑鞋｜adidas ADIZERO EKIDEN 箱根驛傳系列，致敬逾百年賽事傳承，集結 EVO SL 2、ADIOS PRO 5、BOSTON 13 三大鞋款。\n・設計以跑者迎朝陽奔跑於箱根山間為主題，紅藍漸層為主軸，鞋身前掌紅粉漸變至後跟藍色，搭配白三線，細節融入雲海、山巒及蘆之湖意象。\n・EVO SL 2 延續初代輕盈腳感，全新 Dynamic Density 中底讓推蹬過渡更流暢，能量回饋提升 9%；ADIOS PRO 5 為承襲「破2」冠軍基因的頂級競速款，BOSTON 13 適合中長距離訓練、定位萬金油。\n・ADIOS PRO 5、BOSTON 13 已於門市及官方購物網站發售；EVO SL 2 箱根配色 12 月 17 日至 19 日於臺北馬拉松運動博覽會獨家搶先販售",
-        "brand": "adidas",
-        "price": "NT$4,290–NT$7,900（BOSTON 13 NT$4,290、EVO SL 2 NT$4,890、ADIOS PRO 5 NT$7,900）",
-        "source": "奧丁丁新聞（adidas 提供）／TIDEZINE",
-        "release": "ADIOS PRO 5、BOSTON 13 已於門市及官方購物網站發售；EVO SL 2 箱根驛傳配色 2026/12/17–12/19 臺北馬拉松運動博覽會搶先販售",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-20",
-    "sneakers": [
-      {
-        "img": "https://static.nike.com/a/images/w_1280,q_auto,f_auto/3af038f3-f3e4-4173-9d93-dab613080540/kobe-6-protro-black-and-venom-green-io6261-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
-        "url": "https://www.nike.com/tw/launch/t/kobe-6-protro-black-and-venom-green",
-        "code": "IO6261-001",
-        "name": "Kobe 6 Protro 'Black and Venom Green'",
-        "note": "・球鞋｜Kobe 6 Protro「Black and Venom Green」年末佳節款，以煤炭為靈感，造型比以往更低、更俐落，也更具疾速感。\n・焦黑蛇紋鞋面閃過毒液綠及毒紫色，鞋墊同色系漸層設計可從半透明外底透出。\n・採用靈敏 Cushlon 泡棉與前足 Air Zoom Turbo 氣墊，搭配更貼近地面的抓地設計，提升場上腳感和速度。\n・臺灣定價 $6,300，12/25 上午 4:00 開始提供，型號 IO6261-001；另有大童款 $3,600 同時提供，原產國／地區為越南",
-        "brand": "Nike",
-        "price": "NT$6,300",
-        "source": "Nike SNKRS 台灣",
-        "release": "發售日 2026/12/25 04:00（Nike SNKRS 台灣，同步推出大童尺寸）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/adidas-anthony-edwards-3-kz5895-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/adidas-anthony-edwards-3-kz5895-release-info/",
-        "code": "KZ5895",
-        "name": "adidas Anthony Edwards 3 'Polarize'",
-        "note": "・球鞋｜adidas Anthony Edwards 3「Polarize」，為 Anthony Edwards 簽名籃球鞋新配色，臺灣現已發售，原文於 2026-12-20 整理販售資訊並歸類於籃球。\n・配色由圖片可見黑色鞋面搭配白色包覆鞋身，鞋舌標以橘色點綴，黑、白、橘形成鮮明對比。\n・臺灣定價 4,690 元，產品型號 KZ5895，原文未揭露中底科技等細節。\n・販售通路包括臺灣 adidas 官網與 adidas 指定門市，門市庫存可於商品頁面「查看門市庫存」確認；實際販售方式與地點異動以店家公告為準",
-        "brand": "adidas",
-        "price": "NT$4,690",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/20 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-20/1.webp",
-        "url": "https://hypebeast.com/zh/2026/12/66-north-hoka-tor-ultra-lo-1185593-dgry-dark-grey-1185593-earb-earth-brown-1185593-gcb-glacier-blue-collaboration-release-info",
-        "code": "1185593-DGRY／1185593-EARB／1185593-GCB",
-        "name": "66°North x HOKA Tor Ultra Lo",
-        "note": "・登山健走鞋｜66°North 慶祝成立 100 週年、首次鞋履聯乘，攜手 HOKA 重新演繹 Tor Ultra Lo，定位應對北大西洋極端氣候與嚴冬。\n・三配色 Dark Grey、Earth Brown、Glacier Blue，靈感源自冰島黑沙灘、火山泥與冰川；全粒面皮革、耐磨網眼與啞光飾邊鞋面採漸層處理，由淺風化色向下過渡至深色鞋底。\n・低筒鞋身融入防水 GORE-TEX 薄膜，搭載厚實緩震中底與高抓地力 Vibram Megagrip 大底。\n・鞋舌至鞋帶飾帶印地理坐標與緯度，致敬北極圈背景；移除鞋墊可見印在內底的隱藏冰島地圖，聯乘標誌低調點綴。\n・2026 年 12 月 11 日全球發售，建議零售價 €240（約 $260 美元），購買點為 HOKA",
-        "brand": "HOKA",
-        "price": "",
-        "source": "KIKS TW／Hypebeast",
-        "release": "2026-12-12 台灣抽籤販售（全台 8 間 HOKA 門市）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/hoka-2026-koshi-tan-tan-capsule-unboxing-cover-new.jpg",
-        "url": "https://kenlu.net/2026/12/hoka-2026-koshi-tan-tan-capsule-unboxing/",
-        "code": "",
-        "name": "HOKA 虎視眈眈（Koshi Tan-Tan）系列：Cielo X1 3.0／Rocket X 3／Mach 7／Clifton 11",
-        "note": "・路跑鞋｜HOKA「虎視眈眈 Koshi Tan-Tan」以深藍、金、白打造，靈感源自日本「驛傳」，含 Cielo X1 3.0、Rocket X 3、Mach 7、Clifton 11。\n・Cielo X1 3.0：Leno 編織鞋面，雙層 PEBA 夾碳板，約 195g，9,000 元；Rocket X 3：雙密度 PEBA 夾翼狀碳板，約 227g，8,280 元，兩款足跟差皆 7mm、男女共款。\n・Mach 7：超臨界 EVA 中底，前掌高抓地、後跟耐磨橡膠，足跟差 5mm，4,980 元；Clifton 11：CMEVA 中底、後跟支撐與 MetaRocker 弧形底，足跟差 8mm，5,080 元。\n・已於 ISPO+ HOKA 官網與指定店點販售",
-        "brand": "HOKA",
-        "price": "NT$4,980–NT$9,000（Mach 7 NT$4,980、Clifton 11 NT$5,080、Rocket X 3 NT$8,280、Cielo X1 3.0 NT$9,000）",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/16 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "sneakersNote": "",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-19",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-19/1.webp",
-        "url": "https://www.nike.com/tw/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
-        "code": "HF7545-003",
-        "name": "Kyle Wilson x Nike SB Air Max 95 'Black and Dutch Green'",
-        "note": "・球鞋｜Nike SB Air Max 95「Kyle Wilson」Black and Dutch Green，專為滑板打造的「110s」，融入滑手 Kyle Wilson 的個人風格、牙買加文化傳承與英國成長背景。\n・鞋面耐磨真皮搭堅固網布，鞋頭與擋泥罩浮凸壓紋麂皮抵禦砂紙、柏油與粗糙台階磨損；強化中底與調校鞋底提升敏捷掌控與耐用度。\n・鞋跟與前足 Max Air 氣墊提供靈敏回饋與緩震支撐，起跳落地保持舒適。\n・低調黑色鞋身點綴亮眼黃、綠細節，寶石質感 Swoosh 帶虹彩光澤；外底穩定片融入英國與牙買加地形圖，鞋墊圖樣取自紅嘴長尾蜂鳥燕尾羽毛，鞋舌有 K. Wilson 標誌",
-        "brand": "Nike",
-        "price": "NT$6,300",
-        "source": "Nike 台灣 SNKRS",
-        "release": "12/19 上午 10:00 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://nb.scene7.com/is/image/NB/msnb18gx_nb_02_i?$pdpflexf2$&wid=440&hei=440",
-        "url": "https://www.newbalance.com.tw/men/shoes/MSNB1V1_LI-FTW-851478.html",
-        "code": "MSNB18GX",
-        "name": "Fugazi x New Balance Niobium C_1",
-        "note": "・球鞋｜Fugazi x New Balance Niobium C_1，源自 New Balance Tokyo Design Studio 2020 年的 Niobium 概念鞋，台灣官方購物網站售價 NT$9,280。\n・一鞋三段變換：防水靴、戶外穆勒與室內拖鞋，鞋舌與後跟環繞拉鍊負責組裝變換，適合全天候、多場景穿著。\n・鞋面採彈性抗撕裂布料（stretch ripstop）搭配焊接 PU 貼片，主打舒適與支撐，適合全年全天穿著。\n・Fugazi 版本推出 Global Green 與 Black Carbon 兩色，手形客製五金取代傳統鞋眼，鞋身帶 Fugazium 元素符號、「Trust No One」標語與隱藏圖案",
-        "brand": "New Balance",
-        "price": "NT$9,280",
-        "source": "New Balance 台灣官網",
-        "release": "發售日 2026/12/21 11:00（台灣 New Balance 官網，會員商品）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://static.nike.com/a/images/w_1280,q_auto,f_auto/45128a8f-e36f-4c42-823b-fc0cf66bd112/%E5%A5%B3%E6%AC%BE-air-jordan-4-pink-thunder-hv0823-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
-        "url": "https://www.nike.com/tw/launch/t/women-s-air-jordan-4-pink-thunder",
-        "code": "HV0823-001",
-        "name": "Women's Air Jordan 4 'Pink Thunder'",
-        "note": "・球鞋｜女款 Air Jordan 4「Pink Thunder」，Michael Jordan 經典運動鞋煥新登場，為經典款的新配色。\n・鞋面採用高級黑色皮革，搭配鐵鏽粉點綴，為經典「Thunder」配色增添更多質感，黑底與粉色細節形成對比。\n・提供尺寸包括 CM 22–29，臺灣頁面定價 $7,200，產品型號 SKU 為 HV0823-001，原產國／地區為越南。\n・同系列另有 Jordan 4 小童鞋款「Pink Thunder」定價 $3,100，以及幼童鞋款定價 $2,200，同步推出",
-        "brand": "Jordan",
-        "price": "NT$7,200",
-        "source": "Nike SNKRS 台灣",
-        "release": "發售日 2026/12/19 02:00（Nike SNKRS 台灣）",
-        "_srcs": [
-          "Duet"
-        ]
-      },
-      {
-        "img": "https://kenlu.net/wp-content/uploads/2026/12/kobe-bryant-x-nike-air-force-1-low-protro-iv4920-001-release-info-cover.jpg",
-        "url": "https://kenlu.net/2026/12/kobe-bryant-x-nike-air-force-1-low-protro-iv4920-001-release-info/",
-        "code": "IV4920-001",
-        "name": "Kobe Bryant x Nike Air Force 1 Low Protro 'Coals'",
-        "note": "・球鞋｜Kobe Bryant x Nike Air Force 1 Low Protro「Coals」，為 Nike 2026 聖誕節主題企劃「Kobe Coals」系列鞋款之一，臺灣現已發售。\n・配色以煤炭色調為主，搭配 Venom Green 綠毒液與 Purple Venom 紫毒液細節；圖片說明可見黑色鞋身配綠、紫雙色 Swoosh 外框。\n・同企劃另有 Kobe A.D. Protro、Kobe 6 Protro，以及 Nike Vapor Edge Kobe 6 美式足球釘鞋。\n・臺灣定價 5,000 元，型號 IV4920-001；販售店點包括臺灣 Nike 官網、YYsports 與摩曼頓多家 Nike 品牌／籃球體驗店，實際方式以店家公告為準",
-        "brand": "Nike",
-        "price": "NT$5,000",
-        "source": "KENLU.net",
-        "release": "台灣已發售（2026/12/18 公布，詳細時間未標示）",
-        "_srcs": [
-          "Duet"
-        ]
-      }
-    ],
-    "hiking": [],
-    "sneakersNote": "",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-18",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-18/1.jpg",
-        "url": "https://pronews.tw/2026/12/17/343899/?r=0479d7",
-        "code": "",
-        "name": "On Cloudtilt Moon 'Year of the Goat'",
-        "note": "・球鞋｜On Cloudtilt Moon「Year of the Goat」羊年限定，以都會生活為設計核心，為羊年限定系列三款鞋履之一，對應都會漫遊需求。\n・結合 CloudTec Phase 緩震科技及升級 Helion 超級泡棉，著重柔軟、順暢的步行體驗。\n・男款以荒原棕搭配神秘黑，女款以拿鐵褐與薄霧灰營造柔和層次；系列以大地色調取代大紅與金色，羊角弧形化作幾何圖騰。\n・適合城市街巷、日常通勤到異國旅行，兼顧機能與穿搭質感，適合自在漫遊的生活探索者",
-        "brand": "On",
-        "price": "",
-        "source": "創新聞",
-        "release": "12/17 羊年限定發表",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-18/2.jpg",
-        "url": "https://running.biji.co/index.php?q=news&act=info&id=114801",
-        "code": "",
-        "name": "MIZUNO HYPERWARP PURE 'TSUKIAKARI'",
-        "note": "・路跑鞋｜MIZUNO HYPERWARP PURE「TSUKIAKARI 月影」競速跑鞋，台灣上市版本為藏青 × 白，深色鞋身建立夜晚基調、亮色細節拉出明暗反差，反光元素呼應月光。\n・單腳約 137g（27.0cm）極致輕量，前掌約 31.5mm、後跟約 34.5mm、Drop 約 3mm，採無獨立鞋墊設計，腳底更接近地面。\n・上下層 MIZUNO ENERZY XP LIGHTWEIGHT 泡棉夾 3D 形狀 SMOOTH SPEED PLATE 碳板，中足內側立體上捲兼顧回彈與落地穩定；輕量梭織鞋面配 G3 Sole 高抓地輕量大底。\n・跑感強調快速反應與高步頻，觸地到離地轉換乾脆，適合能主動維持節奏、偏好低鞋重的跑者；偏好大量緩震柔軟腳感者較不合適",
-        "brand": "MIZUNO",
-        "price": "",
-        "source": "運動筆記",
-        "release": "近日台灣上市（新配色）",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-17",
-    "sneakers": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/1.webp",
-        "url": "https://www.cool-style.com.tw/wd2/archives/1376139-nike-kobe-6-protro%e3%80%8cblack-and-venom-green%e3%80%8d%e5%8f%b0%e7%81%a3%e7%99%bc%e5%94%ae%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b",
-        "code": "IO6261-001",
-        "name": "Nike Kobe 6 Protro 'Black and Venom Green'",
-        "note": "・球鞋｜Nike Kobe 6 Protro「Black and Venom Green」為聖誕檔期新色，不走歡樂節慶風，改以「煤炭」為靈感，詮釋曼巴精神毫不留情的競爭態度。\n・大面積焦黑色覆蓋經典蛇鱗紋理鞋面，點綴毒液綠與毒紫細節；同色系漸層鞋墊透過半透明外底若隱若現，危險感十足。\n・延續低筒、俐落且具速度感的輪廓，搭載Cushlon泡棉與前足Air Zoom Turbo氣墊，兼顧靈敏回饋與緩震。\n・更貼近地面的抓地設計，強化快速啟動、急停與變向腳感，適合講求速度與靈活性的實戰球員。\n・台灣於2026年12月25日中午12點透過Nike台灣SNKRS發售，定價NT$6,300",
-        "brand": "Nike",
-        "price": "NT$6,300",
-        "source": "COOL-STYLE 潮流生活網",
-        "release": "12/25 中午 12:00 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/2.webp",
-        "url": "https://fashion.ettoday.net/news/3290222",
-        "code": "A24999C",
-        "name": "CONVERSE × PHANTACI Chuck 70 X",
-        "note": "・球鞋｜CONVERSE × PHANTACI Chuck 70 X為PHANTACI 20週年聯名高筒款，以周杰倫喜愛的珍珠奶茶為靈感，周杰倫本人也親自上腳示範。\n・提花面料鞋身將焦糖棕、琥珀色交織成奶茶攪拌時的流動紋理，加入PHANTACI標誌性粉色波點，宛如粉紅珍珠散落其間。\n・搭配復古奶油色鞋底與黑色圓形星星標誌，甜美色彩與街頭元素形成鮮明反差；配置專屬聯名鞋墊，鞋舌藏仿飲品包裝的營養成分表。\n・12月17日率先於PHANTACI台北旗艦店、西門直營店及官方商城等指定通路發售，12月19日起陸續登陸CONVERSE全球指定店鋪，適合喜歡甜美街頭風的收藏者",
-        "brand": "Converse",
-        "price": "NT$4,380",
-        "source": "ETtoday 新聞雲",
-        "release": "12/17 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/3.jpg",
-        "url": "https://fashion.ettoday.net/news/3290222",
-        "code": "A25000C",
-        "name": "CONVERSE × PHANTACI Jack Purcell PDM",
-        "note": "・球鞋｜CONVERSE × PHANTACI Jack Purcell PDM為PHANTACI 20週年珍奶聯名低筒款，以珍珠奶茶為靈感，周杰倫親自上腳示範。\n・提花面料鞋身以深淺棕色交錯，呈現奶茶般濃醇質感，走相對內斂路線，與高筒款的粉色波點形成對比。\n・保留Jack Purcell經典「開口笑」鞋頭，呼應喝下珍珠奶茶時的滿足感；配置專屬聯名鞋墊，鞋舌印仿飲品包裝的營養成分表。\n・12月17日率先於PHANTACI台北旗艦店、西門直營店及官方商城等指定通路發售，12月19日起陸續登陸CONVERSE全球指定店鋪，適合日常穿搭與低調收藏",
-        "brand": "Converse",
-        "price": "NT$3,980",
-        "source": "ETtoday 新聞雲",
-        "release": "12/17 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/4.webp",
-        "url": "https://invincible.com.tw/pages/story-invincible%C2%AE-x-vans-crash-work",
-        "code": "",
-        "name": "INVINCIBLE × Vans LX Authentic 'Crash Work'",
-        "note": "・球鞋｜INVINCIBLE × Vans LX Authentic「Crash Work」為雙方第三度聯名，以工裝文化重新詮釋Vans Premium系列經典LX Authentic。\n・保留標誌性雙層結構，內襯改用Hickory條紋斜紋布，取代前作的變形蟲與棋盤格圖案，工裝味更濃。\n・刻意不完美的車縫、額外拼接裁片與多色潑漆，營造粗獷解構美感，呈現製作過程留下的痕跡；海軍藍為INVINCIBLE獨家配色。\n・結合街頭文化、工裝影響與材質實驗，讓經典鞋型有了當代表情，適合喜歡解構工裝風的穿搭者。\n・全球線上抽籤於12月10日至17日中午在invincible.com.tw進行，亞洲12月19日在INVINCIBLE門市發售，同日全球指定Vans店鋪跟進",
-        "brand": "Vans",
-        "price": "NT$3,980",
-        "source": "INVINCIBLE 官方網站",
-        "release": "12/19 發售（線上抽選至 12/17 中午）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/5.webp",
-        "url": "https://www.gq.com.tw/article/sneakers-2026december-recommend",
-        "code": "CT8012-900",
-        "name": "Air Jordan 11 'Space Jam'",
-        "note": "・球鞋｜Air Jordan 11「Space Jam」睽違10年回歸，適逢電影《怪物奇兵》上映30週年，是Jordan Brand的紀念之作。\n・鞋款早在1995年NBA季後賽就由Michael Jordan穿上場，直到2000年才首次公開販售，歷史地位特殊。\n・保留經典大面積黑色漆皮，搭配2000年版本的皇家藍細節，一次集結不同時期的經典元素。\n・鞋跟號碼由2016年復刻版的「45」換回電影中所穿的「23」，並以刺繡方式呈現，是本代最關鍵的差異。\n・官方定價NT$7,600，2026年12月12日開賣，適合Jordan收藏迷與《怪物奇兵》影迷入手",
-        "brand": "Jordan",
-        "price": "NT$7,600",
-        "source": "GQ 台灣",
-        "release": "12/12 已發售",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/6.webp",
-        "url": "https://www.cool-style.com.tw/wd2/archives/1374388-%e5%8c%97%e9%a6%ac%e5%8d%9a%e8%a6%bd%e6%9c%83%e6%90%b6%e5%85%88%e9%96%8b%e8%b3%a3%ef%bc%81saucony-%e8%bc%95%e9%87%8f%e7%ab%b6%e9%80%9f%e9%9e%8b-endorphin-speed-6-%e6%ad%a3%e5%bc%8f%e7%99%bc",
-        "code": "",
-        "name": "Saucony Endorphin Speed 6 'Citron'",
-        "note": "・路跑鞋｜ENDORPHIN SPEED 6 第六代輕量競速訓練鞋，兼具競速效率、速度訓練與日常實用性，日常節奏跑到馬拉松賽道皆能駕馭。\n・中底採用全新 PWRRUN PBX 泡棉，提供更輕盈的緩震與能量回饋，搭配全新設計的翼型尼龍板，推進力更強勁。\n・SPEEDROLL 科技讓每一次落地到離地的步伐過渡更加流暢輕盈，提升整體腳感與推進效能。\n・本次為 CITRON 限定配色，全球預計 2027 年 2 月正式上市；台灣搶先於 2026 年 12 月 17 日起，在馬拉松運動博覽會、SAUCONY 新光三越 A11 直營門市及新竹巨城 SOGO 快閃店限量首賣",
-        "brand": "Saucony",
-        "price": "",
-        "source": "COOL-STYLE 潮流生活網",
-        "release": "12/17 起限量首賣",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/7.jpg",
-        "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
-        "code": "",
-        "name": "adidas Adizero Evo SL 2 'Ekiden'",
-        "note": "・路跑鞋｜ADIZERO EVO SL 2 箱根驛傳新色，延續初代深受跑者喜愛的輕盈腳感與俐落競速外型，12 月初已在台限時上市、本次迎來驛傳配色。\n・搭載全新 Dynamic Density 動態密度中底科技，讓後跟至前掌的推蹬過渡更流暢，能量回饋較初代提升 9%。\n・配色以紅藍漸層搭配經典白三線，設計取自跑者迎著朝陽奔跑於箱根山間的景象，融入雲海、山巒與蘆之湖意象。\n・12 月 17 日至 19 日在臺北馬拉松運動博覽會現場獨家搶先販售，致敬逾百年傳承的箱根驛傳學生長跑接力賽事",
-        "brand": "adidas",
-        "price": "NT$4,890",
-        "source": "COOL-STYLE 潮流生活網",
-        "release": "12/17–12/19 博覽會獨家搶先販售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/8.jpg",
-        "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
-        "code": "",
-        "name": "adidas Adizero Adios Pro 5 'Ekiden'",
-        "note": "・路跑鞋｜ADIZERO ADIOS PRO 5 頂級競速跑鞋，承襲助力馬拉松「破 2」紀錄的 ADIZERO 冠軍基因，為箱根驛傳系列三大鞋款之一。\n・配色以紅藍漸層為設計主軸，鞋身由前掌的紅粉色調漸變至後跟的藍色，搭配經典白三線，重現朝陽映照箱根山巒的景致。\n・鞋身細節融入雲海、山巒及蘆之湖等意象，將箱根獨有的自然風光與 ADIZERO 競速美學結合，致敬逾百年的箱根驛傳賽事。\n・已於門市及 adidas 官方購物網站正式發售；原文未揭露本款中底科技與鞋面材質細節",
-        "brand": "adidas",
-        "price": "",
-        "source": "COOL-STYLE 潮流生活網",
-        "release": "12/15 前已發售（門市／官網）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/9.jpg",
-        "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
-        "code": "",
-        "name": "adidas Adizero Boston 13 'Ekiden'",
-        "note": "・路跑鞋｜ADIZERO BOSTON 13 定位適合中長距離訓練的萬金油跑鞋，為箱根驛傳系列三大鞋款之一，適合日常中長距離訓練。\n・配色以紅藍漸層為設計主軸，鞋身由前掌的紅粉色調漸變至後跟的藍色，搭配經典白三線，重現朝陽映照箱根山巒的景致。\n・鞋身細節融入雲海、山巒及蘆之湖等意象，將箱根獨有的自然風光與 ADIZERO 競速美學結合，致敬逾百年的箱根驛傳賽事。\n・已於門市及 adidas 官方購物網站正式發售；原文未揭露本款中底科技與鞋面材質細節",
-        "brand": "adidas",
-        "price": "",
-        "source": "COOL-STYLE 潮流生活網",
-        "release": "12/15 前已發售（門市／官網）",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/10.jpg",
-        "url": "https://bouncin.net/p/news/new-stuff/6336/puma-represent-247-deviate-nitro-elite-4-pure-release",
-        "code": "315046-01／315047-01",
-        "name": "PUMA x 247 BY REPRESENT Deviate Pure NITRO",
-        "note": "・路跑鞋｜PUMA x 247 BY REPRESENT 第三波聯名款，Deviate Pure NITRO 為無碳板跑鞋，主打日常訓練與節奏跑，建議售價 NT$5,080。\n・搭載 NITROFOAM 氮氣中底科技，提供平順且靈敏的腳感；PUMAGRIP 橡膠耐磨大底帶來穩定的抓地表現。\n・鞋面採用工程網布材質，搭配襯墊鞋舌與柔軟鞋領，在透氣性與包覆舒適度之間取得平衡。\n・配色以「極簡黑」呈現 REPRESENT 一貫的粗獷風格，透過專屬配色與聯名標誌注入 247 設計風格。\n・2026 年 12 月 12 日晚間 6 點全球同步發售，台灣於新光三越台南西門新天地與 PUMA 台灣官方購物網站販售",
-        "brand": "Puma",
-        "price": "NT$5,080",
-        "source": "Bounce",
-        "release": "12/12 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/11.jpg",
-        "url": "https://bouncin.net/p/news/new-stuff/6336/puma-represent-247-deviate-nitro-elite-4-pure-release",
-        "code": "315048-01／315049-01",
-        "name": "PUMA x 247 BY REPRESENT Deviate NITRO Elite 4",
-        "note": "・路跑鞋｜PUMA x 247 BY REPRESENT 第三波聯名款，Deviate NITRO Elite 4 專為比賽日打造，建議售價 NT$8,080，適合追求賽事表現的跑者。\n・結合雙層 NITROFOAM ELITE 氮氣中底科技與碳纖維 PWRPLATE 動力推進片，實現高效率的能量轉換。\n・鞋身重量僅 170 公克（UK 8），主打輕量且迅速的回饋表現。\n・配色以「冷冽白」打造清爽俐落的視覺效果、展現新都市美學，專屬配色與聯名標誌注入 247 設計風格。\n・2026 年 12 月 12 日晚間 6 點全球同步發售，台灣於新光三越台南西門新天地與 PUMA 台灣官方購物網站販售",
-        "brand": "Puma",
-        "price": "NT$8,080",
-        "source": "Bounce",
-        "release": "12/12 發售",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/12.jpg",
-        "url": "https://wowsight.tw/2026/12/17/%e3%80%8a%e7%9c%8b%e8%a3%9d%e5%82%99%e3%80%8b%e7%91%9e%e5%a3%abon%e6%98%82%e8%b7%91%e7%be%8a%e5%b9%b4%e9%99%90%e5%ae%9a%e7%b3%bb%e5%88%97%ef%bc%8d%e6%96%b0%e5%b9%b4%e6%96%b0%e5%8b%95%e9%9d%9c/",
-        "code": "",
-        "name": "On Cloudmonster 3 Hyper 'Year of the Goat'",
-        "note": "・路跑鞋｜On Cloudmonster 3 Hyper「Year of the Goat」羊年限定，Cloudmonster 家族專為長距離訓練打造的高階跑鞋。\n・雙層 Helion 泡棉配置，上層 Helion HF 提供衝擊吸收與舒適感，下層 Helion 泡棉增加耐用性，展現出色緩震與高度回饋腳感。\n・鮮明的厚底輪廓與充滿動感的鞋身線條，男款荒原棕配拿鐵褐、女款拿鐵褐配薄霧灰，搭配醒目的深紅色大底注入新春氣息。\n・系列設計從羊角弧形輪廓汲取靈感，以幾何線條勾勒羊年專屬圖騰，大地色系營造內斂質感，適合長距離訓練跑者",
-        "brand": "On",
-        "price": "",
-        "source": "WOWSight",
-        "release": "12/17 羊年限定發表",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/13.jpg",
-        "url": "https://wowsight.tw/2026/12/17/%e3%80%8a%e7%9c%8b%e8%a3%9d%e5%82%99%e3%80%8b%e7%91%9e%e5%a3%abon%e6%98%82%e8%b7%91%e7%be%8a%e5%b9%b4%e9%99%90%e5%ae%9a%e7%b3%bb%e5%88%97%ef%bc%8d%e6%96%b0%e5%b9%b4%e6%96%b0%e5%8b%95%e9%9d%9c/",
-        "code": "",
-        "name": "On Cloud X 5 'Year of the Goat'",
-        "note": "・訓練鞋｜On Cloud X 5「Year of the Goat」羊年限定，以多元訓練需求為核心，呼應山羊跳躍、奔馳與伸展的靈活姿態，將運動風格融入日常穿搭。\n・重新調整中底結構與鞋身設計，打造更貼近地面的自然腳感，讓穿戴者在力量訓練與多功能性訓練之間切換自如。\n・男、女款皆以拿鐵褐與薄霧灰呈現自然柔和的視覺風格，輔以低調的節慶色彩點綴，隨心切換不同生活場景。\n・系列以羊角弧形為靈感的幾何圖騰與大地色調為設計語彙，動靜皆宜，適合想兼顧訓練與日常穿搭者",
-        "brand": "On",
-        "price": "",
-        "source": "WOWSight",
-        "release": "12/17 羊年限定發表",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-16",
-    "sneakers": [],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-16/1.webp",
-        "url": "https://udn.com/news/story/7270/9943746",
-        "code": "",
-        "name": "District Vision x New Balance SuperComp Rebel（女款）",
-        "note": "・路跑鞋｜District Vision x New Balance SuperComp Rebel聯名跑鞋女款，為遠東Garden City百貨獨家款。\n・售價6,880元，限量僅10雙，稀缺性是主要賣點；原文僅以圖片說明揭露，未介紹配色、中底科技、鞋面與重量。\n・於12月17至28日遠東Garden City「感謝慶」期間登場，屬周年慶規格檔期的獨家商品。\n・適合想入手限量聯名款的女性跑者；因數量極少且規格資訊有限，建議先向櫃位確認尺寸與鞋款細節再決定",
-        "brand": "New Balance",
-        "price": "NT$6,880",
-        "source": "聯合新聞網",
-        "release": "12/17–12/28 遠東 Garden City 感謝慶期間販售",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-15",
-    "sneakers": [],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-15/1.webp",
-        "url": "https://www.don1don.com/archives/244118/brooks-2026%e5%8f%b0%e5%8c%97%e9%a6%ac-expo-%e5%85%a8%e9%9d%a2%e5%85%ab%e6%8a%98%e8%b5%b7%ef%bc%8c%e6%90%b6%e5%85%88%e4%ba%ae%e7%9b%b8-hyperion-elite-6%e6%96%b0%e8%89%b2",
-        "code": "",
-        "name": "BROOKS HYPERION ELITE 6 全新配色",
-        "note": "・路跑鞋｜BROOKS HYPERION ELITE 6全新配色，屬品牌頂級競速系列，於2026台北馬拉松EXPO搶先亮相。\n・新色以競速定位與鮮明外型吸引目光；原文未揭露配色名稱，也未說明中底科技、鞋面材質與重量等規格。\n・定位提供追求速度與成績突破的跑者更多選擇，適合賽事競速使用，與同場主打緩震、日常訓練的鞋款形成區隔。\n・12月17至19日在台北圓山花博爭艷館240號BROOKS櫃位展出，展場鞋服全面8折起，限制款除外",
-        "brand": "Brooks",
-        "price": "",
-        "source": "don1don 動一動",
-        "release": "12/17–12/19 台北馬拉松 EXPO 搶先亮相",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-15/2.webp",
-        "url": "https://www.don1don.com/archives/244118/brooks-2026%e5%8f%b0%e5%8c%97%e9%a6%ac-expo-%e5%85%a8%e9%9d%a2%e5%85%ab%e6%8a%98%e8%b5%b7%ef%bc%8c%e6%90%b6%e5%85%88%e4%ba%ae%e7%9b%b8-hyperion-elite-6%e6%96%b0%e8%89%b2",
-        "code": "",
-        "name": "BROOKS GLYCERIN MAX 3",
-        "note": "・路跑鞋｜BROOKS GLYCERIN MAX 3「超級甘油3」為全新緩震跑鞋，於2026台北馬拉松EXPO首度亮相，是品牌今年展場的新品焦點。\n・延續超級甘油系列柔軟、Q彈的腳感，第三代進一步優化緩震與回彈表現，在舒適緩衝與跑步動能之間取得更好平衡。\n・整體體驗主打輕盈且富有活力，原文未揭露中底泡棉名稱、鞋面材質、重量與售價等細部規格。\n・適合日常訓練、長距離跑步與恢復跑等不同情境；12月17至19日在圓山花博爭艷館240號櫃位展出，展場鞋服全面8折起（限制款除外）",
-        "brand": "Brooks",
-        "price": "",
-        "source": "don1don 動一動",
-        "release": "12/17–12/19 台北馬拉松 EXPO 首度亮相",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-14",
-    "sneakers": [],
-    "hiking": [],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-13",
-    "sneakers": [],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-13/1.jpg",
-        "url": "https://istyle.ltn.com.tw/article/41880",
-        "code": "",
-        "name": "Nike Apex",
-        "note": "・路跑鞋｜Nike Apex為2027年全新競速跑鞋，於台北馬拉松EXPO搶先亮相，預計2027年1月7日正式上市。\n・首度採用兩組雙層堆疊可見式Air Zoom氣墊，外露式氣墊帶來強烈未來科技感，是鞋款最醒目的識別。\n・中底結合反向波形碳纖維板與全新ZoomX LT泡棉，並採零落差弧形設計，主打競速取向的推進與滾動感。\n・適合追求速度的競速跑者；原文僅揭露上述結構與上市日，未說明鞋面材質、重量、售價與適合距離，入手前需等正式規格公布",
-        "brand": "Nike",
-        "price": "",
-        "source": "自由電子報 iStyle",
-        "release": "2027/1/7 上市",
-        "_srcs": [
-          "Muse"
-        ]
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-13/2.png",
-        "url": "https://istyle.ltn.com.tw/article/41880",
-        "code": "",
-        "name": "Nike Swooshfly",
-        "note": "・路跑鞋｜Nike Swooshfly為碳板競速跑鞋，於台北馬拉松EXPO搶先亮相，預計2027年1月28日正式上市。\n・鞋面採半透明Vaporweave材質，搭配橘紅色細節點綴，外觀輕透且辨識度高。\n・中底搭載全新SkyX泡棉並結合碳纖維板，前掌另強化濕地抓地力，兼顧推進與濕滑路面表現。\n・原文定位為適合不同速度跑者的碳板跑鞋，相對不只服務菁英配速；未揭露重量、落差與售價，正式規格仍待上市資訊確認",
-        "brand": "Nike",
-        "price": "",
-        "source": "自由電子報 iStyle",
-        "release": "2027/1/28 上市",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": ""
-  },
-  {
-    "date": "2026-12-12",
-    "sneakers": [],
-    "hiking": [],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
-  },
-  {
-    "date": "2026-12-11",
-    "sneakers": [],
-    "hiking": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-11/1.webp",
-        "url": "https://news.owlting.com/articles/1506656",
-        "code": "",
-        "name": "UA VELOCITI Distance 2",
-        "note": "・路跑鞋｜UA VELOCITI Distance 2「堆跑量神器2.0」，是VELOCITI家族專為中長距離訓練打造的升級款，預計2027年1月中旬正式上市，先於12月17至19日台北馬拉松EXPO搶先曝光。\n・中底搭載進化版HOVR+科技，腳感更輕盈、柔軟且回彈舒適；加寬式鞋底設計，提升長距離訓練時的邁步穩定性。\n・鞋面升級為輕量化高透氣材質，兼顧跑動透氣與時尚感，俐落流線輪廓搭配鮮明配色，整體重量較前代減輕約8%。\n・適合LSD長距離慢跑、恢復跑與間歇訓練等多元課表；EXPO現場設試跑體驗，綁定官方LINE會員、試跑並填問卷，可獲運動方巾與新品上市優惠券",
-        "brand": "Under Armour",
-        "price": "",
-        "source": "奧丁丁新聞（Don1Don 動一動）",
-        "release": "2027 年 1 月中旬正式上市，12/17–12/19 台北馬拉松 EXPO 搶先曝光試跑",
-        "_srcs": [
-          "Muse"
-        ]
-      }
-    ],
-    "sneakersNote": "今日無重點新鞋情報",
-    "hikingNote": ""
-  }
+ {
+  "date": "2026-12-26",
+  "sneakers": [],
+  "hiking": [
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/nike-alphafly-4-pure-platinum-release-info-cover-1280x742.jpg",
+    "url": "https://kenlu.net/2026/12/nike-alphafly-4-pure-platinum-release-info/",
+    "code": "IM5546-001",
+    "name": "Nike Alphafly 4 'Pure Platinum'",
+    "note": "路跑鞋｜Alphafly 4 男款路跑競速鞋 Pure Platinum／Metallic Silver 新配色，台灣 Nike 官網已上架",
+    "brand": "Nike",
+    "price": "NT$9,900",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/26 公布，詳細時間未標示；台灣 Nike 官網販售）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-25",
+  "sneakers": [
+   {
+    "img": "https://static.nike.com/a/images/t_prod_ls/w_1920,c_limit/5eff2e3b-7858-4022-a598-3aaf7550ac14/air-jordan-3-black-and-fire-red-ix0198-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
+    "url": "https://www.nike.com/tw/launch/r/IX0198-001",
+    "code": "IX0198-001",
+    "name": "Air Jordan 3 'Black and Fire Red'",
+    "note": "球鞋｜黑色皮革搭配反光麂皮爆裂紋飾片與火焰紅圓鞋帶的 Air Jordan 3 新配色",
+    "brand": "Jordan",
+    "price": "NT$7,600",
+    "source": "Nike SNKRS 台灣",
+    "release": "發售日 2027/1/2 02:00（Nike SNKRS 台灣，頁面未標年份與販售方式）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://static.nike.com/a/images/t_prod_ls/w_1920,c_limit/a33c890d-ee23-44d5-9791-ac9a79cb80ed/blazy-canvas-white-and-dark-team-red-iz5398-600-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
+    "url": "https://www.nike.com/tw/launch/r/IZ5398-600",
+    "code": "IZ5398-600／IZ5398-200",
+    "name": "Nike Blazy Canvas 'White and Dark Team Red'／'Baroque Brown and Gum Medium Brown'",
+    "note": "球鞋｜源自 Blazer 的隨性版型，加寬鞋頭、雙層飾條中底，帆布鞋面新推兩色",
+    "brand": "Nike",
+    "price": "NT$3,400（IZ5398-600 頁面定價）",
+    "source": "Nike SNKRS 台灣",
+    "release": "發售日 2027/1/1 04:00（Nike SNKRS 台灣，頁面未標年份；04:00 為 IZ5398-600 頁面所載）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/nike-lebron-xxiv-24-lunar-new-year-news-cover-1280x742.jpg",
+    "url": "https://kenlu.net/2026/12/nike-lebron-xxiv-24-lunar-new-year-news/",
+    "code": "IX0390-500",
+    "name": "Nike LeBron XXIV EP 'Lunar New Year'",
+    "note": "球鞋｜LeBron XXIV 羊年配色，紫色鞋面配紅色外底，鞋帶扣掛中國結與鈴鐺、羊角紋 Swoosh",
+    "brand": "Nike",
+    "price": "",
+    "source": "KENLU.net",
+    "release": "成人款已上架 Nike SNKRS 台灣，發售時間未標示；大童款發售日 2027/1/1（NT$4,800）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/nike-book-2-christmas-ep-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/nike-book-2-christmas-ep-release-info/",
+    "code": "IO7940-600",
+    "name": "Nike Book 2 'Christmas' EP",
+    "note": "球鞋｜Devin Booker 簽名鞋 Book 2 聖誕配色 EP 版，目前公布摩曼頓花花 Nike Jordan 籃球體驗店販售",
+    "brand": "Nike",
+    "price": "NT$4,400",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/24 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "hiking": [],
+  "sneakersNote": "",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-24",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-24/1.webp",
+    "url": "https://bouncin.net/p/news/new-stuff/6363/jordan-luka-6-release-reactx-ls-zoom-air-strobel",
+    "code": "",
+    "name": "Jordan Luka 6 PF「Rojo」",
+    "note": "球鞋｜Luka Dončić 第六代簽名籃球鞋，造型更簡潔輕量流線，首發 Rojo 紅色\n・雙密度中底：內側 ReactX LS 泡棉主回彈緩震，外側 Cushlon 泡棉強化側向支撐與落地穩定\n・前掌首度配置 Zoom Air Strobel 氣墊整合於鞋墊下方，貼地回饋，針對變速、歐洲步與側向切入\n・工程網布鞋面減料輕量化，中足 TPU 抗扭片提升剛性，外底 Hart Rubber 2.0 強化前掌包覆\n・2027 年 1 月 1 日率先在中國發售，台灣 Nike.com 已釋出販售預告，定價 NT$4,500",
+    "brand": "Jordan",
+    "price": "NT$4,500",
+    "source": "Bounce",
+    "release": "台灣 Nike.com 已釋出販售預告，上市日期未公布",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/aime-leon-dore-x-new-balance-made-in-usa-993-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/aime-leon-dore-x-new-balance-made-in-usa-993-release-info/",
+    "code": "U993359（黑）、U9938EE（棕）",
+    "name": "Aimé Leon Dore x New Balance Made in USA 993",
+    "note": "球鞋｜Aimé Leon Dore 與 New Balance 再度聯名 Made in USA 993，推出黑、棕兩色，台灣官網與 NB GREY 旗艦店販售",
+    "brand": "New Balance",
+    "price": "NT$13,800",
+    "source": "KENLU.net",
+    "release": "發售日 2026/12/24 11:00（台灣 New Balance 官網）；NB GREY 台北、台中旗艦店同日販售，時間未標示",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "hiking": [
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/2026-adidas-adizero-ekiden-collection-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/2026-adidas-adizero-ekiden-collection-release-info/",
+    "code": "ADIOS PRO 5 男 LC1624／女 LC1621；EVO SL 2 男 LB8797／女 LB8801；BOSTON 13 男 LA5307／女 LA5283",
+    "name": "adidas ADIZERO「箱根驛傳 EKIDEN」系列：ADIOS PRO 5／EVO SL 2／BOSTON 13",
+    "note": "路跑鞋｜adidas ADIZERO 年度箱根驛傳配色，涵蓋競速碳板 ADIOS PRO 5、EVO SL 2 與 BOSTON 13，台灣 adidas 官網與指定門市販售",
+    "brand": "adidas",
+    "price": "NT$4,290–NT$7,900（BOSTON 13 NT$4,290、EVO SL 2 NT$4,890、ADIOS PRO 5 NT$7,900）",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/23 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "sneakersNote": "",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-23",
+  "sneakers": [],
+  "hiking": [],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-22",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-22/1.webp",
+    "url": "https://www.facebook.com/NewBalanceTaiwan/posts/pfbid02Ey2dEQ5DLLwqh9Hx4nRBd6tNL6j1zc9gHrYdj2JR38LuSabzgFjp1aPPs8df3jrzl",
+    "code": "",
+    "name": "Aimé Leon Dore x New Balance 993「Horween Leather」",
+    "note": "・球鞋｜Aimé Leon Dore 與 New Balance 再度回歸 99x 經典鞋型，Made in USA 993 首度改用全 Horween 皮革鞋面，推出棕、黑兩色\n・棕色採全棕皮革鞋面，強調每塊裁片未修邊的原始質感；黑色以同色中底與大底搭配白色對比車縫，低調中見細節\n・兩色皆以黃色品牌標誌與金色 993 刺繡收尾，附 Horween 皮革吊牌，整體走高級正裝混搭路線，適合喜歡皮革質感與經典跑鞋輪廓的族群\n・New Balance Taiwan 官方社群 12/22 公布，12/24 台灣零售上市，定價 NT$13,800",
+    "brand": "New Balance",
+    "price": "NT$13,800",
+    "source": "New Balance Taiwan 官方 Facebook／Hypebeast",
+    "release": "2026/12/24 台灣零售上市",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "https://www.nike.com/tw/launch/upcoming",
+    "code": "IW2872-700",
+    "name": "Air Jordan 4 x J Balvin 'Amazonas'",
+    "note": "球鞋｜J Balvin 與 Jordan Brand 聯名 Air Jordan 4 新作「Amazonas」，列在 Nike SNKRS 台灣即將推出名單，台灣定價與發售方式頁面未標示",
+    "brand": "Jordan",
+    "price": "",
+    "source": "Nike SNKRS 台灣",
+    "release": "發售日 2026/12/22（Nike SNKRS 台灣即將推出列表，時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/puma-hali-2-night-vision-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/puma-hali-2-night-vision-release-info/",
+    "code": "314902_01",
+    "name": "PUMA Hali 2 'Night Vision'",
+    "note": "球鞋｜Tyrese Haliburton 簽名籃球鞋二代新配色，以夜視鏡為設計靈感，台灣 PUMA 官網販售",
+    "brand": "Puma",
+    "price": "NT$4,980",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/21 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "hiking": [],
+  "sneakersNote": "",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-21",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/3.webp",
+    "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
+    "code": "",
+    "name": "On Cloudtilt Moon「Year of the Goat」羊年限定",
+    "note": "・球鞋｜On Cloudtilt Moon「Year of the Goat」羊年限定，偏好都會日常定位，為 On 羊年限定系列三款焦點鞋履之一，靈感來自山羊敏捷不受拘束的身手。\n・搭載 CloudTec Phase 緩震科技與升級版 Helion 超級泡棉。\n・配色跳脫鮮豔大紅，改用大地色：男款荒原棕配神秘黑，女款拿鐵褐搭薄霧灰；系列以荒原棕、拿鐵褐、薄霧灰、紅木褐與百日草紅襯托，並從羊角彎曲弧度取材，以簡潔幾何線條勾勒羊年圖騰。\n・圖片標示男女款各 6,580 元，同步系列另有休閒服飾與配件",
+    "brand": "On",
+    "price": "NT$6,580",
+    "source": "壹蘋新聞網／ETtoday",
+    "release": "台灣已上市（2026/12/19 公布即日起上市）",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/1.webp",
+    "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
+    "code": "",
+    "name": "On Cloud X 5「Year of the Goat」羊年限定",
+    "note": "・訓練鞋｜On Cloud X 5「Year of the Goat」羊年限定，適合綜合訓練，為 On 羊年限定系列三款焦點鞋履之一，靈感來自山羊敏捷不受拘束的身手。\n・這回調整中底與鞋身結構，帶來更貼地的自然腳感。\n・男女款皆以拿鐵褐與薄霧灰為主調，低調點綴節慶色系；系列跳脫鮮豔大紅，改用荒原棕、拿鐵褐、薄霧灰、紅木褐等大地色與百日草紅襯托，並從羊角弧度取材，以幾何線條勾勒羊年圖騰。\n・圖片標示定價 5,380 元，同步系列另有休閒服飾與配件",
+    "brand": "On",
+    "price": "NT$5,380",
+    "source": "壹蘋新聞網",
+    "release": "台灣已上市（2026/12/19 公布即日起上市）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-21/2.webp",
+    "url": "https://news.nextapple.com/entertainment/20261220/9090386C07329399DB0BEFA2D1456B63",
+    "code": "",
+    "name": "On Cloudmonster 3 Hyper「Year of the Goat」羊年限定",
+    "note": "・路跑鞋｜On Cloudmonster 3 Hyper「Year of the Goat」羊年限定，主打長距離訓練，為 On 羊年限定系列首要焦點，靈感來自山羊敏捷不受拘束的身手。\n・腳感緩震又具回饋力，厚底輪廓腳底踩一抹搶眼深紅大底，替鞋款添上過年氣氛。\n・男款荒原棕配拿鐵褐，女款拿鐵褐搭薄霧灰；系列跳脫鮮豔大紅，改用大地色與百日草紅襯托，並從羊角彎曲弧度取材，以簡潔幾何線條勾勒羊年圖騰，呼應山羊溫順卻充滿力量的特質。\n・圖片標示男女款各 7,280 元，同步系列另有休閒服飾與配件",
+    "brand": "On",
+    "price": "NT$7,280",
+    "source": "壹蘋新聞網",
+    "release": "台灣已上市（2026/12/19 公布即日起上市）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "http://news.owlting.com/articles/1508589",
+    "code": "",
+    "name": "adidas ADIZERO EKIDEN 箱根驛傳系列：EVO SL 2／ADIOS PRO 5／BOSTON 13",
+    "note": "・路跑鞋｜adidas ADIZERO EKIDEN 箱根驛傳系列，致敬逾百年賽事傳承，集結 EVO SL 2、ADIOS PRO 5、BOSTON 13 三大鞋款。\n・設計以跑者迎朝陽奔跑於箱根山間為主題，紅藍漸層為主軸，鞋身前掌紅粉漸變至後跟藍色，搭配白三線，細節融入雲海、山巒及蘆之湖意象。\n・EVO SL 2 延續初代輕盈腳感，全新 Dynamic Density 中底讓推蹬過渡更流暢，能量回饋提升 9%；ADIOS PRO 5 為承襲「破2」冠軍基因的頂級競速款，BOSTON 13 適合中長距離訓練、定位萬金油。\n・ADIOS PRO 5、BOSTON 13 已於門市及官方購物網站發售；EVO SL 2 箱根配色 12 月 17 日至 19 日於臺北馬拉松運動博覽會獨家搶先販售",
+    "brand": "adidas",
+    "price": "NT$4,290–NT$7,900（BOSTON 13 NT$4,290、EVO SL 2 NT$4,890、ADIOS PRO 5 NT$7,900）",
+    "source": "奧丁丁新聞（adidas 提供）／TIDEZINE",
+    "release": "ADIOS PRO 5、BOSTON 13 已於門市及官方購物網站發售；EVO SL 2 箱根驛傳配色 2026/12/17–12/19 臺北馬拉松運動博覽會搶先販售",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-20",
+  "sneakers": [
+   {
+    "img": "https://static.nike.com/a/images/w_1280,q_auto,f_auto/3af038f3-f3e4-4173-9d93-dab613080540/kobe-6-protro-black-and-venom-green-io6261-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
+    "url": "https://www.nike.com/tw/launch/t/kobe-6-protro-black-and-venom-green",
+    "code": "IO6261-001",
+    "name": "Kobe 6 Protro 'Black and Venom Green'",
+    "note": "・球鞋｜Kobe 6 Protro「Black and Venom Green」年末佳節款，以煤炭為靈感，造型比以往更低、更俐落，也更具疾速感。\n・焦黑蛇紋鞋面閃過毒液綠及毒紫色，鞋墊同色系漸層設計可從半透明外底透出。\n・採用靈敏 Cushlon 泡棉與前足 Air Zoom Turbo 氣墊，搭配更貼近地面的抓地設計，提升場上腳感和速度。\n・臺灣定價 $6,300，12/25 上午 4:00 開始提供，型號 IO6261-001；另有大童款 $3,600 同時提供，原產國／地區為越南",
+    "brand": "Nike",
+    "price": "NT$6,300",
+    "source": "Nike SNKRS 台灣",
+    "release": "發售日 2026/12/25 04:00（Nike SNKRS 台灣，同步推出大童尺寸）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/adidas-anthony-edwards-3-kz5895-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/adidas-anthony-edwards-3-kz5895-release-info/",
+    "code": "KZ5895",
+    "name": "adidas Anthony Edwards 3 'Polarize'",
+    "note": "・球鞋｜adidas Anthony Edwards 3「Polarize」，為 Anthony Edwards 簽名籃球鞋新配色，臺灣現已發售，原文於 2026-12-20 整理販售資訊並歸類於籃球。\n・配色由圖片可見黑色鞋面搭配白色包覆鞋身，鞋舌標以橘色點綴，黑、白、橘形成鮮明對比。\n・臺灣定價 4,690 元，產品型號 KZ5895，原文未揭露中底科技等細節。\n・販售通路包括臺灣 adidas 官網與 adidas 指定門市，門市庫存可於商品頁面「查看門市庫存」確認；實際販售方式與地點異動以店家公告為準",
+    "brand": "adidas",
+    "price": "NT$4,690",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/20 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-20/1.webp",
+    "url": "https://hypebeast.com/zh/2026/12/66-north-hoka-tor-ultra-lo-1185593-dgry-dark-grey-1185593-earb-earth-brown-1185593-gcb-glacier-blue-collaboration-release-info",
+    "code": "1185593-DGRY／1185593-EARB／1185593-GCB",
+    "name": "66°North x HOKA Tor Ultra Lo",
+    "note": "・登山健走鞋｜66°North 慶祝成立 100 週年、首次鞋履聯乘，攜手 HOKA 重新演繹 Tor Ultra Lo，定位應對北大西洋極端氣候與嚴冬。\n・三配色 Dark Grey、Earth Brown、Glacier Blue，靈感源自冰島黑沙灘、火山泥與冰川；全粒面皮革、耐磨網眼與啞光飾邊鞋面採漸層處理，由淺風化色向下過渡至深色鞋底。\n・低筒鞋身融入防水 GORE-TEX 薄膜，搭載厚實緩震中底與高抓地力 Vibram Megagrip 大底。\n・鞋舌至鞋帶飾帶印地理坐標與緯度，致敬北極圈背景；移除鞋墊可見印在內底的隱藏冰島地圖，聯乘標誌低調點綴。\n・2026 年 12 月 11 日全球發售，建議零售價 €240（約 $260 美元），購買點為 HOKA",
+    "brand": "HOKA",
+    "price": "",
+    "source": "KIKS TW／Hypebeast",
+    "release": "2026-12-12 台灣抽籤販售（全台 8 間 HOKA 門市）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/hoka-2026-koshi-tan-tan-capsule-unboxing-cover-new.jpg",
+    "url": "https://kenlu.net/2026/12/hoka-2026-koshi-tan-tan-capsule-unboxing/",
+    "code": "",
+    "name": "HOKA 虎視眈眈（Koshi Tan-Tan）系列：Cielo X1 3.0／Rocket X 3／Mach 7／Clifton 11",
+    "note": "・路跑鞋｜HOKA「虎視眈眈 Koshi Tan-Tan」以深藍、金、白打造，靈感源自日本「驛傳」，含 Cielo X1 3.0、Rocket X 3、Mach 7、Clifton 11。\n・Cielo X1 3.0：Leno 編織鞋面，雙層 PEBA 夾碳板，約 195g，9,000 元；Rocket X 3：雙密度 PEBA 夾翼狀碳板，約 227g，8,280 元，兩款足跟差皆 7mm、男女共款。\n・Mach 7：超臨界 EVA 中底，前掌高抓地、後跟耐磨橡膠，足跟差 5mm，4,980 元；Clifton 11：CMEVA 中底、後跟支撐與 MetaRocker 弧形底，足跟差 8mm，5,080 元。\n・已於 ISPO+ HOKA 官網與指定店點販售",
+    "brand": "HOKA",
+    "price": "NT$4,980–NT$9,000（Mach 7 NT$4,980、Clifton 11 NT$5,080、Rocket X 3 NT$8,280、Cielo X1 3.0 NT$9,000）",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/16 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "sneakersNote": "",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-19",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-19/1.webp",
+    "url": "https://www.nike.com/tw/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
+    "code": "HF7545-003",
+    "name": "Kyle Wilson x Nike SB Air Max 95 'Black and Dutch Green'",
+    "note": "・球鞋｜Nike SB Air Max 95「Kyle Wilson」Black and Dutch Green，專為滑板打造的「110s」，融入滑手 Kyle Wilson 的個人風格、牙買加文化傳承與英國成長背景。\n・鞋面耐磨真皮搭堅固網布，鞋頭與擋泥罩浮凸壓紋麂皮抵禦砂紙、柏油與粗糙台階磨損；強化中底與調校鞋底提升敏捷掌控與耐用度。\n・鞋跟與前足 Max Air 氣墊提供靈敏回饋與緩震支撐，起跳落地保持舒適。\n・低調黑色鞋身點綴亮眼黃、綠細節，寶石質感 Swoosh 帶虹彩光澤；外底穩定片融入英國與牙買加地形圖，鞋墊圖樣取自紅嘴長尾蜂鳥燕尾羽毛，鞋舌有 K. Wilson 標誌",
+    "brand": "Nike",
+    "price": "NT$6,300",
+    "source": "Nike 台灣 SNKRS",
+    "release": "12/19 上午 10:00 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://nb.scene7.com/is/image/NB/msnb18gx_nb_02_i?$pdpflexf2$&wid=440&hei=440",
+    "url": "https://www.newbalance.com.tw/men/shoes/MSNB1V1_LI-FTW-851478.html",
+    "code": "MSNB18GX",
+    "name": "Fugazi x New Balance Niobium C_1",
+    "note": "・球鞋｜Fugazi x New Balance Niobium C_1，源自 New Balance Tokyo Design Studio 2020 年的 Niobium 概念鞋，台灣官方購物網站售價 NT$9,280。\n・一鞋三段變換：防水靴、戶外穆勒與室內拖鞋，鞋舌與後跟環繞拉鍊負責組裝變換，適合全天候、多場景穿著。\n・鞋面採彈性抗撕裂布料（stretch ripstop）搭配焊接 PU 貼片，主打舒適與支撐，適合全年全天穿著。\n・Fugazi 版本推出 Global Green 與 Black Carbon 兩色，手形客製五金取代傳統鞋眼，鞋身帶 Fugazium 元素符號、「Trust No One」標語與隱藏圖案",
+    "brand": "New Balance",
+    "price": "NT$9,280",
+    "source": "New Balance 台灣官網",
+    "release": "發售日 2026/12/21 11:00（台灣 New Balance 官網，會員商品）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://static.nike.com/a/images/w_1280,q_auto,f_auto/45128a8f-e36f-4c42-823b-fc0cf66bd112/%E5%A5%B3%E6%AC%BE-air-jordan-4-pink-thunder-hv0823-001-%E7%99%BC%E5%94%AE%E6%97%A5%E6%9C%9F.jpg",
+    "url": "https://www.nike.com/tw/launch/t/women-s-air-jordan-4-pink-thunder",
+    "code": "HV0823-001",
+    "name": "Women's Air Jordan 4 'Pink Thunder'",
+    "note": "・球鞋｜女款 Air Jordan 4「Pink Thunder」，Michael Jordan 經典運動鞋煥新登場，為經典款的新配色。\n・鞋面採用高級黑色皮革，搭配鐵鏽粉點綴，為經典「Thunder」配色增添更多質感，黑底與粉色細節形成對比。\n・提供尺寸包括 CM 22–29，臺灣頁面定價 $7,200，產品型號 SKU 為 HV0823-001，原產國／地區為越南。\n・同系列另有 Jordan 4 小童鞋款「Pink Thunder」定價 $3,100，以及幼童鞋款定價 $2,200，同步推出",
+    "brand": "Jordan",
+    "price": "NT$7,200",
+    "source": "Nike SNKRS 台灣",
+    "release": "發售日 2026/12/19 02:00（Nike SNKRS 台灣）",
+    "_srcs": [
+     "Duet"
+    ]
+   },
+   {
+    "img": "https://kenlu.net/wp-content/uploads/2026/12/kobe-bryant-x-nike-air-force-1-low-protro-iv4920-001-release-info-cover.jpg",
+    "url": "https://kenlu.net/2026/12/kobe-bryant-x-nike-air-force-1-low-protro-iv4920-001-release-info/",
+    "code": "IV4920-001",
+    "name": "Kobe Bryant x Nike Air Force 1 Low Protro 'Coals'",
+    "note": "・球鞋｜Kobe Bryant x Nike Air Force 1 Low Protro「Coals」，為 Nike 2026 聖誕節主題企劃「Kobe Coals」系列鞋款之一，臺灣現已發售。\n・配色以煤炭色調為主，搭配 Venom Green 綠毒液與 Purple Venom 紫毒液細節；圖片說明可見黑色鞋身配綠、紫雙色 Swoosh 外框。\n・同企劃另有 Kobe A.D. Protro、Kobe 6 Protro，以及 Nike Vapor Edge Kobe 6 美式足球釘鞋。\n・臺灣定價 5,000 元，型號 IV4920-001；販售店點包括臺灣 Nike 官網、YYsports 與摩曼頓多家 Nike 品牌／籃球體驗店，實際方式以店家公告為準",
+    "brand": "Nike",
+    "price": "NT$5,000",
+    "source": "KENLU.net",
+    "release": "台灣已發售（2026/12/18 公布，詳細時間未標示）",
+    "_srcs": [
+     "Duet"
+    ]
+   }
+  ],
+  "hiking": [],
+  "sneakersNote": "",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-18",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-18/1.jpg",
+    "url": "https://pronews.tw/2026/12/17/343899/?r=0479d7",
+    "code": "",
+    "name": "On Cloudtilt Moon 'Year of the Goat'",
+    "note": "・球鞋｜On Cloudtilt Moon「Year of the Goat」羊年限定，以都會生活為設計核心，為羊年限定系列三款鞋履之一，對應都會漫遊需求。\n・結合 CloudTec Phase 緩震科技及升級 Helion 超級泡棉，著重柔軟、順暢的步行體驗。\n・男款以荒原棕搭配神秘黑，女款以拿鐵褐與薄霧灰營造柔和層次；系列以大地色調取代大紅與金色，羊角弧形化作幾何圖騰。\n・適合城市街巷、日常通勤到異國旅行，兼顧機能與穿搭質感，適合自在漫遊的生活探索者",
+    "brand": "On",
+    "price": "",
+    "source": "創新聞",
+    "release": "12/17 羊年限定發表",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-18/2.jpg",
+    "url": "https://running.biji.co/index.php?q=news&act=info&id=114801",
+    "code": "",
+    "name": "MIZUNO HYPERWARP PURE 'TSUKIAKARI'",
+    "note": "・路跑鞋｜MIZUNO HYPERWARP PURE「TSUKIAKARI 月影」競速跑鞋，台灣上市版本為藏青 × 白，深色鞋身建立夜晚基調、亮色細節拉出明暗反差，反光元素呼應月光。\n・單腳約 137g（27.0cm）極致輕量，前掌約 31.5mm、後跟約 34.5mm、Drop 約 3mm，採無獨立鞋墊設計，腳底更接近地面。\n・上下層 MIZUNO ENERZY XP LIGHTWEIGHT 泡棉夾 3D 形狀 SMOOTH SPEED PLATE 碳板，中足內側立體上捲兼顧回彈與落地穩定；輕量梭織鞋面配 G3 Sole 高抓地輕量大底。\n・跑感強調快速反應與高步頻，觸地到離地轉換乾脆，適合能主動維持節奏、偏好低鞋重的跑者；偏好大量緩震柔軟腳感者較不合適",
+    "brand": "MIZUNO",
+    "price": "",
+    "source": "運動筆記",
+    "release": "近日台灣上市（新配色）",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-17",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/1.webp",
+    "url": "https://www.cool-style.com.tw/wd2/archives/1376139-nike-kobe-6-protro%e3%80%8cblack-and-venom-green%e3%80%8d%e5%8f%b0%e7%81%a3%e7%99%bc%e5%94%ae%e8%b3%87%e8%a8%8a%e5%85%ac%e9%96%8b",
+    "code": "IO6261-001",
+    "name": "Nike Kobe 6 Protro 'Black and Venom Green'",
+    "note": "・球鞋｜Nike Kobe 6 Protro「Black and Venom Green」為聖誕檔期新色，不走歡樂節慶風，改以「煤炭」為靈感，詮釋曼巴精神毫不留情的競爭態度。\n・大面積焦黑色覆蓋經典蛇鱗紋理鞋面，點綴毒液綠與毒紫細節；同色系漸層鞋墊透過半透明外底若隱若現，危險感十足。\n・延續低筒、俐落且具速度感的輪廓，搭載Cushlon泡棉與前足Air Zoom Turbo氣墊，兼顧靈敏回饋與緩震。\n・更貼近地面的抓地設計，強化快速啟動、急停與變向腳感，適合講求速度與靈活性的實戰球員。\n・台灣於2026年12月25日中午12點透過Nike台灣SNKRS發售，定價NT$6,300",
+    "brand": "Nike",
+    "price": "NT$6,300",
+    "source": "COOL-STYLE 潮流生活網",
+    "release": "12/25 中午 12:00 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/2.webp",
+    "url": "https://fashion.ettoday.net/news/3290222",
+    "code": "A24999C",
+    "name": "CONVERSE × PHANTACI Chuck 70 X",
+    "note": "・球鞋｜CONVERSE × PHANTACI Chuck 70 X為PHANTACI 20週年聯名高筒款，以周杰倫喜愛的珍珠奶茶為靈感，周杰倫本人也親自上腳示範。\n・提花面料鞋身將焦糖棕、琥珀色交織成奶茶攪拌時的流動紋理，加入PHANTACI標誌性粉色波點，宛如粉紅珍珠散落其間。\n・搭配復古奶油色鞋底與黑色圓形星星標誌，甜美色彩與街頭元素形成鮮明反差；配置專屬聯名鞋墊，鞋舌藏仿飲品包裝的營養成分表。\n・12月17日率先於PHANTACI台北旗艦店、西門直營店及官方商城等指定通路發售，12月19日起陸續登陸CONVERSE全球指定店鋪，適合喜歡甜美街頭風的收藏者",
+    "brand": "Converse",
+    "price": "NT$4,380",
+    "source": "ETtoday 新聞雲",
+    "release": "12/17 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/3.jpg",
+    "url": "https://fashion.ettoday.net/news/3290222",
+    "code": "A25000C",
+    "name": "CONVERSE × PHANTACI Jack Purcell PDM",
+    "note": "・球鞋｜CONVERSE × PHANTACI Jack Purcell PDM為PHANTACI 20週年珍奶聯名低筒款，以珍珠奶茶為靈感，周杰倫親自上腳示範。\n・提花面料鞋身以深淺棕色交錯，呈現奶茶般濃醇質感，走相對內斂路線，與高筒款的粉色波點形成對比。\n・保留Jack Purcell經典「開口笑」鞋頭，呼應喝下珍珠奶茶時的滿足感；配置專屬聯名鞋墊，鞋舌印仿飲品包裝的營養成分表。\n・12月17日率先於PHANTACI台北旗艦店、西門直營店及官方商城等指定通路發售，12月19日起陸續登陸CONVERSE全球指定店鋪，適合日常穿搭與低調收藏",
+    "brand": "Converse",
+    "price": "NT$3,980",
+    "source": "ETtoday 新聞雲",
+    "release": "12/17 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/4.webp",
+    "url": "https://invincible.com.tw/pages/story-invincible%C2%AE-x-vans-crash-work",
+    "code": "",
+    "name": "INVINCIBLE × Vans LX Authentic 'Crash Work'",
+    "note": "・球鞋｜INVINCIBLE × Vans LX Authentic「Crash Work」為雙方第三度聯名，以工裝文化重新詮釋Vans Premium系列經典LX Authentic。\n・保留標誌性雙層結構，內襯改用Hickory條紋斜紋布，取代前作的變形蟲與棋盤格圖案，工裝味更濃。\n・刻意不完美的車縫、額外拼接裁片與多色潑漆，營造粗獷解構美感，呈現製作過程留下的痕跡；海軍藍為INVINCIBLE獨家配色。\n・結合街頭文化、工裝影響與材質實驗，讓經典鞋型有了當代表情，適合喜歡解構工裝風的穿搭者。\n・全球線上抽籤於12月10日至17日中午在invincible.com.tw進行，亞洲12月19日在INVINCIBLE門市發售，同日全球指定Vans店鋪跟進",
+    "brand": "Vans",
+    "price": "NT$3,980",
+    "source": "INVINCIBLE 官方網站",
+    "release": "12/19 發售（線上抽選至 12/17 中午）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/5.webp",
+    "url": "https://www.gq.com.tw/article/sneakers-2026december-recommend",
+    "code": "CT8012-900",
+    "name": "Air Jordan 11 'Space Jam'",
+    "note": "・球鞋｜Air Jordan 11「Space Jam」睽違10年回歸，適逢電影《怪物奇兵》上映30週年，是Jordan Brand的紀念之作。\n・鞋款早在1995年NBA季後賽就由Michael Jordan穿上場，直到2000年才首次公開販售，歷史地位特殊。\n・保留經典大面積黑色漆皮，搭配2000年版本的皇家藍細節，一次集結不同時期的經典元素。\n・鞋跟號碼由2016年復刻版的「45」換回電影中所穿的「23」，並以刺繡方式呈現，是本代最關鍵的差異。\n・官方定價NT$7,600，2026年12月12日開賣，適合Jordan收藏迷與《怪物奇兵》影迷入手",
+    "brand": "Jordan",
+    "price": "NT$7,600",
+    "source": "GQ 台灣",
+    "release": "12/12 已發售",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/6.webp",
+    "url": "https://www.cool-style.com.tw/wd2/archives/1374388-%e5%8c%97%e9%a6%ac%e5%8d%9a%e8%a6%bd%e6%9c%83%e6%90%b6%e5%85%88%e9%96%8b%e8%b3%a3%ef%bc%81saucony-%e8%bc%95%e9%87%8f%e7%ab%b6%e9%80%9f%e9%9e%8b-endorphin-speed-6-%e6%ad%a3%e5%bc%8f%e7%99%bc",
+    "code": "",
+    "name": "Saucony Endorphin Speed 6 'Citron'",
+    "note": "・路跑鞋｜ENDORPHIN SPEED 6 第六代輕量競速訓練鞋，兼具競速效率、速度訓練與日常實用性，日常節奏跑到馬拉松賽道皆能駕馭。\n・中底採用全新 PWRRUN PBX 泡棉，提供更輕盈的緩震與能量回饋，搭配全新設計的翼型尼龍板，推進力更強勁。\n・SPEEDROLL 科技讓每一次落地到離地的步伐過渡更加流暢輕盈，提升整體腳感與推進效能。\n・本次為 CITRON 限定配色，全球預計 2027 年 2 月正式上市；台灣搶先於 2026 年 12 月 17 日起，在馬拉松運動博覽會、SAUCONY 新光三越 A11 直營門市及新竹巨城 SOGO 快閃店限量首賣",
+    "brand": "Saucony",
+    "price": "",
+    "source": "COOL-STYLE 潮流生活網",
+    "release": "12/17 起限量首賣",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/7.jpg",
+    "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
+    "code": "",
+    "name": "adidas Adizero Evo SL 2 'Ekiden'",
+    "note": "・路跑鞋｜ADIZERO EVO SL 2 箱根驛傳新色，延續初代深受跑者喜愛的輕盈腳感與俐落競速外型，12 月初已在台限時上市、本次迎來驛傳配色。\n・搭載全新 Dynamic Density 動態密度中底科技，讓後跟至前掌的推蹬過渡更流暢，能量回饋較初代提升 9%。\n・配色以紅藍漸層搭配經典白三線，設計取自跑者迎著朝陽奔跑於箱根山間的景象，融入雲海、山巒與蘆之湖意象。\n・12 月 17 日至 19 日在臺北馬拉松運動博覽會現場獨家搶先販售，致敬逾百年傳承的箱根驛傳學生長跑接力賽事",
+    "brand": "adidas",
+    "price": "NT$4,890",
+    "source": "COOL-STYLE 潮流生活網",
+    "release": "12/17–12/19 博覽會獨家搶先販售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/8.jpg",
+    "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
+    "code": "",
+    "name": "adidas Adizero Adios Pro 5 'Ekiden'",
+    "note": "・路跑鞋｜ADIZERO ADIOS PRO 5 頂級競速跑鞋，承襲助力馬拉松「破 2」紀錄的 ADIZERO 冠軍基因，為箱根驛傳系列三大鞋款之一。\n・配色以紅藍漸層為設計主軸，鞋身由前掌的紅粉色調漸變至後跟的藍色，搭配經典白三線，重現朝陽映照箱根山巒的景致。\n・鞋身細節融入雲海、山巒及蘆之湖等意象，將箱根獨有的自然風光與 ADIZERO 競速美學結合，致敬逾百年的箱根驛傳賽事。\n・已於門市及 adidas 官方購物網站正式發售；原文未揭露本款中底科技與鞋面材質細節",
+    "brand": "adidas",
+    "price": "",
+    "source": "COOL-STYLE 潮流生活網",
+    "release": "12/15 前已發售（門市／官網）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/9.jpg",
+    "url": "https://www.cool-style.com.tw/wd2/archives/1375692-%e7%82%ba%e6%97%a5%e6%9c%ac%e5%b9%b4%e5%ba%a6%e8%b7%91%e6%ad%a5%e7%9b%9b%e4%ba%8b%e8%80%8c%e7%94%9f%ef%bc%81adidas-adizero%e3%80%8c%e7%ae%b1%e6%a0%b9%e9%a9%9b%e5%82%b3%e3%80%8d%e7%b3%bb%e5%88%97",
+    "code": "",
+    "name": "adidas Adizero Boston 13 'Ekiden'",
+    "note": "・路跑鞋｜ADIZERO BOSTON 13 定位適合中長距離訓練的萬金油跑鞋，為箱根驛傳系列三大鞋款之一，適合日常中長距離訓練。\n・配色以紅藍漸層為設計主軸，鞋身由前掌的紅粉色調漸變至後跟的藍色，搭配經典白三線，重現朝陽映照箱根山巒的景致。\n・鞋身細節融入雲海、山巒及蘆之湖等意象，將箱根獨有的自然風光與 ADIZERO 競速美學結合，致敬逾百年的箱根驛傳賽事。\n・已於門市及 adidas 官方購物網站正式發售；原文未揭露本款中底科技與鞋面材質細節",
+    "brand": "adidas",
+    "price": "",
+    "source": "COOL-STYLE 潮流生活網",
+    "release": "12/15 前已發售（門市／官網）",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/10.jpg",
+    "url": "https://bouncin.net/p/news/new-stuff/6336/puma-represent-247-deviate-nitro-elite-4-pure-release",
+    "code": "315046-01／315047-01",
+    "name": "PUMA x 247 BY REPRESENT Deviate Pure NITRO",
+    "note": "・路跑鞋｜PUMA x 247 BY REPRESENT 第三波聯名款，Deviate Pure NITRO 為無碳板跑鞋，主打日常訓練與節奏跑，建議售價 NT$5,080。\n・搭載 NITROFOAM 氮氣中底科技，提供平順且靈敏的腳感；PUMAGRIP 橡膠耐磨大底帶來穩定的抓地表現。\n・鞋面採用工程網布材質，搭配襯墊鞋舌與柔軟鞋領，在透氣性與包覆舒適度之間取得平衡。\n・配色以「極簡黑」呈現 REPRESENT 一貫的粗獷風格，透過專屬配色與聯名標誌注入 247 設計風格。\n・2026 年 12 月 12 日晚間 6 點全球同步發售，台灣於新光三越台南西門新天地與 PUMA 台灣官方購物網站販售",
+    "brand": "Puma",
+    "price": "NT$5,080",
+    "source": "Bounce",
+    "release": "12/12 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/11.jpg",
+    "url": "https://bouncin.net/p/news/new-stuff/6336/puma-represent-247-deviate-nitro-elite-4-pure-release",
+    "code": "315048-01／315049-01",
+    "name": "PUMA x 247 BY REPRESENT Deviate NITRO Elite 4",
+    "note": "・路跑鞋｜PUMA x 247 BY REPRESENT 第三波聯名款，Deviate NITRO Elite 4 專為比賽日打造，建議售價 NT$8,080，適合追求賽事表現的跑者。\n・結合雙層 NITROFOAM ELITE 氮氣中底科技與碳纖維 PWRPLATE 動力推進片，實現高效率的能量轉換。\n・鞋身重量僅 170 公克（UK 8），主打輕量且迅速的回饋表現。\n・配色以「冷冽白」打造清爽俐落的視覺效果、展現新都市美學，專屬配色與聯名標誌注入 247 設計風格。\n・2026 年 12 月 12 日晚間 6 點全球同步發售，台灣於新光三越台南西門新天地與 PUMA 台灣官方購物網站販售",
+    "brand": "Puma",
+    "price": "NT$8,080",
+    "source": "Bounce",
+    "release": "12/12 發售",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/12.jpg",
+    "url": "https://wowsight.tw/2026/12/17/%e3%80%8a%e7%9c%8b%e8%a3%9d%e5%82%99%e3%80%8b%e7%91%9e%e5%a3%abon%e6%98%82%e8%b7%91%e7%be%8a%e5%b9%b4%e9%99%90%e5%ae%9a%e7%b3%bb%e5%88%97%ef%bc%8d%e6%96%b0%e5%b9%b4%e6%96%b0%e5%8b%95%e9%9d%9c/",
+    "code": "",
+    "name": "On Cloudmonster 3 Hyper 'Year of the Goat'",
+    "note": "・路跑鞋｜On Cloudmonster 3 Hyper「Year of the Goat」羊年限定，Cloudmonster 家族專為長距離訓練打造的高階跑鞋。\n・雙層 Helion 泡棉配置，上層 Helion HF 提供衝擊吸收與舒適感，下層 Helion 泡棉增加耐用性，展現出色緩震與高度回饋腳感。\n・鮮明的厚底輪廓與充滿動感的鞋身線條，男款荒原棕配拿鐵褐、女款拿鐵褐配薄霧灰，搭配醒目的深紅色大底注入新春氣息。\n・系列設計從羊角弧形輪廓汲取靈感，以幾何線條勾勒羊年專屬圖騰，大地色系營造內斂質感，適合長距離訓練跑者",
+    "brand": "On",
+    "price": "",
+    "source": "WOWSight",
+    "release": "12/17 羊年限定發表",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-17/13.jpg",
+    "url": "https://wowsight.tw/2026/12/17/%e3%80%8a%e7%9c%8b%e8%a3%9d%e5%82%99%e3%80%8b%e7%91%9e%e5%a3%abon%e6%98%82%e8%b7%91%e7%be%8a%e5%b9%b4%e9%99%90%e5%ae%9a%e7%b3%bb%e5%88%97%ef%bc%8d%e6%96%b0%e5%b9%b4%e6%96%b0%e5%8b%95%e9%9d%9c/",
+    "code": "",
+    "name": "On Cloud X 5 'Year of the Goat'",
+    "note": "・訓練鞋｜On Cloud X 5「Year of the Goat」羊年限定，以多元訓練需求為核心，呼應山羊跳躍、奔馳與伸展的靈活姿態，將運動風格融入日常穿搭。\n・重新調整中底結構與鞋身設計，打造更貼近地面的自然腳感，讓穿戴者在力量訓練與多功能性訓練之間切換自如。\n・男、女款皆以拿鐵褐與薄霧灰呈現自然柔和的視覺風格，輔以低調的節慶色彩點綴，隨心切換不同生活場景。\n・系列以羊角弧形為靈感的幾何圖騰與大地色調為設計語彙，動靜皆宜，適合想兼顧訓練與日常穿搭者",
+    "brand": "On",
+    "price": "",
+    "source": "WOWSight",
+    "release": "12/17 羊年限定發表",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-16",
+  "sneakers": [],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-16/1.webp",
+    "url": "https://udn.com/news/story/7270/9943746",
+    "code": "",
+    "name": "District Vision x New Balance SuperComp Rebel（女款）",
+    "note": "・路跑鞋｜District Vision x New Balance SuperComp Rebel聯名跑鞋女款，為遠東Garden City百貨獨家款。\n・售價6,880元，限量僅10雙，稀缺性是主要賣點；原文僅以圖片說明揭露，未介紹配色、中底科技、鞋面與重量。\n・於12月17至28日遠東Garden City「感謝慶」期間登場，屬周年慶規格檔期的獨家商品。\n・適合想入手限量聯名款的女性跑者；因數量極少且規格資訊有限，建議先向櫃位確認尺寸與鞋款細節再決定",
+    "brand": "New Balance",
+    "price": "NT$6,880",
+    "source": "聯合新聞網",
+    "release": "12/17–12/28 遠東 Garden City 感謝慶期間販售",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-15",
+  "sneakers": [],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-15/1.webp",
+    "url": "https://www.don1don.com/archives/244118/brooks-2026%e5%8f%b0%e5%8c%97%e9%a6%ac-expo-%e5%85%a8%e9%9d%a2%e5%85%ab%e6%8a%98%e8%b5%b7%ef%bc%8c%e6%90%b6%e5%85%88%e4%ba%ae%e7%9b%b8-hyperion-elite-6%e6%96%b0%e8%89%b2",
+    "code": "",
+    "name": "BROOKS HYPERION ELITE 6 全新配色",
+    "note": "・路跑鞋｜BROOKS HYPERION ELITE 6全新配色，屬品牌頂級競速系列，於2026台北馬拉松EXPO搶先亮相。\n・新色以競速定位與鮮明外型吸引目光；原文未揭露配色名稱，也未說明中底科技、鞋面材質與重量等規格。\n・定位提供追求速度與成績突破的跑者更多選擇，適合賽事競速使用，與同場主打緩震、日常訓練的鞋款形成區隔。\n・12月17至19日在台北圓山花博爭艷館240號BROOKS櫃位展出，展場鞋服全面8折起，限制款除外",
+    "brand": "Brooks",
+    "price": "",
+    "source": "don1don 動一動",
+    "release": "12/17–12/19 台北馬拉松 EXPO 搶先亮相",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-15/2.webp",
+    "url": "https://www.don1don.com/archives/244118/brooks-2026%e5%8f%b0%e5%8c%97%e9%a6%ac-expo-%e5%85%a8%e9%9d%a2%e5%85%ab%e6%8a%98%e8%b5%b7%ef%bc%8c%e6%90%b6%e5%85%88%e4%ba%ae%e7%9b%b8-hyperion-elite-6%e6%96%b0%e8%89%b2",
+    "code": "",
+    "name": "BROOKS GLYCERIN MAX 3",
+    "note": "・路跑鞋｜BROOKS GLYCERIN MAX 3「超級甘油3」為全新緩震跑鞋，於2026台北馬拉松EXPO首度亮相，是品牌今年展場的新品焦點。\n・延續超級甘油系列柔軟、Q彈的腳感，第三代進一步優化緩震與回彈表現，在舒適緩衝與跑步動能之間取得更好平衡。\n・整體體驗主打輕盈且富有活力，原文未揭露中底泡棉名稱、鞋面材質、重量與售價等細部規格。\n・適合日常訓練、長距離跑步與恢復跑等不同情境；12月17至19日在圓山花博爭艷館240號櫃位展出，展場鞋服全面8折起（限制款除外）",
+    "brand": "Brooks",
+    "price": "",
+    "source": "don1don 動一動",
+    "release": "12/17–12/19 台北馬拉松 EXPO 首度亮相",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-14",
+  "sneakers": [],
+  "hiking": [],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-13",
+  "sneakers": [],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-13/1.jpg",
+    "url": "https://istyle.ltn.com.tw/article/41880",
+    "code": "",
+    "name": "Nike Apex",
+    "note": "・路跑鞋｜Nike Apex為2027年全新競速跑鞋，於台北馬拉松EXPO搶先亮相，預計2027年1月7日正式上市。\n・首度採用兩組雙層堆疊可見式Air Zoom氣墊，外露式氣墊帶來強烈未來科技感，是鞋款最醒目的識別。\n・中底結合反向波形碳纖維板與全新ZoomX LT泡棉，並採零落差弧形設計，主打競速取向的推進與滾動感。\n・適合追求速度的競速跑者；原文僅揭露上述結構與上市日，未說明鞋面材質、重量、售價與適合距離，入手前需等正式規格公布",
+    "brand": "Nike",
+    "price": "",
+    "source": "自由電子報 iStyle",
+    "release": "2027/1/7 上市",
+    "_srcs": [
+     "Muse"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-13/2.png",
+    "url": "https://istyle.ltn.com.tw/article/41880",
+    "code": "",
+    "name": "Nike Swooshfly",
+    "note": "・路跑鞋｜Nike Swooshfly為碳板競速跑鞋，於台北馬拉松EXPO搶先亮相，預計2027年1月28日正式上市。\n・鞋面採半透明Vaporweave材質，搭配橘紅色細節點綴，外觀輕透且辨識度高。\n・中底搭載全新SkyX泡棉並結合碳纖維板，前掌另強化濕地抓地力，兼顧推進與濕滑路面表現。\n・原文定位為適合不同速度跑者的碳板跑鞋，相對不只服務菁英配速；未揭露重量、落差與售價，正式規格仍待上市資訊確認",
+    "brand": "Nike",
+    "price": "",
+    "source": "自由電子報 iStyle",
+    "release": "2027/1/28 上市",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": ""
+ },
+ {
+  "date": "2026-12-12",
+  "sneakers": [],
+  "hiking": [],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
+  "date": "2026-12-11",
+  "sneakers": [],
+  "hiking": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-11/1.webp",
+    "url": "https://news.owlting.com/articles/1506656",
+    "code": "",
+    "name": "UA VELOCITI Distance 2",
+    "note": "・路跑鞋｜UA VELOCITI Distance 2「堆跑量神器2.0」，是VELOCITI家族專為中長距離訓練打造的升級款，預計2027年1月中旬正式上市，先於12月17至19日台北馬拉松EXPO搶先曝光。\n・中底搭載進化版HOVR+科技，腳感更輕盈、柔軟且回彈舒適；加寬式鞋底設計，提升長距離訓練時的邁步穩定性。\n・鞋面升級為輕量化高透氣材質，兼顧跑動透氣與時尚感，俐落流線輪廓搭配鮮明配色，整體重量較前代減輕約8%。\n・適合LSD長距離慢跑、恢復跑與間歇訓練等多元課表；EXPO現場設試跑體驗，綁定官方LINE會員、試跑並填問卷，可獲運動方巾與新品上市優惠券",
+    "brand": "Under Armour",
+    "price": "",
+    "source": "奧丁丁新聞（Don1Don 動一動）",
+    "release": "2027 年 1 月中旬正式上市，12/17–12/19 台北馬拉松 EXPO 搶先曝光試跑",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "sneakersNote": "今日無重點新鞋情報",
+  "hikingNote": ""
+ }
 ]
