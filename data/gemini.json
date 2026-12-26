@@ -1,5 +1,153 @@
 [
   {
+    "date": "2026-12-27",
+    "radar": [
+      {
+        "title": "Claude Dreams 上 Claude Platform：離線整理代理記憶，產新記憶庫先審再掛",
+        "what": "Anthropic 12 月 25 日在 Advent of Claude 第 25 天推出 Dreams，拿一份既有記憶庫加 1 到 100 份過去會話紀錄非同步整理，合併重複、換掉過時事實、抓跨會話規律，寫成全新記憶庫，原本那份不動",
+        "why": "長跑代理最怕記憶越存越髒，錯筆記會進每一次會話；先產新版讓人審核再掛上，比直接改原記憶安全，官方範例 11 份紀錄約 2 分半、約 0.36 美元",
+        "availability": "研究預覽，只給申請到存取權的 Claude Managed Agents 開發者，要開兩個 beta 標記，不在 Claude App、Pro、Max、Team 裡，也不符合零資料保留與 HIPAA；台灣一般用戶目前在 App 裡用不到，未公布台灣專屬開放時程"
+      },
+      {
+        "title": "Grok 4.8 改採 1.8T 迴圈模型，聖誕後先出 beta",
+        "what": "馬斯克 12 月 24 日在 X 說 xAI 把 Grok 4.8 換成 1.8 兆參數迴圈架構模型，稱遠勝原本排的 1.7T 非迴圈版，正在強化學習，聖誕後至少先釋出 beta；3.6T 迴圈模型也已開始訓練，約 20 天",
+        "why": "迴圈架構是重用同一批層反覆運算換推理深度，GLM-5.4 與 Neutrino-2 近期都在走這條路，Grok 跟進代表大廠也在押這個方向，但目前沒有公開分數、模型卡、上下文或價格可驗證",
+        "availability": "尚未發布，台灣現在用不到，要等 beta 上線才知道方案與價格；現行最新仍是 Grok 4.7"
+      },
+      {
+        "title": "Kimi K3.2 Flash 上 OpenRouter：1M 上下文 API 每百萬 token 輸入 0.30 美元",
+        "what": "月之暗面首款 Flash 模型 12 月 25 日在 OpenRouter 上線，由月之暗面自己供貨，1,048,576 token 上下文、原生文字圖片影片輸入，輸入每百萬 token 0.30 美元、輸出 1.20 美元、快取讀取 0.006 美元，推理常開且預設最高檔",
+        "why": "旗艦級分數配 Flash 價格，長文件、影片理解與大量批次任務成本直接砍一截；但最高推理檔很容易想太多、輸出暴增，實測提醒平常降到 low 或 high 才划算",
+        "availability": "台灣開發者可經 OpenRouter 以 API 付費呼叫，月之暗面自家 API 仍要洽業務、開放權重未釋出；OpenRouter 目前沒有零資料保留路線，敏感資料先不要送"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Claude Dreams",
+        "url": "https://www.google.com/search?q=Claude+Dreams",
+        "summary": "Anthropic 離線整理代理記憶的新功能，產新記憶庫先審再掛"
+      },
+      {
+        "keyword": "Grok 4.8",
+        "url": "https://www.google.com/search?q=Grok+4.8",
+        "summary": "xAI 改採 1.8T 迴圈模型，聖誕後先出 beta，分數與價格未公布"
+      },
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash",
+        "summary": "月之暗面 Flash 模型上 OpenRouter，1M 上下文配低價 API"
+      },
+      {
+        "keyword": "Ling-3.3-flash",
+        "url": "https://www.google.com/search?q=Ling-3.3-flash",
+        "summary": "螞蟻 MIT 授權開放的 560B 多模態模型，自架需多張大顯存 GPU"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "summary": "Anthropic 旗艦新版，台灣創作者持續實測 3D 與文件任務"
+      },
+      {
+        "keyword": "Claude Code",
+        "url": "https://www.google.com/search?q=Claude+Code",
+        "summary": "在資料夾裡動手做事的寫程式代理，skill 教學與實機驗證成熱門題"
+      },
+      {
+        "keyword": "ChatGPT Skydive",
+        "url": "https://www.google.com/search?q=ChatGPT+Skydive",
+        "summary": "用語音叫 ChatGPT 看螢幕操作電腦，台灣 Plus 有限時免費試用"
+      },
+      {
+        "keyword": "Neutrino-2",
+        "url": "https://www.google.com/search?q=Neutrino-2",
+        "summary": "26.4B 推理模型壓到 4.8GB，本地社群熱議速度與授權限制"
+      },
+      {
+        "keyword": "nano-code2video",
+        "url": "https://www.google.com/search?q=nano-code2video",
+        "summary": "NVIDIA 開源用 Blender 程式做可編輯 3D 影片的代理流程"
+      },
+      {
+        "keyword": "Thysrael/Horizon",
+        "url": "https://www.google.com/search?q=Thysrael%2FHorizon",
+        "summary": "自架 AI 新聞雷達，12 月 26 日登 GitHub Trending 第一"
+      }
+    ],
+    "community": [
+      {
+        "title": "Neutrino-2 在 r/LocalLLaMA 爆紅：26B 推理壓進 4.8GB",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Neutrino-2+r%2FLocalLLaMA",
+        "summary": "12 月 26 日整理引述該串約 667 個讚，Fermion 把 Inkling-2-Mini 壓縮約 10.87 倍到 4.80GB，社群實測精度接近模型卡，但授權與閉源 runtime 仍被質疑"
+      },
+      {
+        "title": "Thysrael/Horizon 登 GitHub Trending 第一：自架 AI 新聞雷達",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Thysrael%2FHorizon+GitHub",
+        "summary": "12 月 26 日單日新增約 950 星，彙整 RSS、Hacker News、Reddit、X 與 GitHub 後用 LLM 過濾去重評分，產中英文每日簡報，可發到 GitHub Pages、信箱或訊息 webhook"
+      },
+      {
+        "title": "kalil0321/reverse-api-engineer 單日新增約 1,504 星",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=kalil0321%2Freverse-api-engineer",
+        "summary": "觀察網站實際流量就產出有型別的 API client 程式碼，可接 Claude Code、Codex、Cursor 與 OpenCode，連續多日在熱門榜前段"
+      },
+      {
+        "title": "NVIDIA nano-code2video 開源：代理寫 Blender 程式拍 3D 影片",
+        "source": "GitHub",
+        "url": "https://www.google.com/search?q=nano-code2video+NVlabs",
+        "summary": "12 月 24 到 25 日放上 NVlabs/nanolize，Apache 2.0 研究預覽；官方紀錄 40 秒展示片用了 515 個代理工作階段、約 4,518 美元模型費，要 Linux 叢集與 CUDA GPU，一般電腦跑不起來"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Claude Code 新手教學｜不會寫程式，也能做出自己的 skill【AI 入門 第 2 集】",
+        "url": "https://www.youtube.com/watch?v=laAvTIOgpyQ",
+        "channel": "MVSTUDIO_by_linlin",
+        "duration": "08:21",
+        "publishDate": "2026-12-26",
+        "keyword": "Claude Code",
+        "summary": "不用寫程式，用分鏡表示範把重複做法存成 skill，之後打一行指令就產出，並講怎麼改步驟與接外部服務"
+      },
+      {
+        "title": "我只對 AI 說了一句話，它蓋出一座城市！Claude 5.6 到底多強？｜露比爸實測",
+        "url": "https://www.youtube.com/watch?v=DySp8W_z_vo",
+        "channel": "露比爸Ruby daddy",
+        "duration": "05:01",
+        "publishDate": "2026-12-22",
+        "keyword": "Claude Opus 5.6",
+        "summary": "一句話讓 Claude 5.6 花約三小時做出 93 秒動畫，算圖與配樂程式都自己寫，片中拆它懂空間、光影與改錯的能力"
+      },
+      {
+        "title": "它會自己動滑鼠！Skydive 怎麼開、怎麼用，我叫它做了 38 件事",
+        "url": "https://www.youtube.com/watch?v=xLvaH1i0xz4",
+        "channel": "蝦說 AI (小金老師)",
+        "duration": "11:40",
+        "publishDate": "2026-12-21",
+        "keyword": "ChatGPT Skydive",
+        "summary": "手把手教 Skydive 怎麼開、怎麼下指令、怎麼停，並實際叫它做 38 件事，含方案額度與隱私提醒"
+      },
+      {
+        "title": "(最新)Claude 5.6 來了！Opus vs Sonnet 怎麼選？6大升級、4大模型比較＋3D建模與報表實測",
+        "url": "https://www.youtube.com/watch?v=5e5dyFN8_X0",
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "08:23",
+        "publishDate": "2026-12-23",
+        "keyword": "Claude Opus 5.6",
+        "summary": "比較 Opus 與 Sonnet 5.6 定位，實測一句話做台灣黑熊手機架 3D 模型與同一份報告的新舊模型差異"
+      },
+      {
+        "title": "Claude Code 手把手教學：10 個做法，從零做出一個 App",
+        "url": "https://www.youtube.com/watch?v=Bh3EfUEjs1Y",
+        "channel": "喵懂 AI",
+        "duration": "21:40",
+        "publishDate": "2026-12-20",
+        "keyword": "Claude Code",
+        "summary": "從空資料夾用一段話做出能玩的 3D 夜市遊戲，逐招示範指揮子代理、自己測試與用 /goal 設完成條件"
+      }
+    ]
+  },
+  {
     "community": [
       {
         "source": "Hacker News",
