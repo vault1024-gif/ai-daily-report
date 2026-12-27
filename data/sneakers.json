@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-27",
+  "sneakers": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-27/1.webp",
+    "url": "https://www.newbalance.com.tw/gender-neutral/shoes/U204LV1_LI-FTW-880333.html",
+    "code": "U204L8H6",
+    "name": "New Balance 204L「月塵色／城堡灰」",
+    "note": "球鞋｜2000 年代跑鞋靈感的低筒復古鞋型\n・鞋面麂皮與網布拼接，月塵色與城堡灰配色，含豬皮材質\n・70 年代跑鞋的修長輪廓，覆片以弧線勾勒，EVA 緩震\n・中性款，台灣官方購物網站 12/29 11:00 發售",
+    "brand": "New Balance",
+    "price": "NT$3,680",
+    "source": "New Balance 台灣官方購物網站",
+    "release": "2026-12-29 11:00",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ],
+  "hiking": [],
+  "sneakersNote": "",
+  "hikingNote": "當天無跑鞋／訓練鞋／登山健走鞋新消息"
+ },
+ {
   "date": "2026-12-26",
   "sneakers": [],
   "hiking": [
@@ -327,20 +349,6 @@
   "date": "2026-12-19",
   "sneakers": [
    {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-19/1.webp",
-    "url": "https://www.nike.com/tw/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
-    "code": "HF7545-003",
-    "name": "Kyle Wilson x Nike SB Air Max 95 'Black and Dutch Green'",
-    "note": "・球鞋｜Nike SB Air Max 95「Kyle Wilson」Black and Dutch Green，專為滑板打造的「110s」，融入滑手 Kyle Wilson 的個人風格、牙買加文化傳承與英國成長背景。\n・鞋面耐磨真皮搭堅固網布，鞋頭與擋泥罩浮凸壓紋麂皮抵禦砂紙、柏油與粗糙台階磨損；強化中底與調校鞋底提升敏捷掌控與耐用度。\n・鞋跟與前足 Max Air 氣墊提供靈敏回饋與緩震支撐，起跳落地保持舒適。\n・低調黑色鞋身點綴亮眼黃、綠細節，寶石質感 Swoosh 帶虹彩光澤；外底穩定片融入英國與牙買加地形圖，鞋墊圖樣取自紅嘴長尾蜂鳥燕尾羽毛，鞋舌有 K. Wilson 標誌",
-    "brand": "Nike",
-    "price": "NT$6,300",
-    "source": "Nike 台灣 SNKRS",
-    "release": "12/19 上午 10:00 發售",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
     "img": "https://nb.scene7.com/is/image/NB/msnb18gx_nb_02_i?$pdpflexf2$&wid=440&hei=440",
     "url": "https://www.newbalance.com.tw/men/shoes/MSNB1V1_LI-FTW-851478.html",
     "code": "MSNB18GX",
@@ -380,6 +388,20 @@
     "release": "台灣已發售（2026/12/18 公布，詳細時間未標示）",
     "_srcs": [
      "Duet"
+    ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/sneakers/2026-12-19/1.webp",
+    "url": "https://www.nike.com/tw/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green",
+    "code": "HF7545-003",
+    "name": "Kyle Wilson x Nike SB Air Max 95 'Black and Dutch Green'",
+    "note": "・球鞋｜Nike SB Air Max 95「Kyle Wilson」Black and Dutch Green，專為滑板打造的「110s」，融入滑手 Kyle Wilson 的個人風格、牙買加文化傳承與英國成長背景。\n・鞋面耐磨真皮搭堅固網布，鞋頭與擋泥罩浮凸壓紋麂皮抵禦砂紙、柏油與粗糙台階磨損；強化中底與調校鞋底提升敏捷掌控與耐用度。\n・鞋跟與前足 Max Air 氣墊提供靈敏回饋與緩震支撐，起跳落地保持舒適。\n・低調黑色鞋身點綴亮眼黃、綠細節，寶石質感 Swoosh 帶虹彩光澤；外底穩定片融入英國與牙買加地形圖，鞋墊圖樣取自紅嘴長尾蜂鳥燕尾羽毛，鞋舌有 K. Wilson 標誌",
+    "brand": "Nike",
+    "price": "NT$6,300",
+    "source": "Nike 台灣 SNKRS",
+    "release": "12/19 上午 10:00 發售",
+    "_srcs": [
+     "Muse"
     ]
    }
   ],
