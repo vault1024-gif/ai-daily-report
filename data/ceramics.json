@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-27",
+    "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/1.webp",
+        "url": "https://event.moc.gov.tw/search-2893460.html",
+        "title": "2026苗栗陶藝術節國際當代陶瓷邀請展・陶躍未來，免費展到1/3",
+        "source": "文化部全國藝文活動資訊系統",
+        "summary": "・展期2026/10/31至2027/1/3，苗栗陶瓷博物館（苗栗陶瓷農創園區，公館鄉館南村14鄰館南352號），不售票，只剩最後一週\n・這是藝術節的邀請展，與先前介紹的國際陶瓷競賽展不同場；本屆主題「陶躍未來 Ceramics Igniting Future」，競賽共16國、372件作品參賽\n・同園區還有臺灣陶藝薪傳成就獎與客庄陶藝培訓成果展，適合一次看完當代邀請、競賽與地方傳承三條線",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/2.webp",
+        "url": "https://event.aire.tw/e/2f2c1z20tl-%E5%87%9D%E7%99%BD%E4%B9%8B%E5%A2%83-%E5%BE%B7%E5%8C%96%E7%99%BD%E7%93%B7%E5%85%B8%E8%97%8F%E5%B1%95",
+        "title": "《凝白之境》德化白瓷典藏展，板橋有章藝術博物館1/6開展",
+        "source": "天天找好玩（資料來源：文化部藝文活動）",
+        "summary": "・展期2027/1/6至1/16，只有11天，新北市板橋區有章藝術博物館，大觀路一段59號，票價來源未提供，出發前請向主辦中華八方文化交流協會確認\n・主打德化白瓷「白、潤、透、雅」的氣韻，分「百相凝瓷」「當代・意象」「制器尚象」「新庭雅具」四個單元\n・內容含人物造像、當代瓷塑、陳設器與主題茶具，從傳統造像看到當代日用雅物，短展期要先排時間",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "",
+        "url": "https://event.moc.gov.tw/search-2887920.html",
+        "title": "《釉現芳華》王秀琴陶藝個展，台中74藝術中心免費展到1/10",
+        "source": "文化部全國藝文活動資訊系統",
+        "summary": "・展期2026/11/11至2027/1/10，台中74藝術中心，環中東路二段597號，不售票，每週四、五休館\n・王秀琴花藝教學30餘年、做陶20多年，把花開葉落與四季更迭的觀察放進陶土，釉色層次豐富\n・作品含大型景觀陶雕、生活花器、茶器與釉彩壁掛，用徒手捏塑、泥板成型與多塊拼接做出山巒、枯木與花瓣的有機造型",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/4.webp",
+        "url": "https://autourasia.com/exploring-bat-trang-ceramic-village-in-hanoi-a-signature-craft-of-vietnam-b283.html",
+        "title": "越南八場 Bát Tràng：河內旁700年陶村，青花與冰裂釉",
+        "source": "Autour Asia",
+        "summary": "・在河內老城區東邊紅河對岸約14公里，14世紀起做陶，1352年已見於史書，15至17世紀賣到日本、中國與西方商船，2023年列越南國家非物質文化遺產\n・招牌釉色有稻殼灰釉的象牙白、15世紀起的青花 men lam、17世紀起的冰裂釉 men ran 與鐵錳褐釉，茶具、青花碗盤與冰裂花瓶最典型\n・村子免費進，家庭工坊散在巷弄裡可看拉坯手繪，也能付費體驗約1小時；河內 Long Bien 搭47A公車40至45分鐘，或 Grab 約30分鐘，平日早上人較少，帶越南盾現金",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/5.webp",
+        "url": "https://portugaltraveltips.com/caldas-da-rainha/",
+        "title": "葡萄牙卡爾達什達賴尼亞 Caldas da Rainha：Bordallo Pinheiro 的捲心菜陶",
+        "source": "Portugal Travel Tips",
+        "summary": "・里斯本以北約1小時、Óbidos 旁10分鐘的溫泉市集鎮，做陶已有數百年，1884年漫畫家 Rafael Bordalo Pinheiro 在此設廠\n・代表作是捲心菜葉盤、水果碗、青蛙與燕子等寫實又幽默的彩陶，至今仍以19世紀原模生產；他創的 Zé Povinho 也成了葡萄牙庶民象徵\n・可看 Casa Museu São Rafael 與工廠商店（博物館平日多需預約）、陶瓷博物館 Museu de Cerâmica，再走 Rota Bordalliana 大型陶塑路線約1小時；里斯本搭快速巴士約1小時10分鐘最方便，火車線2026年仍在修復中，出發前先查 CP",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/6.webp",
+        "url": "http://news.marketersmedia.com/chinese-contemporary-ceramic-art-international-touring-exhibition/89214123",
+        "title": "景德鎮當代陶瓷巡迴展深圳登場，主辦稱手工瓷已列 UNESCO 世界遺產",
+        "source": "MarketersMedia（景德鎮陶瓷大學新聞稿）",
+        "summary": "・12/23消息：深圳設計博物館與景德鎮陶瓷大學合辦的 China Porcelain Global Journey 巡迴展，在深圳灣文化廣場作「回鄉」首展\n・新聞稿稱景德鎮手工瓷遺產已於2026年7月列入 UNESCO 世界遺產名錄，千年窯火成為新的文化地標，此說法來自主辦單位發布\n・展覽並置陶瓷大師經典瓷作與當代藝術家前衛創作，另設「陶瓷材料當代應用」單元，從瓷片談到工業級應用，看傳統工藝如何接上當代設計",
+        "category": "國際新聞"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "note": "台灣展覽2則、世界陶瓷地2則、國際新聞1則",
     "items": [
