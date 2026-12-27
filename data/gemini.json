@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-28",
+    "radar": [
+      {
+        "title": "Gemini Carbon 與 Neon 加上密碼學攻擊防護，破加密請求直接拒絕",
+        "what": "Google DeepMind 12 月 27 日宣布在 Gemini 4 Carbon 與 Gemini 4 Neon 逐步上線專用防護，拒絕破解廣泛使用加密、削弱密碼學硬度假設、以及縮小複雜度類別差距影響加密的請求，並將把禁止用模型降低廣泛使用密碼學安全寫進禁用政策",
+        "why": "前沿模型開始被當成密碼分析工具管制，防禦方做後量子遷移、用加密函式庫、安全審查與教學仍允許，但官方承認可能誤拒，研究者目前沒有公開申訴或豁免流程",
+        "availability": "防護正在 Carbon 與 Neon 上逐步推出，台灣使用這兩個模型的人同樣會碰到拒絕，政策文字更新日期未公布，一般聊天與寫程式用途不受影響"
+      },
+      {
+        "title": "Vercel Auto Routing 公開 beta：傳 vercel/auto 就自動挑模型",
+        "what": "Vercel 12 月 26 日在 AI Gateway 推出 Auto Routing 公開 beta，開發者把模型名稱寫成 vercel/auto，內部 vercel/decision 模型先把請求分成 Light、Standard、Advanced、Frontier 四級，再依能力與含快取的估計價格挑模型，並用 session 釘住快取",
+        "why": "不用自己維護路由規則就能讓簡單任務用便宜模型、難任務自動升級，目前池子是 Gemini Helium、GPT-6.2 Sol 與 Gemini 4 Neon 三款，沒有 Claude 目標，價差約兩倍",
+        "availability": "公開 beta，台灣開發者有 Vercel AI Gateway 帳號就能試，支援 AI SDK 6 以上與 OpenAI、Anthropic 相容 API，不支援 BYOK 與 AI SDK 5，只限文字 HTTP 請求；不收路由附加費，但 decision 判定呼叫本身照 token 計費且公開目錄未列單價"
+      },
+      {
+        "title": "Grok 4.8 分數圖曝光 56.8，beta 仍未上線",
+        "what": "馬斯克 12 月 27 日在 X 貼出圖表，稱未發布的 1.8T 迴圈版 Grok 4.8 在 Artificial Analysis Intelligence Index 拿 56.8 分，遠高於 Grok 4.7 的 34.4，並說測試後模型又進步了",
+        "why": "這是聖誕後 beta 承諾後第一個具體分數，但 Artificial Analysis 尚未自行公布該結果，xAI 官網與開發文件仍以 Grok 4.7 為最新，沒有模型卡、上下文、價格或確切日期可驗證",
+        "availability": "尚未發布，台灣現在用不到，要等 beta 上線才知道開放方案與價格，現行最新仍是 Grok 4.7"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Gemini cryptanalysis safeguards",
+        "url": "https://www.google.com/search?q=Gemini+cryptanalysis+safeguards",
+        "summary": "Google 在 Carbon 與 Neon 拒絕破加密請求，後量子遷移與防禦工作仍允許"
+      },
+      {
+        "keyword": "Vercel Auto Routing",
+        "url": "https://www.google.com/search?q=Vercel+Auto+Routing",
+        "summary": "傳 vercel/auto 由判定模型分四級難度自動挑模型，公開 beta 不支援 BYOK"
+      },
+      {
+        "keyword": "Grok 4.8",
+        "url": "https://www.google.com/search?q=Grok+4.8",
+        "summary": "馬斯克貼 56.8 分圖表，1.8T 迴圈版 beta 仍未上線且分數未經第三方公布"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "summary": "Anthropic 旗艦新版，台灣創作者實測 3D 動畫與新舊模型差異"
+      },
+      {
+        "keyword": "ChatGPT Skydive",
+        "url": "https://www.google.com/search?q=ChatGPT+Skydive",
+        "summary": "用語音叫 ChatGPT 看螢幕操作電腦，台灣 Plus 有限時免費試用"
+      },
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash",
+        "summary": "月之暗面便宜版模型，台灣實測每美元題數贏過旗艦 K3.1 Pro"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "url": "https://www.google.com/search?q=Gemini+Helium",
+        "summary": "Google 12 月 18 日推出的快速主力模型，台灣 App 可用但要注意答錯率"
+      },
+      {
+        "keyword": "Ling-3.3-flash",
+        "url": "https://www.google.com/search?q=Ling-3.3-flash",
+        "summary": "螞蟻 MIT 授權開放的 560B 多模態模型，自架需多張大顯存 GPU"
+      },
+      {
+        "keyword": "Qwen Flash Next",
+        "url": "https://www.google.com/search?q=Qwen+Flash+Next",
+        "summary": "本地模型在 r/LocalLLaMA 爆紅，有人說用過後雲端旗艦都不香了"
+      },
+      {
+        "keyword": "Leonxlnx/cinetic",
+        "url": "https://www.google.com/search?q=Leonxlnx%2Fcinetic",
+        "summary": "給寫程式代理的動態設計 skill，一句 brief 做產品發表影片"
+      }
+    ],
+    "community": [
+      {
+        "title": "Qwen Flash Next 在 r/LocalLLaMA 爆紅：用過本地版，雲端旗艦不香了",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Qwen+Flash+Next+ruined+me+r%2FLocalLLaMA",
+        "summary": "12 月 26 日貼文約 355 個讚、235 則留言，有無限額度雲端模型可用的人說本地 Qwen Flash Next 讓他對 Astra、Fable 等旗艦越來越無感，留言也提醒 GLM 與 DeepSeek 新版將至"
+      },
+      {
+        "title": "Hyperflare v1.1 把 220B 的 Hy4.1-Flash 塞進單張 GPU",
+        "source": "Hugging Face",
+        "url": "https://www.google.com/search?q=Hyperflare+v1.1+Hy4.1-Flash+aktor-lab",
+        "summary": "aktor-lab 的 ExLlamaV3 配方把騰訊 220B、每 token 啟用約 12B 的 Hy4.1-Flash 量化後放單卡，Engram 表放 NVMe SSD 不佔顯存，宣稱保留 1M 上下文，RTX PRO 6000 解碼約 140.5 tok/s，數字未經獨立重跑且授權限內部使用"
+      },
+      {
+        "title": "Leonxlnx/cinetic 本週 GitHub Trending 增星最多",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Leonxlnx%2Fcinetic+GitHub",
+        "summary": "12 月 21 到 27 日週榜增星約 8,807 顆居首，MIT 授權的動態設計 skill 讓 Claude Code、Codex 從 brief 寫腳本、做動畫、配樂並檢查輸出，成品影片與可改的程式一起交付"
+      },
+      {
+        "title": "google/GNM 週榜第二：Google 開源 3D 參數人體模型",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=google%2FGNM+GitHub",
+        "summary": "本週增星約 7,764 顆，Apache 2.0 開源的參數人體模型生態含高精度頭部、12 月 21 日釋出的全身預覽，以及把一般照片或影片擬合成 3D 頭部網格的預測工具"
+      },
+      {
+        "title": "Epoch AI：筆電能跑的開源模型只落後前沿約 11 個月",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Epoch+AI+laptop+open+models+11+months+Hacker+News",
+        "summary": "12 月 27 日 Hacker News 熱議串約 899 分、368 則留言，Epoch AI 量測能在 48GB MacBook Pro 跑的開源模型約 11 個月後追上當時前沿能力，Meta Muse Glimmer 1.5 是目前本地紀錄保持者"
+      }
+    ],
+    "videos": [
+      {
+        "title": "ChatGPT Skydive 零基礎完整教學 #skydive",
+        "url": "https://www.youtube.com/watch?v=HaVVtD1XJA8",
+        "channel": "許博-輕鬆學",
+        "duration": "09:38",
+        "publishDate": "2026-12-24",
+        "keyword": "ChatGPT Skydive",
+        "summary": "從準備開始帶兩個入門練習與 12 個生活案例，講好指令三重點與三種停止方法，送出前先停下來核對"
+      },
+      {
+        "title": "ChatGPT Skydive 台灣能用了：Plus 免費試用怎麼拿到 2 小時、Mac 和 Windows 怎麼開",
+        "url": "https://www.youtube.com/watch?v=fgmUTXTWyAA",
+        "channel": "AI行銷煉金術",
+        "duration": "05:57",
+        "publishDate": "2026-12-25",
+        "keyword": "ChatGPT Skydive",
+        "summary": "講台灣誰能用、Plus 每週免費 1 小時試用怎麼算才拿得到 2 小時，Mac 與 Windows 開法和隱私提醒，片中註明是說明版未實測"
+      },
+      {
+        "title": "【模型競技場 EP14】KIMI 便宜版贏 M4，旗艦竟沒比較強？兩週半見底加政治題內心戲實測",
+        "url": "https://www.youtube.com/watch?v=emfoeL04fNQ",
+        "channel": "市井律師BOB-嚴律",
+        "duration": "11:48",
+        "publishDate": "2026-12-25",
+        "keyword": "Kimi K3.2 Flash",
+        "summary": "用每週額度與月費換算實測 Kimi，便宜版 K3.2 Flash 每美元題數贏 MiniMax M4，旗艦 K3.1 Pro 只打平，並揭露月總量約兩週半與最高思考偏慢兩個坑"
+      },
+      {
+        "title": "Gemini Helium 五週就換主力！台灣哪裡用得到、要小心什麼",
+        "url": "https://www.youtube.com/watch?v=QbiCNLKouBo",
+        "channel": "AI 好友實驗室",
+        "duration": "07:44",
+        "publishDate": "2026-12-20",
+        "keyword": "Gemini Helium",
+        "summary": "用對話講 Helium 各方案一次能讀多少、台灣哪些入口用得到，並提醒獨立測試分數上升但答錯率也從約 8% 升到約 18%"
+      },
+      {
+        "title": "【EP86】🚨正式上線！一句話叫 Claude Opus 5.6 做 3D 動畫，不用寫程式！官方 7 個驚人作品＋我實際做給你看",
+        "url": "https://www.youtube.com/watch?v=C52x0EchJUk",
+        "channel": "iPAS陪跑師 X Stan",
+        "duration": "05:24",
+        "publishDate": "2026-12-22",
+        "keyword": "Claude Opus 5.6",
+        "summary": "先看官方 7 個作品，再實測一句話做出 15 秒台北 101 跨年煙火 3D 動畫，並講怎麼開始與免費版沒有 Opus 5.6 的限制"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "radar": [
       {
