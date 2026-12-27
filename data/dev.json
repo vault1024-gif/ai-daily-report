@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-28",
+    "note": "",
+    "items": [
+      {
+        "url": "https://blog.ostorlab.co/xmlseclibs-signature-forgery-empty-hmac-cve-2026-160417.html",
+        "why": "它是常見 PHP SAML 函式庫的相依套件，有用 SAML 登入的站要升版並確認驗證時有載入非空金鑰",
+        "title": "xmlseclibs 重大漏洞 CVE-2026-160417：空 HMAC 金鑰可偽造 XML／SAML 簽章，3.2.1 與 5.0.3 已修復",
+        "source": "Ostorlab",
+        "summary": "12/26 公布的 PHP XML 簽章函式庫漏洞，verifySignature 接受空的 HMAC-SHA1 金鑰、3.x 連未載入金鑰也接受，攻擊者用公開的空金鑰就能讓偽造的登入 assertion 被當真簽章（CVSS 4.0 為 9.1），修復版 3.2.1 與 5.0.3 同日發佈，4.x 無修復版須升 5.0.3",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://blog.ostorlab.co/authentik-authentication-bypass-cve-2026-160086.html",
+        "why": "自架 authentik 當 SSO 的人要確認 server 與 proxy outpost 都已升到修復版，只升 server 不夠",
+        "title": "authentik 兩個登入繞過 CVE-2026-160086／160087 公布：修復版已出一個月，舊版仍可繞過 SSO",
+        "source": "Ostorlab",
+        "summary": "12/26 才編號公布的兩個漏洞，nginx forward-auth 路徑正規化差異可免登入讀寫受保護應用（CVSS 4.0 為 9.3），聯邦 JWT 只用 username 比對可冒充既有帳號（9.4），影響 2026.5.9 以前與 2026.8.0 到 2026.8.6，修復在 2026.5.9 與 2026.8.7、11/25 已發佈",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://blog.ostorlab.co/volumio-unauthenticated-os-command-injection-cve-2026-160415.html",
+        "why": "還沒更新的 Volumio 裝置在同一個區域網路就暴露，升版後 port 3000 仍應只開給可信網段",
+        "title": "Volumio 重大漏洞 CVE-2026-160415：同網段免帳號可執行指令，樹莓派等裝置要升 4.264",
+        "source": "Ostorlab",
+        "summary": "12/26 公布，4.264 以前的 Socket.IO callMethod 不需登入，setTimezone 與 setHostname 把輸入拼進 shell 指令，連得到 port 3000 就能以 volumio 或 root 執行指令（CVSS 3.1 為 9.8），修復版 4.264 其實 12/11 就已發佈、當時只寫改善安全性",
+        "category": "資安／嵌入式"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "note": "",
     "items": [
