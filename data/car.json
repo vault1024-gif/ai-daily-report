@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-28",
+  "note": "",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-28/1.webp",
+    "url": "https://c.8891.com.tw/news/bmw/3-series-sedan/23065",
+    "why": "BMW 主力運動房車大改款，燃油與純電雙線同步在台接單",
+    "title": "大改款 BMW 3 系列與純電 i3 台灣同步預售，預付 10 萬先排單、售價未公布",
+    "source": "8891新車",
+    "summary": "・汎德 12/28 啟動接單，燃油 320 Sport／M Sport／M350 xDrive M Tech，純電 i3 40 xDrive Sport／M Sport、i3 50 xDrive M Sport，各 3 等級\n・預售價未公布，全車系預付 10 萬元先排單\n・燃油 320 為 2.0 升四缸渦輪 211hp、零百 7.4 秒，M350 為 3.0 升直六 426hp、零百 4.1 秒，均有 48V 與八速手自排\n・純電 i3 雙馬達四驅、800V，40 版 374hp、續航 710km，50 版 469hp、續航 912km\n・Neue Klasse 設計，Panoramic Vision 全視域顯示加 17.9 吋中控，全系標配飾光水箱護罩與 360 度環景",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "note": "今日無重大新車消息",
   "items": []
@@ -19,18 +37,6 @@
   "note": "",
   "items": [
    {
-    "img": "",
-    "url": "https://speed.ettoday.net/news/3292597",
-    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
-    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
-    "source": "ETtoday 車雲",
-    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
-    "category": "汽車／Benz",
-    "_srcs": [
-     "Duet"
-    ]
-   },
-   {
     "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
     "url": "https://c.8891.com.tw/news/bmw/x5/23059",
     "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
@@ -40,6 +46,18 @@
     "category": "汽車／BMW",
     "_srcs": [
      "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "https://speed.ettoday.net/news/3292597",
+    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
+    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
+    "source": "ETtoday 車雲",
+    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
+    "category": "汽車／Benz",
+    "_srcs": [
+     "Duet"
     ]
    }
   ]
