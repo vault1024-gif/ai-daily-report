@@ -1,226 +1,280 @@
 [
-  {
-    "date": "2026-12-27",
-    "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
-    "items": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/1.webp",
-        "url": "https://event.moc.gov.tw/search-2893460.html",
-        "title": "2026苗栗陶藝術節國際當代陶瓷邀請展・陶躍未來，免費展到1/3",
-        "source": "文化部全國藝文活動資訊系統",
-        "summary": "・展期2026/10/31至2027/1/3，苗栗陶瓷博物館（苗栗陶瓷農創園區，公館鄉館南村14鄰館南352號），不售票，只剩最後一週\n・這是藝術節的邀請展，與先前介紹的國際陶瓷競賽展不同場；本屆主題「陶躍未來 Ceramics Igniting Future」，競賽共16國、372件作品參賽\n・同園區還有臺灣陶藝薪傳成就獎與客庄陶藝培訓成果展，適合一次看完當代邀請、競賽與地方傳承三條線",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/2.webp",
-        "url": "https://event.aire.tw/e/2f2c1z20tl-%E5%87%9D%E7%99%BD%E4%B9%8B%E5%A2%83-%E5%BE%B7%E5%8C%96%E7%99%BD%E7%93%B7%E5%85%B8%E8%97%8F%E5%B1%95",
-        "title": "《凝白之境》德化白瓷典藏展，板橋有章藝術博物館1/6開展",
-        "source": "天天找好玩（資料來源：文化部藝文活動）",
-        "summary": "・展期2027/1/6至1/16，只有11天，新北市板橋區有章藝術博物館，大觀路一段59號，票價來源未提供，出發前請向主辦中華八方文化交流協會確認\n・主打德化白瓷「白、潤、透、雅」的氣韻，分「百相凝瓷」「當代・意象」「制器尚象」「新庭雅具」四個單元\n・內容含人物造像、當代瓷塑、陳設器與主題茶具，從傳統造像看到當代日用雅物，短展期要先排時間",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "",
-        "url": "https://event.moc.gov.tw/search-2887920.html",
-        "title": "《釉現芳華》王秀琴陶藝個展，台中74藝術中心免費展到1/10",
-        "source": "文化部全國藝文活動資訊系統",
-        "summary": "・展期2026/11/11至2027/1/10，台中74藝術中心，環中東路二段597號，不售票，每週四、五休館\n・王秀琴花藝教學30餘年、做陶20多年，把花開葉落與四季更迭的觀察放進陶土，釉色層次豐富\n・作品含大型景觀陶雕、生活花器、茶器與釉彩壁掛，用徒手捏塑、泥板成型與多塊拼接做出山巒、枯木與花瓣的有機造型",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/4.webp",
-        "url": "https://autourasia.com/exploring-bat-trang-ceramic-village-in-hanoi-a-signature-craft-of-vietnam-b283.html",
-        "title": "越南八場 Bát Tràng：河內旁700年陶村，青花與冰裂釉",
-        "source": "Autour Asia",
-        "summary": "・在河內老城區東邊紅河對岸約14公里，14世紀起做陶，1352年已見於史書，15至17世紀賣到日本、中國與西方商船，2023年列越南國家非物質文化遺產\n・招牌釉色有稻殼灰釉的象牙白、15世紀起的青花 men lam、17世紀起的冰裂釉 men ran 與鐵錳褐釉，茶具、青花碗盤與冰裂花瓶最典型\n・村子免費進，家庭工坊散在巷弄裡可看拉坯手繪，也能付費體驗約1小時；河內 Long Bien 搭47A公車40至45分鐘，或 Grab 約30分鐘，平日早上人較少，帶越南盾現金",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/5.webp",
-        "url": "https://portugaltraveltips.com/caldas-da-rainha/",
-        "title": "葡萄牙卡爾達什達賴尼亞 Caldas da Rainha：Bordallo Pinheiro 的捲心菜陶",
-        "source": "Portugal Travel Tips",
-        "summary": "・里斯本以北約1小時、Óbidos 旁10分鐘的溫泉市集鎮，做陶已有數百年，1884年漫畫家 Rafael Bordalo Pinheiro 在此設廠\n・代表作是捲心菜葉盤、水果碗、青蛙與燕子等寫實又幽默的彩陶，至今仍以19世紀原模生產；他創的 Zé Povinho 也成了葡萄牙庶民象徵\n・可看 Casa Museu São Rafael 與工廠商店（博物館平日多需預約）、陶瓷博物館 Museu de Cerâmica，再走 Rota Bordalliana 大型陶塑路線約1小時；里斯本搭快速巴士約1小時10分鐘最方便，火車線2026年仍在修復中，出發前先查 CP",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/6.webp",
-        "url": "http://news.marketersmedia.com/chinese-contemporary-ceramic-art-international-touring-exhibition/89214123",
-        "title": "景德鎮當代陶瓷巡迴展深圳登場，主辦稱手工瓷已列 UNESCO 世界遺產",
-        "source": "MarketersMedia（景德鎮陶瓷大學新聞稿）",
-        "summary": "・12/23消息：深圳設計博物館與景德鎮陶瓷大學合辦的 China Porcelain Global Journey 巡迴展，在深圳灣文化廣場作「回鄉」首展\n・新聞稿稱景德鎮手工瓷遺產已於2026年7月列入 UNESCO 世界遺產名錄，千年窯火成為新的文化地標，此說法來自主辦單位發布\n・展覽並置陶瓷大師經典瓷作與當代藝術家前衛創作，另設「陶瓷材料當代應用」單元，從瓷片談到工業級應用，看傳統工藝如何接上當代設計",
-        "category": "國際新聞"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "note": "台灣展覽2則、世界陶瓷地2則、國際新聞1則",
-    "items": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/1.webp",
-        "url": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001117",
-        "title": "《不可回收的時尚。視錯覺》高蓮秀陶藝個展，台中免費展到1/6",
-        "source": "臺中市大墩文化中心",
-        "summary": "・展期2026/12/19至2027/1/6，9:00至21:00，臺中市大墩文化中心大墩藝廊（六），英才路600號，不售票\n・高蓮秀從加拿大返台定居出生地鶯歌，專研陶瓷捏塑、雕刻與釉藥，以半無光釉與仿真皮革風格建立識別，曾入選台灣陶藝獎與台灣國際陶藝雙年展\n・「不可回收的時尚」以陶仿皮革，談皮革製品不可回收、地球資源透支與物質欲望，主張減法生活",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/2.webp",
-        "url": "https://newtaipei.travel/zh-tw/calendar/detail/4138",
-        "title": "2027《親密之土．多孔邊界》臺日韓當代陶藝展，鶯歌1/20開展",
-        "source": "新北市觀光旅遊網",
-        "summary": "・展期2027/1/20至4/25，鶯歌陶瓷博物館3F特展室，文化路200號，票價依陶博館入館規定\n・相隔20年再次與日本岐阜縣現代陶藝美術館、韓國京畿道陶瓷美術館合作，三地創作者同場\n・主題談創作者與生長土地的羈絆，以及地方、文化、媒材與身份邊界如何被跨越，適合先排進行程",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/3.webp",
-        "url": "https://gomdoritravel.com/dest-icheon-activities/",
-        "title": "韓國利川 Icheon：600間工坊的陶瓷村，首爾出發約90分鐘",
-        "source": "Gomdori Travel",
-        "summary": "・京畿道利川是韓國陶瓷首都，2010年列UNESCO工藝創意城市，陶瓷村逾600間工坊，朝鮮白瓷曾供王室，高麗青瓷與白瓷是代表\n・陶瓷村免費逛，多數工坊可直接看拉坯；鄰近Cerapia與韓國陶瓷博物館聯票12,000韓元，週二至週日9:30至18:00，館藏約12,000件\n・首爾搭京江線加在地巴士約90分鐘，4至5月陶瓷節工坊開放最熱鬧，住宿會漲價",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/4.webp",
-        "url": "https://turkeytripplanner.com/guides/turkiye-hand-painted-tile-ceramic-villages-iznik-kutahya",
-        "title": "土耳其伊茲尼克 İznik：鄂圖曼藍白磁磚的故鄉",
-        "source": "Turkey Trip Planner",
-        "summary": "・伊斯坦堡東南湖畔小鎮，16世紀黃金期為蘇丹燒製宮殿與清真寺磁磚，藍色清真寺與托普卡匹宮都用它的磚\n・代表工藝是白色石英胎、鈷藍與綠松石色，後期加番茄紅，紋樣多鬱金香、康乃馨、風信子與saz葉，18世紀衰落後近幾十年復興\n・先看İznik Museum再逛主街工坊，多可看示範或1至3小時彩繪體驗；伊斯坦堡出發約2小時，適合一日遊或湖邊住一晚",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/5.webp",
-        "url": "https://loveinpottery.com/artist-opportunities/10th-marratxi-international-ceramics-biennial-call-for-entries-10th-marratxi-international-ceramics-biennial/",
-        "title": "西班牙第10屆Marratxí國際陶瓷雙年展徵件，12/30截止",
-        "source": "Love in Pottery",
-        "summary": "・馬略卡島Marratxí國際陶瓷競賽，12/30截止，全球個人與團體可投，每人一件未參賽過的原創陶瓷作品，含底座最大2公尺\n・單一獎金€10,000，得獎者須出席頒獎，作品歸市議會收藏；入選名單2027/1/19前通知\n・展覽2027/3/18至4/30在Sa Refinadora，入選作品須於2027/1/29至2/19送達",
-        "category": "國際新聞"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "note": "今日無國際陶瓷大事",
-    "items": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/1.webp",
-        "url": "https://www.upmedia.mg/tw/lifestyle/culture/277690",
-        "title": "松菸冬青日隅聖誕小市今日開展，11個陶作品牌到12/27",
-        "source": "上報",
-        "summary": "・12/25至12/27每日13:00至19:00，松山文創園區北向製菸工廠，免費入場\n・地址台北市信義區光復南路133號，室內市集3天90個品牌\n・陶作11個品牌，含METALWA饅頭蛙、布陶、貓大人、冶好炻作\n・冶好炻作以介於陶器與瓷器之間的炻器手捏拉坯，釉彩變化加台灣黑熊、海豹擴香擺件\n・另有miniii迷你陶瓷以陶瓷重現麵包甜點，順逛金工、插畫與香氛",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "",
-        "url": "https://event.moc.gov.tw/search-2892743.html",
-        "title": "《大約在冬季》高雄聯展，蘇保在青瓷與廖禮光柴燒",
-        "source": "文化部全國藝文活動資訊系統",
-        "summary": "・2026/12/19至2027/01/16，高雄大唐生活美學館，三民區九如一路588號\n・票價來源未提供，出發前請見主辦單位公告\n・蘇保在細膩青瓷，質樸胎土與優雅釉色平衡\n・廖禮光柴燒樸質器型，火痕與落灰自然賦予\n・周金團金工香具取花鳥草木之形，展期有講座、茶席與香席體驗",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/3.webp",
-        "url": "https://event.aire.tw/e/34jxr94kpx-2026-2027-%E8%92%94%E9%A3%9F%E9%99%B6%E5%99%A8-%E4%BD%95%E6%A6%AE%E5%80%BC%E5%B8%AB%E7%94%9F%E8%81%AF%E5%B1%95",
-        "title": "蒔食陶器何榮值師生聯展，台北南港免費展到1/11",
-        "source": "天天找好玩（臺北市文化快遞）",
-        "summary": "・2026/12/06至2027/01/11，台北市南港區靜心苑二館，免費\n・主辦臺北市溪山實驗國民小學、心暖心工作坊\n・主題讓器物不只是器物，而是陪伴三餐四季的日常家人\n・手作生活器皿為主，展期有買陶器送春聯年節活動\n・與溪山實小合作陶章活動，細節以主辦公告為準",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/4.webp",
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc?XsmSId=0J148497613881029302",
-        "title": "2026臺灣國際陶藝雙年展即將結束，鶯歌展到12/27",
-        "source": "新北市立鶯歌陶瓷博物館",
-        "summary": "・展期2026/07/31至2026/12/27，鶯歌陶瓷博物館3樓特展室，剩最後2天\n・地址新北市鶯歌區文化路200號，平日09:30至17:00、假日到18:00\n・一般票80元，新北市民、65歲以上與未滿12歲等符合資格免費\n・每4年主題策展年，大長智廣策劃，21國59位藝術家85件\n・分大地、循環、神話、人工四篇章，同館順看王裔婷個展與新進藏品展",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/5.webp",
-        "url": "https://www.wanderjapan.guide/shigaraki-tanuki-town",
-        "title": "日本信楽 Shigaraki：六大古窯之一，狸貓與自然灰釉",
-        "source": "Wander Japan",
-        "summary": "・滋賀縣南部陶鎮，做陶800多年，日本六大古窯之一\n・信楽燒溫暖粗糙陶土與自然灰釉，土味重、不走亮面，茶碗花器到大型狸貓都有\n・狸貓1950年代初因藤原銕造作品迎昭和天皇而出名，諧音出人頭地成商家吉祥物\n・車站沿路窯元店鋪，手捏體驗約¥3,500起、1至1.5小時，燒成寄送約1至2個月\n・滋賀縣立陶芸の森步行約20分鐘，園區免費、美術館依展覽收費，週一休、12/28至1/4休\n・京都出發約1.5小時，JR到貴生川轉信楽高原鐵道約24分鐘、¥470，只收現金不能刷IC卡",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/6.webp",
-        "url": "https://tours.vibeadventures.com/seasonal-tours/feria-de-puebla-and-talavera/",
-        "title": "墨西哥普埃布拉 Puebla：Talavera 錫釉彩陶與藍白磚",
-        "source": "Vibe Adventures",
-        "summary": "・白底錫釉手繪盤碗與 azulejos 磚，認證只許藍、黃、黑、綠、橘、紫紅六色\n・西班牙錫釉 majolica 16世紀傳入，普埃布拉1531年建城、約1580年成墨西哥中心，1650至1750年全盛\n・1653年行會規章定品質與標記，2019年與西班牙 Talavera 一起列 UNESCO 非物質文化遺產\n・產地限普埃布拉市、Atlixco、Cholula、Tecali 與 Tlaxcala 的 San Pablo del Monte，認證品有全息標籤\n・Uriarte 工坊1824年至今仍在做，可看備土、拉坯、素燒、手繪礦物顏料與上釉\n・墨西哥城往東約130公里、車程約2小時，巴士班次多，建議住一晚慢慢看工坊與老城磚牆",
-        "category": "世界陶瓷地"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "note": "今日無國際陶瓷大事",
-    "items": [
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/1.webp",
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc?XsmSId=0J148497613881029302",
-        "title": "2026臺灣國際陶藝雙年展：人與大地相會時，展到12/27",
-        "source": "新北市立鶯歌陶瓷博物館",
-        "summary": "・展期2026/07/31至2026/12/27陶博館3樓特展室只剩最後幾天\n・每4年主題策展年，日本京都國立近代美術館大長智廣策劃\n・21國59位藝術家85件，分大地、循環、神話、人工四篇章\n・同館可順看王裔婷個展與新進藏品展",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/2.webp",
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q245520158976122749",
-        "title": "《未止之生／未盡之痕》王裔婷個展",
-        "source": "陶博館",
-        "summary": "・展期2026/12/18至2027/01/17陽光特展室\n・游移生命與非生命、自然與人工，著迷古生物遺骸化石\n・淘汰陶瓷器物與殞落生命轉化為帶時間感雕塑\n・窯火流動結晶變形如仍在生成的皮膚骨骼",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/3.webp",
-        "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q351591122517035418",
-        "title": "新進藏品展今日開展，精選1980至1990年代臺灣現代陶藝",
-        "source": "陶博館",
-        "summary": "・2026/12/24至2027/01/17，1F陽光特展室前廳今日開展\n・2025典藏成果自42件精選11件\n・聚焦1980至1990年代臺灣現代陶藝開創世代",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "",
-        "url": "https://event.moc.gov.tw/search-2884822.html",
-        "title": "2026苗栗陶藝術節：苗栗國際陶瓷競賽展至2027/01/03",
-        "source": "文化部全國藝文活動資訊系統",
-        "summary": "・2026/10/31至2027/01/03苗栗陶瓷博物館不售票\n・主題陶躍未來，242位創作者372件\n・三組59件晉級複審全數展出",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/5.webp",
-        "url": "https://www.yinggo.com.tw/blogs/藝文專欄/20261201",
-        "title": "《陶淬奇境》謝嘉亨個展，閃光釉免費展至2027/01/25",
-        "source": "鶯歌光點美學館",
-        "summary": "・2026/12/05至2027/01/25鶯歌光點3樓，陶瓷街18號，10:00至19:00免費\n・深耕四十餘年，西班牙研習陶瓷化工，瓦斯窯還原燒閃光釉\n・瓶罐茶器幾何雕塑，移動看金屬光澤虹彩\n・2015國際陶藝學會藝術家會員，南瀛獎首獎",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/6.webp",
-        "url": "https://www.upmedia.mg/tw/lifestyle/culture/277690",
-        "title": "松菸冬青日隅聖誕小市12/25至12/27，11個陶作品牌",
-        "source": "上報",
-        "summary": "・12/25至12/27每日13:00至19:00松菸北向製菸工廠免費\n・90品牌含11個陶作品牌\n・地址信義區光復南路133號",
-        "category": "台灣展覽"
-      },
-      {
-        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/7.webp",
-        "url": "https://uzbekistanwanderer.com/rishtan-ceramics-guide/",
-        "title": "烏茲別克里什坦 Rishtan：中亞藍陶鎮，植物灰釉 ishkor",
-        "source": "Uzbekistan Wanderer",
-        "summary": "・乳白底綠松石鈷藍手繪lagan大盤kosa碗piala茶碗，石榴杏花藤蔓紋\n・費爾干納谷地，兩千年陶工區，連續800年以上\n・ishkor植物灰鹼性釉，銅出綠松石鈷出深藍，家族傳承，蘇聯工業釉差點失傳\n・2023 UNESCO烏茲別克陶瓷藝術列非遺，2021國際陶瓷中心\n・家庭工作室看拉坯彩繪入窯，Rustam Usmanov工作室兼博物館大師課\n・距浩罕45公里費爾干納50公里，共享計程車40至50分鐘，平日上午最佳",
-        "category": "世界陶瓷地"
-      },
-      {
-        "img": "",
-        "url": "https://www.morocco-escape.com/guides/fes-blue-pottery-guide/",
-        "title": "摩洛哥非斯 Fes：鈷藍白陶與 zellij 馬賽克磚",
-        "source": "Morocco Escape",
-        "summary": "・白釉鈷藍手繪盤碗tagine花瓶，同工坊做zellij幾何磚\n・做陶約千年，11世紀安達魯西亞陶工帶來藍白風格\n・彩繪陶與zellij敲磚分清，後者錘鑿逐片拼牆\n・Aïn Nokbi陶工村看腳踏轆轤、曬坯、彩繪、橄欖核蜂巢窯\n・老城南緣城牆外，Bab Bou Jeloud步行20分鐘，平日上午最齊\n・手繪筆觸粗細變化辨真假",
-        "category": "世界陶瓷地"
-      }
-    ]
-  }
+ {
+  "date": "2026-12-28",
+  "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
+  "items": [
+   {
+    "img": "",
+    "url": "https://activity.culture.taichung.gov.tw/activites/index-1.asp?id=160897",
+    "title": "2027水番流陶藝協會會員聯展，台中大墩1/9開展免費",
+    "source": "臺中市政府文化局",
+    "summary": "・展期2027/1/9至1/27，臺中市大墩文化中心陳列室(二)（英才路600號），9:00至21:00，不售票\n・水番流陶藝協會會員聯展，主張泥土不一定要乖乖變成杯碗，創作者把土捏成竹木、青蛙，甚至說不清來歷的小妖\n・作品從日常茶器到立體造形都有，手捏留下的指紋與痕跡是看點，每件都有自己的脾氣\n・適合想看手捏陶多樣面貌的人，開展後約兩週半的檔期不算長",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "",
+    "url": "https://event.moc.gov.tw/search-2894056.html",
+    "title": "《稿紙》湯雅雯、魏柏任陶作展，台中展到1/3",
+    "source": "全國藝文活動資訊系統",
+    "summary": "・展期2026/12/4至2027/1/3，即將結束，地點臺中 ZASSO 草也（五權西六街72號），不售票\n・湯雅雯與魏柏任雙人聯展，以紙的揉皺、摺疊、裁切與組構為起點，用陶瓷重現紙的輕薄柔軟\n・湯雅雯從剪紙與裁切片段重新組構形體，延續紙的曲線與柔韌\n・魏柏任用紙板模具壓製陶瓷器形，刻意保留紙的摺線與接合痕跡，看材料轉換的過程",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-28/3.webp",
+    "url": "https://www.cna.com.tw/postwrite/chi/454174",
+    "title": "《咩好時光》謝嘉亨羊年陶塑課1/10鶯歌開課，600元含燒製",
+    "source": "中央社訊息平台",
+    "summary": "・2027/1/10（日）14:00，鶯歌光點美學館3F光點藝術中心（陶瓷街18號），每人600元含材料、素燒與釉燒，當天現場收費\n・陶藝家謝嘉亨親自指導捏塑羊年小羊，是他個展期間的第2堂陶塑課，首場聖誕課報名迅速額滿\n・名額15至20人，線上表單報名，燒製完成後另行通知取件\n・同場《陶淬奇境－謝嘉亨個展》閃光釉作品免費展到1/25，可順道一起看",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-28/4.webp",
+    "url": "https://zampieravecchia.it/en/faenza-capital-of-ceramics/",
+    "title": "義大利法恩扎 Faenza：faïence 一詞的故鄉，白釉 Bianchi di Faenza",
+    "source": "Zampiera Vecchia",
+    "summary": "・義大利 Romagna 小鎮，法文 faïence 源自 Faenza 之名，16至17世紀 majolica 錫釉陶聞名全歐\n・約1300年綠褐 archaic majolica 興起，16世紀後半走白釉革命，Bianchi di Faenza 以白釉加藍、黃、橙簡筆 compendiario 為記號，另有孔雀眼與康乃馨紋\n・必看 MIC 國際陶瓷博物館，車站步行5分鐘，1908年創立、藏品逾6萬件，冬季週二至週五10:00至14:00、週末至18:00，週一休\n・老城路牌都是彩繪 majolica，2025年列 UNESCO 創意城市，偶數年9月初有 Argillà Italia 市集\n・從 Imola 搭火車11至20分鐘，買手繪 majolica 認官方傳統陶瓷標誌",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-28/5.webp",
+    "url": "https://www.goodlifeexpeditions.com/chulucanas-pottery/",
+    "title": "秘魯丘盧卡納斯 Chulucanas：芒果葉燻出的黑奶油陶",
+    "source": "Good Life Expeditions",
+    "summary": "・位於秘魯北部 Piura 地區，鎮上與鄰近 La Encantada 村家家是陶坊，傳統可追溯約2000年前的 Vicús 文化\n・代表器物是黑與奶油雙色的圓潤人物、動物與幾何紋瓶碗，表面以河石長時間磨光，帶柔和光澤\n・工藝先以 paleteado 木拍加石砧拍打成形，燒後塗泥漿遮蓋圖案，再用芒果葉煙燻，露出處燻成黑色，屬負紋防染技法\n・2006年取得秘魯原產地命名保護，工坊多為家族分工，從成形到燻黑各有人負責\n・參觀從 Piura 搭巴士約1小時，上午工坊最忙，時間較不固定，先到鎮中心問開門的工坊，參觀免費、購買另計",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-28/6.webp",
+    "url": "https://artexhibition.jp/topics/news/20261218-AEJ3064987/",
+    "title": "Lucie Rie 回顧展大阪開展，約10年來日本巡迴最終站",
+    "source": "美術展ナビ",
+    "summary": "・《ルーシー・リー展 －東西をつなぐ優美のうつわ－》12/26在大阪あべのハルカス美術館（16樓）開展，展到2027/3/7\n・20世紀代表陶藝家 Lucie Rie（1902至1995）沒後30年、約10年來日本首度回顧展，石川、東京、三重巡迴後大阪是最終站\n・展出逾100件作品與資料，含 Bernard Leach、Hans Coper、濱田庄司等交流作家，看她從維也納、1938年亡命倫敦到與東洋相遇的軌跡\n・看點是柔韌又有張力的器形、鮮豔釉色與掻き落とし、象嵌裝飾\n・一般票1,800日圓，大高生1,400日圓，中小生500日圓，12/31與1/1休館",
+    "category": "國際新聞"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/1.webp",
+    "url": "https://event.moc.gov.tw/search-2893460.html",
+    "title": "2026苗栗陶藝術節國際當代陶瓷邀請展・陶躍未來，免費展到1/3",
+    "source": "文化部全國藝文活動資訊系統",
+    "summary": "・展期2026/10/31至2027/1/3，苗栗陶瓷博物館（苗栗陶瓷農創園區，公館鄉館南村14鄰館南352號），不售票，只剩最後一週\n・這是藝術節的邀請展，與先前介紹的國際陶瓷競賽展不同場；本屆主題「陶躍未來 Ceramics Igniting Future」，競賽共16國、372件作品參賽\n・同園區還有臺灣陶藝薪傳成就獎與客庄陶藝培訓成果展，適合一次看完當代邀請、競賽與地方傳承三條線",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/2.webp",
+    "url": "https://event.aire.tw/e/2f2c1z20tl-%E5%87%9D%E7%99%BD%E4%B9%8B%E5%A2%83-%E5%BE%B7%E5%8C%96%E7%99%BD%E7%93%B7%E5%85%B8%E8%97%8F%E5%B1%95",
+    "title": "《凝白之境》德化白瓷典藏展，板橋有章藝術博物館1/6開展",
+    "source": "天天找好玩（資料來源：文化部藝文活動）",
+    "summary": "・展期2027/1/6至1/16，只有11天，新北市板橋區有章藝術博物館，大觀路一段59號，票價來源未提供，出發前請向主辦中華八方文化交流協會確認\n・主打德化白瓷「白、潤、透、雅」的氣韻，分「百相凝瓷」「當代・意象」「制器尚象」「新庭雅具」四個單元\n・內容含人物造像、當代瓷塑、陳設器與主題茶具，從傳統造像看到當代日用雅物，短展期要先排時間",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "",
+    "url": "https://event.moc.gov.tw/search-2887920.html",
+    "title": "《釉現芳華》王秀琴陶藝個展，台中74藝術中心免費展到1/10",
+    "source": "文化部全國藝文活動資訊系統",
+    "summary": "・展期2026/11/11至2027/1/10，台中74藝術中心，環中東路二段597號，不售票，每週四、五休館\n・王秀琴花藝教學30餘年、做陶20多年，把花開葉落與四季更迭的觀察放進陶土，釉色層次豐富\n・作品含大型景觀陶雕、生活花器、茶器與釉彩壁掛，用徒手捏塑、泥板成型與多塊拼接做出山巒、枯木與花瓣的有機造型",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/4.webp",
+    "url": "https://autourasia.com/exploring-bat-trang-ceramic-village-in-hanoi-a-signature-craft-of-vietnam-b283.html",
+    "title": "越南八場 Bát Tràng：河內旁700年陶村，青花與冰裂釉",
+    "source": "Autour Asia",
+    "summary": "・在河內老城區東邊紅河對岸約14公里，14世紀起做陶，1352年已見於史書，15至17世紀賣到日本、中國與西方商船，2023年列越南國家非物質文化遺產\n・招牌釉色有稻殼灰釉的象牙白、15世紀起的青花 men lam、17世紀起的冰裂釉 men ran 與鐵錳褐釉，茶具、青花碗盤與冰裂花瓶最典型\n・村子免費進，家庭工坊散在巷弄裡可看拉坯手繪，也能付費體驗約1小時；河內 Long Bien 搭47A公車40至45分鐘，或 Grab 約30分鐘，平日早上人較少，帶越南盾現金",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/5.webp",
+    "url": "https://portugaltraveltips.com/caldas-da-rainha/",
+    "title": "葡萄牙卡爾達什達賴尼亞 Caldas da Rainha：Bordallo Pinheiro 的捲心菜陶",
+    "source": "Portugal Travel Tips",
+    "summary": "・里斯本以北約1小時、Óbidos 旁10分鐘的溫泉市集鎮，做陶已有數百年，1884年漫畫家 Rafael Bordalo Pinheiro 在此設廠\n・代表作是捲心菜葉盤、水果碗、青蛙與燕子等寫實又幽默的彩陶，至今仍以19世紀原模生產；他創的 Zé Povinho 也成了葡萄牙庶民象徵\n・可看 Casa Museu São Rafael 與工廠商店（博物館平日多需預約）、陶瓷博物館 Museu de Cerâmica，再走 Rota Bordalliana 大型陶塑路線約1小時；里斯本搭快速巴士約1小時10分鐘最方便，火車線2026年仍在修復中，出發前先查 CP",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-27/6.webp",
+    "url": "http://news.marketersmedia.com/chinese-contemporary-ceramic-art-international-touring-exhibition/89214123",
+    "title": "景德鎮當代陶瓷巡迴展深圳登場，主辦稱手工瓷已列 UNESCO 世界遺產",
+    "source": "MarketersMedia（景德鎮陶瓷大學新聞稿）",
+    "summary": "・12/23消息：深圳設計博物館與景德鎮陶瓷大學合辦的 China Porcelain Global Journey 巡迴展，在深圳灣文化廣場作「回鄉」首展\n・新聞稿稱景德鎮手工瓷遺產已於2026年7月列入 UNESCO 世界遺產名錄，千年窯火成為新的文化地標，此說法來自主辦單位發布\n・展覽並置陶瓷大師經典瓷作與當代藝術家前衛創作，另設「陶瓷材料當代應用」單元，從瓷片談到工業級應用，看傳統工藝如何接上當代設計",
+    "category": "國際新聞"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "note": "台灣展覽2則、世界陶瓷地2則、國際新聞1則",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/1.webp",
+    "url": "https://www.dadun.culture.taichung.gov.tw/Exhibition/ActiveDetail?g=AAD0001117",
+    "title": "《不可回收的時尚。視錯覺》高蓮秀陶藝個展，台中免費展到1/6",
+    "source": "臺中市大墩文化中心",
+    "summary": "・展期2026/12/19至2027/1/6，9:00至21:00，臺中市大墩文化中心大墩藝廊（六），英才路600號，不售票\n・高蓮秀從加拿大返台定居出生地鶯歌，專研陶瓷捏塑、雕刻與釉藥，以半無光釉與仿真皮革風格建立識別，曾入選台灣陶藝獎與台灣國際陶藝雙年展\n・「不可回收的時尚」以陶仿皮革，談皮革製品不可回收、地球資源透支與物質欲望，主張減法生活",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/2.webp",
+    "url": "https://newtaipei.travel/zh-tw/calendar/detail/4138",
+    "title": "2027《親密之土．多孔邊界》臺日韓當代陶藝展，鶯歌1/20開展",
+    "source": "新北市觀光旅遊網",
+    "summary": "・展期2027/1/20至4/25，鶯歌陶瓷博物館3F特展室，文化路200號，票價依陶博館入館規定\n・相隔20年再次與日本岐阜縣現代陶藝美術館、韓國京畿道陶瓷美術館合作，三地創作者同場\n・主題談創作者與生長土地的羈絆，以及地方、文化、媒材與身份邊界如何被跨越，適合先排進行程",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/3.webp",
+    "url": "https://gomdoritravel.com/dest-icheon-activities/",
+    "title": "韓國利川 Icheon：600間工坊的陶瓷村，首爾出發約90分鐘",
+    "source": "Gomdori Travel",
+    "summary": "・京畿道利川是韓國陶瓷首都，2010年列UNESCO工藝創意城市，陶瓷村逾600間工坊，朝鮮白瓷曾供王室，高麗青瓷與白瓷是代表\n・陶瓷村免費逛，多數工坊可直接看拉坯；鄰近Cerapia與韓國陶瓷博物館聯票12,000韓元，週二至週日9:30至18:00，館藏約12,000件\n・首爾搭京江線加在地巴士約90分鐘，4至5月陶瓷節工坊開放最熱鬧，住宿會漲價",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/4.webp",
+    "url": "https://turkeytripplanner.com/guides/turkiye-hand-painted-tile-ceramic-villages-iznik-kutahya",
+    "title": "土耳其伊茲尼克 İznik：鄂圖曼藍白磁磚的故鄉",
+    "source": "Turkey Trip Planner",
+    "summary": "・伊斯坦堡東南湖畔小鎮，16世紀黃金期為蘇丹燒製宮殿與清真寺磁磚，藍色清真寺與托普卡匹宮都用它的磚\n・代表工藝是白色石英胎、鈷藍與綠松石色，後期加番茄紅，紋樣多鬱金香、康乃馨、風信子與saz葉，18世紀衰落後近幾十年復興\n・先看İznik Museum再逛主街工坊，多可看示範或1至3小時彩繪體驗；伊斯坦堡出發約2小時，適合一日遊或湖邊住一晚",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-26/5.webp",
+    "url": "https://loveinpottery.com/artist-opportunities/10th-marratxi-international-ceramics-biennial-call-for-entries-10th-marratxi-international-ceramics-biennial/",
+    "title": "西班牙第10屆Marratxí國際陶瓷雙年展徵件，12/30截止",
+    "source": "Love in Pottery",
+    "summary": "・馬略卡島Marratxí國際陶瓷競賽，12/30截止，全球個人與團體可投，每人一件未參賽過的原創陶瓷作品，含底座最大2公尺\n・單一獎金€10,000，得獎者須出席頒獎，作品歸市議會收藏；入選名單2027/1/19前通知\n・展覽2027/3/18至4/30在Sa Refinadora，入選作品須於2027/1/29至2/19送達",
+    "category": "國際新聞"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "note": "今日無國際陶瓷大事",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/1.webp",
+    "url": "https://www.upmedia.mg/tw/lifestyle/culture/277690",
+    "title": "松菸冬青日隅聖誕小市今日開展，11個陶作品牌到12/27",
+    "source": "上報",
+    "summary": "・12/25至12/27每日13:00至19:00，松山文創園區北向製菸工廠，免費入場\n・地址台北市信義區光復南路133號，室內市集3天90個品牌\n・陶作11個品牌，含METALWA饅頭蛙、布陶、貓大人、冶好炻作\n・冶好炻作以介於陶器與瓷器之間的炻器手捏拉坯，釉彩變化加台灣黑熊、海豹擴香擺件\n・另有miniii迷你陶瓷以陶瓷重現麵包甜點，順逛金工、插畫與香氛",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "",
+    "url": "https://event.moc.gov.tw/search-2892743.html",
+    "title": "《大約在冬季》高雄聯展，蘇保在青瓷與廖禮光柴燒",
+    "source": "文化部全國藝文活動資訊系統",
+    "summary": "・2026/12/19至2027/01/16，高雄大唐生活美學館，三民區九如一路588號\n・票價來源未提供，出發前請見主辦單位公告\n・蘇保在細膩青瓷，質樸胎土與優雅釉色平衡\n・廖禮光柴燒樸質器型，火痕與落灰自然賦予\n・周金團金工香具取花鳥草木之形，展期有講座、茶席與香席體驗",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/3.webp",
+    "url": "https://event.aire.tw/e/34jxr94kpx-2026-2027-%E8%92%94%E9%A3%9F%E9%99%B6%E5%99%A8-%E4%BD%95%E6%A6%AE%E5%80%BC%E5%B8%AB%E7%94%9F%E8%81%AF%E5%B1%95",
+    "title": "蒔食陶器何榮值師生聯展，台北南港免費展到1/11",
+    "source": "天天找好玩（臺北市文化快遞）",
+    "summary": "・2026/12/06至2027/01/11，台北市南港區靜心苑二館，免費\n・主辦臺北市溪山實驗國民小學、心暖心工作坊\n・主題讓器物不只是器物，而是陪伴三餐四季的日常家人\n・手作生活器皿為主，展期有買陶器送春聯年節活動\n・與溪山實小合作陶章活動，細節以主辦公告為準",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/4.webp",
+    "url": "https://www.ceramics.ntpc.gov.tw/xmdoc?XsmSId=0J148497613881029302",
+    "title": "2026臺灣國際陶藝雙年展即將結束，鶯歌展到12/27",
+    "source": "新北市立鶯歌陶瓷博物館",
+    "summary": "・展期2026/07/31至2026/12/27，鶯歌陶瓷博物館3樓特展室，剩最後2天\n・地址新北市鶯歌區文化路200號，平日09:30至17:00、假日到18:00\n・一般票80元，新北市民、65歲以上與未滿12歲等符合資格免費\n・每4年主題策展年，大長智廣策劃，21國59位藝術家85件\n・分大地、循環、神話、人工四篇章，同館順看王裔婷個展與新進藏品展",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/5.webp",
+    "url": "https://www.wanderjapan.guide/shigaraki-tanuki-town",
+    "title": "日本信楽 Shigaraki：六大古窯之一，狸貓與自然灰釉",
+    "source": "Wander Japan",
+    "summary": "・滋賀縣南部陶鎮，做陶800多年，日本六大古窯之一\n・信楽燒溫暖粗糙陶土與自然灰釉，土味重、不走亮面，茶碗花器到大型狸貓都有\n・狸貓1950年代初因藤原銕造作品迎昭和天皇而出名，諧音出人頭地成商家吉祥物\n・車站沿路窯元店鋪，手捏體驗約¥3,500起、1至1.5小時，燒成寄送約1至2個月\n・滋賀縣立陶芸の森步行約20分鐘，園區免費、美術館依展覽收費，週一休、12/28至1/4休\n・京都出發約1.5小時，JR到貴生川轉信楽高原鐵道約24分鐘、¥470，只收現金不能刷IC卡",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-25/6.webp",
+    "url": "https://tours.vibeadventures.com/seasonal-tours/feria-de-puebla-and-talavera/",
+    "title": "墨西哥普埃布拉 Puebla：Talavera 錫釉彩陶與藍白磚",
+    "source": "Vibe Adventures",
+    "summary": "・白底錫釉手繪盤碗與 azulejos 磚，認證只許藍、黃、黑、綠、橘、紫紅六色\n・西班牙錫釉 majolica 16世紀傳入，普埃布拉1531年建城、約1580年成墨西哥中心，1650至1750年全盛\n・1653年行會規章定品質與標記，2019年與西班牙 Talavera 一起列 UNESCO 非物質文化遺產\n・產地限普埃布拉市、Atlixco、Cholula、Tecali 與 Tlaxcala 的 San Pablo del Monte，認證品有全息標籤\n・Uriarte 工坊1824年至今仍在做，可看備土、拉坯、素燒、手繪礦物顏料與上釉\n・墨西哥城往東約130公里、車程約2小時，巴士班次多，建議住一晚慢慢看工坊與老城磚牆",
+    "category": "世界陶瓷地"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "note": "今日無國際陶瓷大事",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/1.webp",
+    "url": "https://www.ceramics.ntpc.gov.tw/xmdoc?XsmSId=0J148497613881029302",
+    "title": "2026臺灣國際陶藝雙年展：人與大地相會時，展到12/27",
+    "source": "新北市立鶯歌陶瓷博物館",
+    "summary": "・展期2026/07/31至2026/12/27陶博館3樓特展室只剩最後幾天\n・每4年主題策展年，日本京都國立近代美術館大長智廣策劃\n・21國59位藝術家85件，分大地、循環、神話、人工四篇章\n・同館可順看王裔婷個展與新進藏品展",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/2.webp",
+    "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q245520158976122749",
+    "title": "《未止之生／未盡之痕》王裔婷個展",
+    "source": "陶博館",
+    "summary": "・展期2026/12/18至2027/01/17陽光特展室\n・游移生命與非生命、自然與人工，著迷古生物遺骸化石\n・淘汰陶瓷器物與殞落生命轉化為帶時間感雕塑\n・窯火流動結晶變形如仍在生成的皮膚骨骼",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/3.webp",
+    "url": "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J148497613881029302&sid=0Q351591122517035418",
+    "title": "新進藏品展今日開展，精選1980至1990年代臺灣現代陶藝",
+    "source": "陶博館",
+    "summary": "・2026/12/24至2027/01/17，1F陽光特展室前廳今日開展\n・2025典藏成果自42件精選11件\n・聚焦1980至1990年代臺灣現代陶藝開創世代",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "",
+    "url": "https://event.moc.gov.tw/search-2884822.html",
+    "title": "2026苗栗陶藝術節：苗栗國際陶瓷競賽展至2027/01/03",
+    "source": "文化部全國藝文活動資訊系統",
+    "summary": "・2026/10/31至2027/01/03苗栗陶瓷博物館不售票\n・主題陶躍未來，242位創作者372件\n・三組59件晉級複審全數展出",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/5.webp",
+    "url": "https://www.yinggo.com.tw/blogs/藝文專欄/20261201",
+    "title": "《陶淬奇境》謝嘉亨個展，閃光釉免費展至2027/01/25",
+    "source": "鶯歌光點美學館",
+    "summary": "・2026/12/05至2027/01/25鶯歌光點3樓，陶瓷街18號，10:00至19:00免費\n・深耕四十餘年，西班牙研習陶瓷化工，瓦斯窯還原燒閃光釉\n・瓶罐茶器幾何雕塑，移動看金屬光澤虹彩\n・2015國際陶藝學會藝術家會員，南瀛獎首獎",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/6.webp",
+    "url": "https://www.upmedia.mg/tw/lifestyle/culture/277690",
+    "title": "松菸冬青日隅聖誕小市12/25至12/27，11個陶作品牌",
+    "source": "上報",
+    "summary": "・12/25至12/27每日13:00至19:00松菸北向製菸工廠免費\n・90品牌含11個陶作品牌\n・地址信義區光復南路133號",
+    "category": "台灣展覽"
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-24/7.webp",
+    "url": "https://uzbekistanwanderer.com/rishtan-ceramics-guide/",
+    "title": "烏茲別克里什坦 Rishtan：中亞藍陶鎮，植物灰釉 ishkor",
+    "source": "Uzbekistan Wanderer",
+    "summary": "・乳白底綠松石鈷藍手繪lagan大盤kosa碗piala茶碗，石榴杏花藤蔓紋\n・費爾干納谷地，兩千年陶工區，連續800年以上\n・ishkor植物灰鹼性釉，銅出綠松石鈷出深藍，家族傳承，蘇聯工業釉差點失傳\n・2023 UNESCO烏茲別克陶瓷藝術列非遺，2021國際陶瓷中心\n・家庭工作室看拉坯彩繪入窯，Rustam Usmanov工作室兼博物館大師課\n・距浩罕45公里費爾干納50公里，共享計程車40至50分鐘，平日上午最佳",
+    "category": "世界陶瓷地"
+   },
+   {
+    "img": "",
+    "url": "https://www.morocco-escape.com/guides/fes-blue-pottery-guide/",
+    "title": "摩洛哥非斯 Fes：鈷藍白陶與 zellij 馬賽克磚",
+    "source": "Morocco Escape",
+    "summary": "・白釉鈷藍手繪盤碗tagine花瓶，同工坊做zellij幾何磚\n・做陶約千年，11世紀安達魯西亞陶工帶來藍白風格\n・彩繪陶與zellij敲磚分清，後者錘鑿逐片拼牆\n・Aïn Nokbi陶工村看腳踏轆轤、曬坯、彩繪、橄欖核蜂巢窯\n・老城南緣城牆外，Bab Bou Jeloud步行20分鐘，平日上午最齊\n・手繪筆觸粗細變化辨真假",
+    "category": "世界陶瓷地"
+   }
+  ]
+ }
 ]
