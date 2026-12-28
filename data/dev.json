@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29",
+    "note": "",
+    "items": [
+      {
+        "url": "https://tuxcare.com/blog/linux-qdisc-lpe-exploit/",
+        "why": "多人共用、CI 或容器主機要先關閉 user namespaces 或限制能執行程式的人，等修復核心出來優先更新",
+        "title": "Linux 核心 qdisc 提權 exploit 已公開：Ubuntu 24.04／26.04 與 Debian 13 預設設定可取得 root，尚無修復核心",
+        "source": "TuxCare",
+        "summary": "12/26 公開的 traffic control（net/sched）use-after-free 源自 2009 年的程式碼，一般使用者經 unprivileged user namespace 就能取得 root，TuxCare 實測 Ubuntu 24.04、26.04 與 Debian 13 預設安裝都中招，12/28 查核時修復 patch 仍未合併、沒有 CVE、也沒有任何發行版出修復核心",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/28/5",
+        "why": "SSH 是幾乎每台 Linux 的遠端入口，之後更新節奏會變快，發行版跟上時要及時升",
+        "title": "OpenSSH 10.7 發佈：AI 找漏洞讓修復量創新高，團隊改為更頻繁發版",
+        "source": "oss-security",
+        "summary": "12/28 發佈的 10.7 含前所未有數量的 bug 修復，2.5 個月內的變更比整個 2025 年還多，主因是大量 AI 與 Anthropic OSS scanner 的資安回報，團隊認為 AI 找到的漏洞也可能被攻擊者獨立發現，因此改為更頻繁發版、不再等排定版本一起出，同時預告逐步停用壓縮與傳統金鑰交換、加速轉向後量子密碼",
+        "category": "開源／資安"
+      },
+      {
+        "url": "https://securityreview.com/news/apache-fixes-critical-activemq-websocket-flaw-that-could-let-attackers-run-code",
+        "why": "有用 ActiveMQ 且開 WebSocket 的要直接升修復版，沒開的也要確認設定裡真的沒有 WS／WSS 連接器",
+        "title": "Apache ActiveMQ 重大漏洞 CVE-2026-149118：開 WebSocket 連接器可免登入遠端執行，5.19.13 與 6.4.1 已修復",
+        "source": "SecurityReview",
+        "summary": "12/27 公開的 critical 漏洞影響 ActiveMQ 5.14.0 到 5.19.12 與 6.0.0 到 6.4.0，WebSocket 握手時攻擊者能影響 transport factory 的選擇、在驗證前載入自備設定，進而以 broker 程序權限執行程式碼，前提是 WS／WSS 連接器有開啟且連得到，標準設定預設關閉，修復版 5.19.13 與 6.4.1 已出且無替代緩解法",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://corgea.com/research/cacti-path-info-unauthenticated-admin-creation-ghsa-qpc4-4j9q-wc9g-december-2026",
+        "why": "自架 Cacti 的人不能等更新，要先檢查 nginx 設定（含預設 server block）並清查有沒有不認識的管理員帳號",
+        "title": "Cacti 重大漏洞 GHSA-qpc4-4j9q-wc9g：特定 nginx 設定下免登入可建管理員帳號，尚無修復版",
+        "source": "Corgea",
+        "summary": "12/27 公布、CVSS 9.8，影響 Cacti 1.2.0 到 1.2.31，當 nginx 轉交 PHP 請求給 PHP-FPM 時不檢查檔案存在，攻擊者用 user_admin.php 後接 logout.php 的網址就能跳過登入檢查、建立永久管理員帳號，12/28 已有公開 exploit 且仍無修復版，緩解是 nginx 加檔案存在檢查或把 cgi.fix_pathinfo 設為 0",
+        "category": "資安／開源"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "note": "",
     "items": [
