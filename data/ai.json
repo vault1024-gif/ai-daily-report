@@ -1,5 +1,150 @@
 [
   {
+    "date": "2026-12-29",
+    "radar": [
+      {
+        "why": "每百萬 token 輸入 0.30 美元、輸出 1.20 美元、快取命中輸入 0.006 美元，長文件與高頻任務成本很低，但官方提醒 max 容易過度思考，日常工作應主動降到 low 到 high，官方網路搜尋工具也還在更新、不建議近期上正式流程",
+        "what": "月之暗面 12 月 28 日把 Kimi K3.2 Flash 開到官方 API 平台，模型 ID 為 kimi-k3.2-flash，支援文字、圖片與影片輸入和 1M 上下文，reasoning_effort 分 low、medium、high、xhigh、max 五檔且預設 max，思考模式不能關閉",
+        "title": "Kimi K3.2 Flash 官方 API 上線：五檔推理強度，快取輸入便宜 98%",
+        "availability": "國際版 API 平台已開放，台灣開發者可註冊並以最低 1 美元儲值後呼叫，介面相容 OpenAI SDK，開放權重到 12 月 28 日仍未釋出"
+      },
+      {
+        "why": "即時影音角色從展示走向可下載自架，但基礎包約 154GB、即時串流範本要 8 張 GPU，權重採 MiniMax H3 社群授權而非 Apache 或 MIT，商用與輸出用途限制要先看清楚",
+        "what": "螞蟻 inclusionAI 12 月 27 到 28 日在 Hugging Face 公開 Duo 1.2 三包權重，包含 50 步 causal-base、4 步蒸餾版與 FP8 量化版，這是能同時看、聽並生成臉與聲音回應的全雙工影音模型，12 月 28 日更新說明提到畫質、輪流說話、看鏡頭回答與語音辨識改善",
+        "title": "螞蟻 Duo 1.2 權重公開：能邊聽邊說的即時影音角色，四步蒸餾版上 Hugging Face",
+        "availability": "台灣不在授權排除名單內，可公開下載權重與 Apache 2.0 程式碼自架，排除地區是美國、歐盟、英國與韓國，年營收超過 2,000 萬美元的產品需另行授權，一般桌機跑不動即時版"
+      },
+      {
+        "why": "官方自測 OmniDocBench v1.6 拿 97.83 分居其比較表第一，Apache 2.0 可商用且權重約 1.7GiB，適合自架文件管線，但漏字、數字拆開、公式錯誤與閱讀順序錯誤仍被官方列為已知限制，技術報告尚未發布",
+        "what": "螞蟻數科 12 月 28 日在 Hugging Face 釋出 DT-OCR-1.0 權重並在 GitHub 公開程式碼，0.8B 模型由 Qwen3.5 微調，專讀印刷文字、把公式轉 LaTeX、重建複雜表格，整頁解析需搭配 PP-DocLayoutV4 先做版面與閱讀順序",
+        "title": "DT-OCR-1.0 開放權重：0.8B 文件 OCR 讀文字、表格與公式，Apache 2.0",
+        "availability": "台灣可直接下載權重與程式碼自架，快速上手要求 Linux、Python 3.10 與一張支援 CUDA 12.8 的 NVIDIA GPU，沒有託管 API，跨頁表格拼接不在這次釋出範圍"
+      }
+    ],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=m7GzgClUClw",
+        "title": "AI 總是回你「打不開網頁」？免費開源神器 Agent-Reach 一句話解鎖全網讀取：支援 Claude Code、Antigravity、本地模型與雲端 MCP！",
+        "channel": "AI . FREE Team",
+        "keyword": "Agent-Reach",
+        "summary": "實測 Agent-Reach 的 14 個渠道分級、一句話安裝與雲端 MCP，給台灣上班族三個場景，並提醒不要裝同名 PyPI 套件、登入渠道用小號",
+        "duration": "07:22",
+        "publishDate": "2026-12-28"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=0D1gs05z_-g",
+        "title": "Claude Opus 5.6 來了，一句話就做出能拖著轉的 3D 模型｜單價沒變，5 個更新一次講完，我跟上一代、GPT-6.3 Astra 並排實測",
+        "channel": "追日Gucci-AI效率革命聯盟",
+        "keyword": "Claude Opus 5.6",
+        "summary": "三題並排實測 Opus 5.6、Opus 5.5 與 GPT-6.3 Astra，結論是 3D 進步最明顯、動畫與讀圖差不多，並提醒做得久可能更耗用量",
+        "duration": "09:46",
+        "publishDate": "2026-12-28"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=dhs8U66BPq0",
+        "title": "Muse Video 2 免費版完整實測！10 分鐘教你用一張照片做出 30 秒有聲影片 | 保險業的AI課",
+        "channel": "豪老師 Hao+",
+        "keyword": "Muse Video 2",
+        "summary": "在台灣用全新免費帳號實做 12 支影片，測臉能不能保留、名字會不會唸錯，整理一張照片一個場景一個動作一句台詞的五個一原則",
+        "duration": "09:38",
+        "publishDate": "2026-12-23"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=OtpXJ80SS7o",
+        "title": "Muse Video 2 怎麼用？幫手搖飲店做一支雨天廣告｜Meta Muse 實測",
+        "channel": "JayLinXR",
+        "keyword": "Muse Video 2",
+        "summary": "用定裝照鎖角色幫手搖飲店做雨天外送廣告，示範只改一段、往後延長與做海報，並實測免費額度大約能做幾支",
+        "duration": "06:23",
+        "publishDate": "2026-12-19"
+      }
+    ],
+    "community": [
+      {
+        "url": "https://www.google.com/search?q=Panniantong%2FAgent-Reach+GitHub+Trending",
+        "title": "Panniantong/Agent-Reach 一天增星約 1,900 顆衝上 GitHub Trending",
+        "source": "GitHub Trending",
+        "summary": "12 月 28 日榜單顯示約 1,913 顆當日星星，一個 CLI 讓代理免付 API 費讀搜 Twitter、Reddit、YouTube、GitHub 等平台，台灣創作者同日實測也提醒同名套件與假站風險"
+      },
+      {
+        "url": "https://www.google.com/search?q=Thysrael%2FHorizon+MinerU+GitHub+Trending",
+        "title": "Thysrael/Horizon 與 opendatalab/MinerU 同日擠進 Trending 前段",
+        "source": "GitHub Trending",
+        "summary": "Horizon 當日約增 1,579 星，主打中英雙語 AI 新聞雷達與每日簡報，MinerU 約增 963 星，把 PDF 與 Office 文件轉成 Markdown 與 JSON，代理基礎設施仍是榜單主軸"
+      },
+      {
+        "url": "https://www.google.com/search?q=Muse-Glimmer-1.5+chat+template+server+date+r%2FLocalLLaMA",
+        "title": "Muse-Glimmer-1.5 預設範本會塞伺服器日期，r/LocalLLaMA 警告快取被打爆",
+        "source": "Reddit r/LocalLLaMA",
+        "summary": "12 月 28 日熱議串指出預設 chat template 把伺服器日期寫進 token 前綴，時區或日期一變就讓共用前綴與 KV 快取失效，留言給出 llama.cpp 預設檔把 current_date 設空字串的修法"
+      },
+      {
+        "url": "https://www.google.com/search?q=Claude+Desktop+umber-finch.bin+Hacker+News",
+        "title": "Claude Desktop 加密裝置檢查檔引發 Hacker News 質疑",
+        "source": "Hacker News",
+        "summary": "12 月 28 日 HN 熱議串稱 Windows 版內含約 255KB 加密二進位檔且本機沒有解密金鑰，標題宣稱有 Anthropic 工程師證實但整理者查不到確認，現階段只能當未證實的透明度爭議看"
+      },
+      {
+        "url": "https://www.google.com/search?q=llama.cpp+b13735+top-k+sampling",
+        "title": "llama.cpp b13735 直接從 logits 挑 top-k，採樣步驟大幅加速",
+        "source": "GitHub Trending",
+        "summary": "12 月 27 日預發行版讓採樣器在可行時直接從 logits 取 top-k 候選並保留同分處理，官方單一 Gemma 3 270M 測試每位置從 486 降到 105 微秒，不是整體生成速度保證"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "url": "https://www.google.com/search?q=Kimi+K3.2+Flash+API",
+        "keyword": "Kimi K3.2 Flash API",
+        "summary": "官方 API 12 月 28 日上線，五檔推理強度，快取輸入每百萬 token 0.006 美元"
+      },
+      {
+        "url": "https://www.google.com/search?q=Duo+1.2+inclusionAI",
+        "keyword": "Duo 1.2",
+        "summary": "螞蟻全雙工即時影音模型權重公開，四步蒸餾版可下載但要多張 GPU"
+      },
+      {
+        "url": "https://www.google.com/search?q=DT-OCR-1.0",
+        "keyword": "DT-OCR-1.0",
+        "summary": "0.8B 文件 OCR 開放權重，讀表格與公式，Apache 2.0 可商用"
+      },
+      {
+        "url": "https://www.google.com/search?q=Agent-Reach+GitHub",
+        "keyword": "Agent-Reach",
+        "summary": "GitHub Trending 爆紅的開源工具，讓代理讀 YouTube、Reddit、GitHub 等平台"
+      },
+      {
+        "url": "https://www.google.com/search?q=Claude+Opus+5.6",
+        "keyword": "Claude Opus 5.6",
+        "summary": "Anthropic 旗艦新版，台灣創作者繼續實測 3D 與新舊模型差異"
+      },
+      {
+        "url": "https://www.google.com/search?q=Muse+Video+2",
+        "keyword": "Muse Video 2",
+        "summary": "Meta 30 秒有聲影片模型進 Higgsfield 創作者工作區，可用 30 個參考素材導演"
+      },
+      {
+        "url": "https://www.google.com/search?q=Google+Flow+Agent",
+        "keyword": "Google Flow Agent",
+        "summary": "一句對話規劃生成並剪輯最長 60 秒多鏡頭影片，Ultra 桌面版先行"
+      },
+      {
+        "url": "https://www.google.com/search?q=MiniMax+Bunny",
+        "keyword": "MiniMax Bunny",
+        "summary": "MiniMax 公開 Bunny 架構，一個主對話統籌最多 20 個平行任務"
+      },
+      {
+        "url": "https://www.google.com/search?q=MinerU+GitHub",
+        "keyword": "MinerU",
+        "summary": "把 PDF 與 Office 文件轉成 LLM 可讀 Markdown 與 JSON，GitHub 熱度續升"
+      },
+      {
+        "url": "https://www.google.com/search?q=llama.cpp+b13735",
+        "keyword": "llama.cpp b13735",
+        "summary": "12 月 27 日版加速 top-k 採樣，單一小模型測試每位置 486 降到 105 微秒"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "radar": [
       {
