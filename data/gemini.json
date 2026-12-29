@@ -1,5 +1,144 @@
 [
   {
+    "date": "2026-12-30",
+    "radar": [
+      {
+        "title": "MiniCPM-o 5.5 權重公開：35B-A3B 全雙工影音代理，Apache 2.0 可自架",
+        "what": "OpenBMB 於 12 月 29 日公開 MiniCPM-o 5.5 的權重、程式與部署指南，模型總參數 35B、每步啟用約 3B，能同時聽音訊、看影片、說話、推理與呼叫工具，並提供 BF16 與 GPTQ、AWQ 等量化版本",
+        "why": "全雙工不再只是雲端 API 展示，開發者能下載權重自行驗證延遲、工具呼叫與裝置端記憶體宣稱，官方稱記憶體可由 42.4 GiB 降到 7.58 GiB，但分數仍是廠商自報、尚待第三方複現",
+        "availability": "台灣可直接下載自架，不受地區帳號限制；完整 BF16 約 71.9 GB、量化版約 24.1 GB，一般筆電仍吃力，GGUF 連結在公開初期曾有存取問題，下載前要再確認"
+      },
+      {
+        "title": "NVIDIA PersonaPlex-7B 開放權重：邊聽邊說，還能換聲音與角色",
+        "what": "NVIDIA 公開 PersonaPlex-7B 的程式與權重，這是 7B 全雙工 speech-to-speech 模型，可同時處理輸入與輸出音訊、支援插話，並用聲音提示與文字角色設定控制回應風格",
+        "why": "語音代理不必再拆成語音辨識、語言模型、語音合成三段串接，角色與聲音也可不微調就切換，適合做即時客服與陪伴型語音介面原型",
+        "availability": "台灣可下載自架，程式 MIT、權重採 NVIDIA Open Model License，Hugging Face 需先接受授權；目前以英文輸入輸出為主，官方測試環境偏 A100／H100，中文效果不能直接假設可用"
+      },
+      {
+        "title": "Meta Stem Fission 以 MIT 開源：歌曲拆人聲、鼓、貝斯與其他樂器",
+        "what": "Meta 公開 Stem Fission 的推論程式與三個權重版本，v1-Large 為 1,034M 參數、約需 7 GB 顯示記憶體，v1-Small 為 444M 參數、約需 4 GB，另有把人聲與殘響分開的 dereverb 版本",
+        "why": "音樂分軌少見地同時開放程式與權重且允許商業使用，團隊自報 MUSDB18-HQ 平均 14.97 dB，創作者可在本機拆歌做練習、混音或卡拉 OK 前處理",
+        "availability": "台灣可免費下載本機執行，需 Python 3.11 以上且強烈建議有 GPU，沒有官方託管 API；MIT 只涵蓋模型與程式，不給予原歌曲的公開或販售權利"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "MiniCPM-o 5.5",
+        "url": "https://www.google.com/search?q=MiniCPM-o%205.5",
+        "summary": "OpenBMB 把全雙工影音代理模型權重以 Apache 2.0 公開"
+      },
+      {
+        "keyword": "PersonaPlex-7B",
+        "url": "https://www.google.com/search?q=PersonaPlex-7B",
+        "summary": "NVIDIA 開放可邊聽邊說、可換聲音與角色的語音模型"
+      },
+      {
+        "keyword": "Stem Fission",
+        "url": "https://www.google.com/search?q=Stem%20Fission",
+        "summary": "Meta 以 MIT 公開把歌曲拆成四軌的音樂分離模型"
+      },
+      {
+        "keyword": "Muse Video 2",
+        "url": "https://www.google.com/search?q=Muse%20Video%202",
+        "summary": "台灣創作者持續實測免費額度與 AI 分身影片做法"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude%20Opus%205.6",
+        "summary": "價格不變的新旗艦仍是實測與選型討論焦點"
+      },
+      {
+        "keyword": "Gemini Helium",
+        "url": "https://www.google.com/search?q=Gemini%20Helium",
+        "summary": "主打速度與省 token，台灣教學陸續補上實作案例"
+      },
+      {
+        "keyword": "Grok 4.8",
+        "url": "https://www.google.com/search?q=Grok%204.8",
+        "summary": "馬斯克澄清仍是 SpaceX、Tesla 與受信任夥伴的私人 beta"
+      },
+      {
+        "keyword": "agent-sprite-forge",
+        "url": "https://www.google.com/search?q=agent-sprite-forge",
+        "summary": "GitHub Trending 第一的 2D 遊戲素材代理技能包"
+      },
+      {
+        "keyword": "Thysrael/Horizon",
+        "url": "https://www.google.com/search?q=Thysrael/Horizon",
+        "summary": "自架 AI 新聞雷達連日衝上 GitHub Trending 前段"
+      },
+      {
+        "keyword": "Kalino",
+        "url": "https://www.google.com/search?q=Kalino",
+        "summary": "10 MB 開源桌面語音代理在 Hacker News 引發討論"
+      }
+    ],
+    "community": [
+      {
+        "title": "0x0funky/agent-sprite-forge 衝上 GitHub Trending 第一",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=0x0funky/agent-sprite-forge",
+        "summary": "MIT 技能包讓 Claude Code、Codex、Grok 或 Antigravity 產出 2D 角色、動作、地圖，甚至瀏覽器可玩的小遊戲；主要在 Windows 11 驗證，產圖仍消耗所用 AI 方案額度"
+      },
+      {
+        "title": "Thysrael/Horizon v2.1.0 後續衝榜：自架新聞雷達",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Thysrael/Horizon",
+        "summary": "從 RSS、Hacker News、Reddit、X、GitHub 等來源蒐集內容，用可自訂的 Markdown profile 評分、去重並產出每日簡報，12 月 28 日版再加 Bluesky 與 GitHub Trending 來源"
+      },
+      {
+        "title": "Kalino：10 MB 開源桌面語音代理挑戰 Skydive",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Kalino%20open-source%20Skydive%20alternative",
+        "summary": "Rust 桌面代理以截圖、串流語音辨識與工具管線操作電腦，支援訂閱、API 或自架模型，敏感操作會二次確認；作者自承不是原生全雙工模型"
+      },
+      {
+        "title": "Qwen4 Dynamic v3.5 GGUF 更新引發本地模型討論",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Qwen4%20Dynamic%20v3.5%20Unsloth%20GGUF",
+        "summary": "Unsloth 12 月 28 日更新 Qwen4-35B-A3B 量化權重，宣稱準確度更高、推理 token 少 10% 到 20%，舊檔需重新下載，3-bit 版仍要靠 Engram 卸載才適合 18 GB 記憶體"
+      }
+    ],
+    "videos": [
+      {
+        "title": "不會拍片，也能做出送給媽媽的生日祝福影片（Muse Video 2 手把手）",
+        "url": "https://www.youtube.com/watch?v=S-4tLHsaquo",
+        "channel": "喵懂 AI",
+        "duration": "12:04",
+        "publishDate": "2026-12-28",
+        "keyword": "Muse Video 2",
+        "summary": "用五格範本把心意拆成開頭、動作與結尾，實做 20 秒生日祝福影片，並示範第一版只改出問題的句子、免費額度消耗與送出前檢查"
+      },
+      {
+        "title": "用Muse做出像你的AI分身！Meta免費神器Muse Video 2跨年實戰＋必學設定教學",
+        "url": "https://www.youtube.com/watch?v=Nqu0DjJc5qQ",
+        "channel": "Wilson威爾森實驗室",
+        "duration": "10:33",
+        "publishDate": "2026-12-28",
+        "keyword": "Muse Video 2",
+        "summary": "三個示範做 AI 分身與跨年短片，整理四格導演公式、提示詞庫抄法、免費額度，以及上傳臉與聲音前要關閉的資料設定"
+      },
+      {
+        "title": "Claude Opus 5.6 來了：價格沒變，能力變強，但第一名有條件",
+        "url": "https://www.youtube.com/watch?v=e7HILfqoctc",
+        "channel": "AI 好友實驗室",
+        "duration": "12:07",
+        "publishDate": "2026-12-27",
+        "keyword": "Claude Opus 5.6",
+        "summary": "拆解 Opus 與 Sonnet 5.6 的可用方案、台灣支援、最高分設定成本與未全勝項目，提醒簡單任務不必一律開最貴模型"
+      },
+      {
+        "title": "【EP88】🆕Google Gemini Helium 來了！我叫它做 3D 外送遊戲，3 分鐘就能玩，不用寫程式",
+        "url": "https://www.youtube.com/watch?v=QgoFEgFrsT8",
+        "channel": "iPAS陪跑師 X Stan",
+        "duration": "05:21",
+        "publishDate": "2026-12-23",
+        "keyword": "Gemini Helium",
+        "summary": "一段話做出 3D 台灣夜市外送遊戲、再改跨年煙火版，並實測讀法規回答問題，同時提醒免費版自動選模型與速度不一定勝前代"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "radar": [
       {
