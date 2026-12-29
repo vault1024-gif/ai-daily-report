@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-30",
+    "note": "",
+    "items": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "why": "靠主機防火牆擋服務的機器在修復核心出來前要先確認 IPv6 暴露面，服務本身沒驗證的尤其危險",
+        "title": "Linux 核心 BunkerBuster CVE-2026-157642：IPv6 可繞過主機防火牆連到被擋的服務，Ubuntu／Debian 穩定版尚無修復核心",
+        "source": "The Hacker News",
+        "summary": "Ikotas Labs 12/28 示範，核心自 3.13 起的 IPv6 分片重組錯誤會讓防火牆檢查的 port 與實際交付的 port 不一致，公網 IPv6 流量能連到被 ip6tables 擋下的 SSH，上游修復在 6.6.166、6.12.123、6.18.69、7.3.10 與 7.4，12/29 時 Ubuntu、Debian、RHEL 與 Amazon Linux 穩定版都還沒出修復核心，且與本月稍早的 CVE-2026-139281 是不同漏洞、要分開修",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://blog.gitea.com/release-of-29.0.0/",
+        "why": "自架 Gitea 的人要在細節公布前完成升級，公開的程式碼差異等於提前給攻擊者線索",
+        "title": "Gitea 29.0.0 發佈：逾 150 個資安修復，細節延後約兩週公布，官方籲盡快升級",
+        "source": "Gitea Blog",
+        "summary": "12/28 發佈的 Gitea 29.0.0 含 merge queue、review code suggestions、runner groups、Actions 的 OpenID Connect token 與 immutable releases，同時有逾 150 個資安修復，細節約兩週後才補進公告，升級要注意 Git 須 2.43 以上（2.43.1 除外）、URL 裡的 access token 預設被忽略、DSA SSH 金鑰與 OpenID 2.0 登入被移除",
+        "category": "開源／資安"
+      },
+      {
+        "url": "https://tsnmedia.org/w3c-nu-html-checker-intrusion/",
+        "why": "有自架 checker web service 或 Docker 映像的人要立刻升版並清查日誌與憑證，只升版不查入侵痕跡不夠",
+        "title": "Nu Html Checker 重大漏洞 CVE-2026-161211 被 CISA 列入已利用清單：曾入侵 W3C，修復版 26.12.22",
+        "source": "TSN",
+        "summary": "CISA 12/29 把 Nu Html Checker 的 CVE-2026-161211（CVSS 9.8）列入 Known Exploited Vulnerabilities，聯邦機關須在 2027/1/1 前處理，該漏洞讓免登入者用 schema 參數在 checker web service 上執行指令，12/19 已被用來入侵 W3C 內部系統約 32 小時，W3C 12/26 又發現第二次較小入侵，修復版 26.12.22 已出",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://itsfoss.com/news/linux-man-pages-maintainer-stops-work/",
+        "why": "這是開源基礎設施單人維護的典型風險，新 syscall 與 glibc 行為之後可能查不到正確文件",
+        "title": "Linux man-pages 維護者因贊助不足停工，shadow 同受影響",
+        "source": "It's FOSS",
+        "summary": "Alejandro Colomar 在聖誕夜通知將暫時且無限期停止 Linux man-pages 與 shadow 的工作，贊助公司從五家減到三家、金額從未調漲，Google 給 shadow 的 patch reward 也停了，man-pages 是 kernel 與 glibc 介面文件的官方來源，現有頁面照常可用，但新功能文件與錯誤修正會停滯，shadow 還有其他維護者",
+        "category": "Linux／開源"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "note": "",
     "items": [
