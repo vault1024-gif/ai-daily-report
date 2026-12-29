@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-29",
+  "note": "",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-29/1.webp",
+    "url": "https://m.mobile01.com/topicdetail.php?f=662&t=7326278",
+    "why": "BMW 以街車加仿賽雙線進攻黃牌主流級距，33.9 萬起是同級少見的歐系雙生車陣容",
+    "title": "BMW F 450 R／F 450 RR 黃牌雙生車台灣預購，33.9 萬起",
+    "source": "Mobile01",
+    "summary": "・BMW Motorrad Taipei 台北汎德 12/25 宣布 F 450 R 街車與 F 450 RR 跑車同步展開預購，官方祭出「多退少不補」預購方案\n・F 450 R 提供 Exclusive 33.9 萬與 M Sport 36.9 萬，F 450 RR 提供 Sport 36.9 萬與 M Sport 39.9 萬\n・F 450 R 走街頭派、騎乘姿態輕鬆，主打城市通勤與山道彎路\n・F 450 RR 採銳利整流罩與低伏戰鬥騎姿，定位賽道派跑車\n・交車時間原文未公布",
+    "category": "黃牌檔車／BMW",
+    "_srcs": [
+     "Duet",
+     "Muse"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "note": "",
   "items": [
@@ -37,18 +56,6 @@
   "note": "",
   "items": [
    {
-    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
-    "url": "https://c.8891.com.tw/news/bmw/x5/23059",
-    "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
-    "title": "大改款 BMW X5／iX5 預告 2027/1/15 台灣上市，iX5 經銷預售 398 萬起",
-    "source": "8891新車",
-    "summary": "・汎德發出媒體邀請函，新世代 X5 將於 2027 年 1 月 15 日在台發表，首批或趕農曆年前交車\n・燃油與純電各 2 等級：X5 40 xDrive Excellence／M Sport 預售價待公布，iX5 60 xDrive Excellence 398 萬、M Sport 428 萬（經銷端情報）\n・X5 40 搭載 3.0 升直六渦輪 400hp／55.1kgm，加 18hp 48V 輕油電，8 速手自排四驅\n・iX5 60 雙馬達四驅 578hp／82.1kgm，145.8kWh 電池、WLTP 續航最高 850km，獨享前行李廂與 V2L 供電\n・全車系標配飾光水箱護罩、17.9 吋中控加 14.6 吋副駕螢幕、全景天窗、360 度環景與 Level 2 駕駛輔助",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Muse"
-    ]
-   },
-   {
     "img": "",
     "url": "https://speed.ettoday.net/news/3292597",
     "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
@@ -59,6 +66,18 @@
     "_srcs": [
      "Duet"
     ]
+   },
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
+    "url": "https://c.8891.com.tw/news/bmw/x5/23059",
+    "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
+    "title": "大改款 BMW X5／iX5 預告 2027/1/15 台灣上市，iX5 經銷預售 398 萬起",
+    "source": "8891新車",
+    "summary": "・汎德發出媒體邀請函，新世代 X5 將於 2027 年 1 月 15 日在台發表，首批或趕農曆年前交車\n・燃油與純電各 2 等級：X5 40 xDrive Excellence／M Sport 預售價待公布，iX5 60 xDrive Excellence 398 萬、M Sport 428 萬（經銷端情報）\n・X5 40 搭載 3.0 升直六渦輪 400hp／55.1kgm，加 18hp 48V 輕油電，8 速手自排四驅\n・iX5 60 雙馬達四驅 578hp／82.1kgm，145.8kWh 電池、WLTP 續航最高 850km，獨享前行李廂與 V2L 供電\n・全車系標配飾光水箱護罩、17.9 吋中控加 14.6 吋副駕螢幕、全景天窗、360 度環景與 Level 2 駕駛輔助",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Muse"
+    ]
    }
   ]
  },
@@ -66,6 +85,18 @@
   "date": "2026-12-23",
   "note": "",
   "items": [
+   {
+    "img": "",
+    "url": "https://auto.ltn.com.tw/news/33769",
+    "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
+    "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
+    "source": "自由時報汽車頻道",
+    "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Duet"
+    ]
+   },
    {
     "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/1.webp",
     "url": "https://cars.tvbs.com.tw/car-news/342856",
@@ -88,18 +119,6 @@
     "category": "汽車／Benz",
     "_srcs": [
      "Muse"
-    ]
-   },
-   {
-    "img": "",
-    "url": "https://auto.ltn.com.tw/news/33769",
-    "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
-    "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
-    "source": "自由時報汽車頻道",
-    "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Duet"
     ]
    }
   ]
