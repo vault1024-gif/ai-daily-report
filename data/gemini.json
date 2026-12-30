@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-31",
+    "radar": [
+      {
+        "title": "阿里 Qwen-Image-3.5 發布：百輪修圖不走樣，原生透明圖，1K 輸出 0.012 美元",
+        "what": "阿里巴巴 Qwen 團隊 12 月 30 日推出統一生圖與修圖模型 Qwen-Image-3.5，官方宣稱開啟一致性編輯後連續修圖 100 輪以上，未改區域仍保持像素級一致，支援最多 10 張參考圖融合與原生 RGBA 透明輸出，Arena 單圖修圖榜 1481 分並列第 3",
+        "why": "修圖最怕改一處、全圖跟著漂移，這款主打反覆迭代穩定度又便宜，適合商品圖與角色圖連續微調，但百輪宣稱是官方說法、一致性參數預設關閉且不能與透明輸出同時開，輸入圖每張另收 0.008 美元、塞滿 10 張成本明顯上升",
+        "availability": "台灣可走阿里雲國際站新加坡 Model Studio 或 QwenCloud API，不必大陸實名，1K 輸出 0.012 美元、2K 0.024 美元；沒有開源權重不能本機跑，chat.qwen.ai 網頁版尚未換上 3.5"
+      },
+      {
+        "title": "Google Antigravity 四項更新：雲端代理可分叉、MCP 工具直接顯示介面",
+        "what": "Google 12 月 29 日宣布 Antigravity 網頁與桌面版四項更新，執行中的遠端代理工作階段可一鍵 Fork in New Sandbox 複製到新沙盒平行試不同做法，網頁對話可直接渲染 MCP Apps 的互動介面，桌面與網頁外掛雙向同步，桌面版新增遠端檔案預覽器",
+        "why": "雲端代理原本像黑箱，現在能分叉比較兩條路線、直接看工具介面與產出檔案，不必只讀一堆 JSON 或原始文字，帶 hooks 的外掛同步到桌面仍會先停下來等人工審查",
+        "availability": "個人 Google 帳號在網頁版與最新版 App 可用，檔案預覽器也涵蓋 Workspace 與 Enterprise 桌面版；台灣個人帳號更新 App 後可試，版本逐步推出、還沒看到功能先等更新"
+      },
+      {
+        "title": "阿里 Qwen-Audio-4 語音三模型上線：全雙工 Live 每分鐘人民幣 0.18 元起",
+        "what": "阿里巴巴 12 月 30 日在 Qwen API 上線 Qwen-Audio-4 家族，Live 是能邊聽邊說、可中途插話改任務的全雙工即時語音，TTS 支援 138 種語言與聲音複製，ASR 支援 153 種語言、即時分離說話者並可讀共享畫面輔助辨識專有名詞",
+        "why": "即時語音代理同時拚延遲、打斷處理與價格，Live 公開每分鐘計價讓成本可估算，TTS 在英文語音榜拿下前段名次，但官方未公布完整分數，TTS 與 ASR 價目也還沒一起公開",
+        "availability": "目前以阿里雲 API 提供、沒有開源權重，文件顯示北京與新加坡工作區，台灣帳號能否註冊與付款要以阿里雲國際站實際資格為準，先別假設可直接開通"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Qwen-Image-3.5",
+        "url": "https://www.google.com/search?q=Qwen-Image-3.5",
+        "summary": "阿里新修圖模型主打百輪一致性與原生透明輸出"
+      },
+      {
+        "keyword": "Qwen-Audio-4",
+        "url": "https://www.google.com/search?q=Qwen-Audio-4",
+        "summary": "阿里全雙工語音、合成與辨識三模型同日上線"
+      },
+      {
+        "keyword": "Google Antigravity",
+        "url": "https://www.google.com/search?q=Google%20Antigravity",
+        "summary": "遠端代理可分叉，MCP 工具介面進到網頁對話"
+      },
+      {
+        "keyword": "MiniCPM-o 5.5",
+        "url": "https://www.google.com/search?q=MiniCPM-o%205.5",
+        "summary": "全雙工影音代理權重公開後社群持續實測部署"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude%20Opus%205.6",
+        "summary": "新旗艦選型與資料保留政策仍是討論焦點"
+      },
+      {
+        "keyword": "Gemini 4 Hydrogen",
+        "url": "https://www.google.com/search?q=Gemini%204%20Hydrogen",
+        "summary": "Google 確認測試環境有模型程式碼遭複製"
+      },
+      {
+        "keyword": "Agent-Reach",
+        "url": "https://www.google.com/search?q=Agent-Reach",
+        "summary": "讓代理讀取多平台內容的開源 CLI 持續衝榜"
+      },
+      {
+        "keyword": "Muse Video 2",
+        "url": "https://www.google.com/search?q=Muse%20Video%202",
+        "summary": "台灣創作者實測免費額度與有聲影片生成"
+      },
+      {
+        "keyword": "ChatGPT Skydive",
+        "url": "https://www.google.com/search?q=ChatGPT%20Skydive",
+        "summary": "桌面代理的開啟、權限與喊停教學需求高"
+      },
+      {
+        "keyword": "Qwen 4",
+        "url": "https://www.google.com/search?q=Qwen%204",
+        "summary": "本地 35B 模型能否取代雲端訂閱仍被實測比較"
+      }
+    ],
+    "community": [
+      {
+        "title": "r/LocalLLaMA 熱議 Gemini 4 程式碼遭竊：Google 說是程式碼、不是權重",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Gemini%20Carbon%20Hydrogen%20weights%20code%20stolen%20LocalLLaMA",
+        "summary": "Google 確認攻擊者從獨立測試環境複製 Gemini 4 Hydrogen 與 Carbon 的程式碼，社群討論串累積數百則留言，焦點在權重是否也外流目前沒有證據"
+      },
+      {
+        "title": "MiniCPM-o 5.5 權重公開後，本地部署與量化版成熱門話題",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=MiniCPM-o%205.5%20LocalLLaMA",
+        "summary": "35B-A3B 全雙工影音模型以 Apache 2.0 公開，社群關注 GGUF 等量化版本能否在一般顯卡跑即時影音與工具呼叫"
+      },
+      {
+        "title": "Panniantong/Agent-Reach 持續在 GitHub Trending 前段",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=Panniantong%20Agent-Reach",
+        "summary": "一個 CLI 讓代理讀取 Twitter、Reddit、YouTube、GitHub 等平台內容，免 API 費用是賣點，登入型渠道建議用小號並認明官方倉庫"
+      },
+      {
+        "title": "0x0funky/agent-sprite-forge 衝上 GitHub Trending 前列",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=0x0funky%20agent-sprite-forge",
+        "summary": "代理技能包把一句需求變成 2D 遊戲角色、地圖與瀏覽器可玩小遊戲，單日新增星數在榜單名列前茅"
+      },
+      {
+        "title": "mattpocock/skills：工程師公開自己的代理技能目錄",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=mattpocock%20skills%20GitHub",
+        "summary": "把日常用的 .agents 技能整理成公開倉庫，單日新增逾千星，適合參考如何把工作流程寫成可重用技能"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Google Antigravity 教學：免費雲端代理＋手機指揮室，3坑別踩",
+        "url": "https://www.youtube.com/watch?v=sVLEWYKHntk",
+        "channel": "AI 茶水間",
+        "duration": "09:23",
+        "publishDate": "2026-12-30",
+        "keyword": "Google Antigravity",
+        "summary": "拆解免費雲端遠端代理、手機 App 指揮與本機遙控差別，並提醒免費額度、多代理消耗與提示注入三個坑"
+      },
+      {
+        "title": "八個 AI 念蚵仔煎，只有一個念對！台灣讀音實測，誰最懂台灣？｜野懂特輯",
+        "url": "https://www.youtube.com/watch?v=nj99Hy00TXw",
+        "channel": "野懂了",
+        "duration": "08:19",
+        "publishDate": "2026-12-25",
+        "keyword": "AI 語音合成",
+        "summary": "用同樣 6 句話與 17 個考點實測 8 個語音 AI 的台灣讀音，含地名、小吃與兩岸念法差異，並整理免費額度與補救做法"
+      },
+      {
+        "title": "免費的 Qwen 4 能取代 Claude 嗎？Mac 本地實測｜16GB 到 64GB 跑得動嗎、怎麼設定",
+        "url": "https://www.youtube.com/watch?v=EKILybU9iLE",
+        "channel": "AI懶人報",
+        "duration": "09:46",
+        "publishDate": "2026-12-18",
+        "keyword": "Qwen 4",
+        "summary": "在 Mac 本地實測 Qwen 4 五題日常工作對打 Claude，說明繁中混簡體、接 Claude Code 與不同記憶體容量的可行設定"
+      },
+      {
+        "title": "免費生成30秒有聲影片？Muse Video 2實測：台灣能用嗎、額度多少",
+        "url": "https://www.youtube.com/watch?v=gjq6FA5G4G0",
+        "channel": "ZEEK玩家誌",
+        "duration": "11:09",
+        "publishDate": "2026-12-18",
+        "keyword": "Muse Video 2",
+        "summary": "整理 Muse Video 2 的 30 秒有聲影片、參考圖上限與解析度等關鍵數字，並說明台灣可用情況與免費額度注意事項"
+      },
+      {
+        "title": "Skydive 新手教學，從安裝到喊停一次學會",
+        "url": "https://www.youtube.com/watch?v=UUm1gFjivvo",
+        "channel": "Andy Lin 林玉堂",
+        "duration": "06:55",
+        "publishDate": "2026-12-22",
+        "keyword": "ChatGPT Skydive",
+        "summary": "用兩個生活故事示範 Skydive 安裝、Mac 權限、請它代做與指給你看兩種用法，以及中途喊停與允許按鈕要自己按的原則"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "radar": [
       {
