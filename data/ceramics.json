@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-30",
+    "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
+    "items": [
+      {
+        "img": "",
+        "url": "https://event.moc.gov.tw/search-2886376.html",
+        "title": "《陶然幸福•藝起美好》台中免費展即將結束，展到12/31",
+        "source": "全國藝文活動資訊系統",
+        "summary": "・展期2026/11/12至12/31，台中市三民路3段161號中友百貨，不售票，週日至週四提前30分鐘閉店\n・陶山工坊陳文濱與陶藝家洪義濱雙人呈現，詮釋陶藝與生活美學\n・陳文濱以陶塑把日常用品與吉祥意象做成陶藝精品，洪義濱展建盞、天目釉與青瓷\n・看點在火與釉交織的自然變化，明天就是最後一天，路過台中市區可順道看",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "",
+        "url": "https://event.moc.gov.tw/search-2893466.html",
+        "title": "苗栗陶藝人培工作坊成果展即將結束，40位學員近120件展到1/3",
+        "source": "全國藝文活動資訊系統",
+        "summary": "・展期2026/10/31至2027/1/3，苗栗陶瓷博物館（苗栗縣館南352號），不售票\n・2026苗栗陶藝術節的一檔，集結兩期陶藝人培工作坊40位學員、近120件作品\n・從6月課程培訓、作品完成到展場布置，呈現地方陶藝傳承與學員創作能量\n・與同館國際陶瓷競賽展、當代陶瓷邀請展同日結束，一趟可三檔一起看",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-30/3.webp",
+        "url": "https://www.yinggo.com.tw/blogs/藝文專欄/20261230",
+        "title": "鶯歌光點謝嘉亨專訪上線，閃光釉至少燒四次、免費展到1/25",
+        "source": "鶯歌光點美學館",
+        "summary": "・鶯歌光點今日推出《陶淬奇境 — 謝嘉亨個展》專訪第一集，談閃光釉特性與欣賞方式\n・閃光釉是謝嘉亨35年前在西班牙留學時發現的金屬釉，屬強還原釉、須還原燒\n・坯體先燒1,240度再上1,150度釉彩，表面不吸水，至少重複燒四次顏色才均勻，還原濃度只能控制約五到六成\n・展覽2026/12/5至2027/1/25，鶯歌光點3F（陶瓷街18號）10:00至19:00免費參觀，每月第一、第三週週二休館",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-30/4.webp",
+        "url": "https://good-luck-cat.com/zh-tw/japan-bizenyaki/",
+        "title": "日本備前 Bizen：六大古窯之一，不上釉靠柴燒窯變，伊部站下車就逛",
+        "source": "日本招財貓研究所",
+        "summary": "・岡山縣備前市伊部為中心，日本六古窯之一，1982年指定傳統工藝品，2017年隨六古窯列日本遺產\n・不上釉也不彩繪，用含鐵的干寄土混黑土、赤松柴燒，1,200度以上燒約2週，胎體緊密堅固\n・代表窯變有胡麻（落灰斑點）、緋襷（稻草燒出的紅線）、棧切（灰青到黑褐），每件顏色花紋都不同\n・歷史從平安末期研缽大甕、桃山茶陶到近代金重陶陽復興，至今5位人間國寶\n・交通從JR岡山站搭赤穗線約40分鐘到伊部站，步行逛備前市美術館、伊部南大窯跡與天津神社",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-30/5.webp",
+        "url": "https://lingopass.live/netherlands/delft/royal-delft/",
+        "title": "荷蘭台夫特 Delft：Delft Blue 藍白陶故鄉，1653年窯廠還在手繪",
+        "source": "LingoPass",
+        "summary": "・白陶上手工藍繪的 Delft Blue 是台夫特招牌，瓷磚、盤子到鬱金香瓶都是代表器物\n・17世紀中葉當地有30多間窯廠，源頭是仿東印度公司1602年後進口的中國青花瓷\n・現只剩1653年創立的 De Porceleyne Fles，即 Royal Delft，仍在城南工廠手工製作，1697年起以酒瓶為窯印並標年份\n・參觀可看注漿、燒製與畫師手繪，另有歷史與現代作品展廳及瓷磚、盤子彩繪工作坊\n・成人票€17.50、每日9:30至17:00，從 Delft 站搭19號電車到 Royal Delft 站，步行約15至20分鐘",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-30/6.webp",
+        "url": "https://iaamuseum.org/news/iaam-announces-agreement-with-family-of-david-drake/",
+        "title": "美國 IAAM 把 David Drake 四件石器罐歸還後代，南卡首例",
+        "source": "International African American Museum",
+        "summary": "・查爾斯頓 International African American Museum 12/29宣布與陶藝家 David Drake 後代達成協議，四件石器罐所有權歸還家族\n・這是南卡羅來納州首例歸還 Drake 作品，他19世紀被奴役期間在 Edgefield 陶區被迫製作約40,000件石器\n・四件為1830年代中期至1860年代初的鹼釉石器，一件刻有簽名與1858年1月1日日期，現於特展 middle of somewhere 展出\n・家族以可續約兩年方式借回博物館，作品仍公開展覽，簽署儀式定2027/1/1解放日舉行\n・Drake 在禁止奴隸識字的年代仍在器上簽名、寫詩，被視為識字、抵抗與創作主體性的象徵",
+        "category": "國際新聞"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
     "items": [
