@@ -1,5 +1,58 @@
 [
   {
+    "url": "https://www.youtube.com/watch?v=N_hNCnh1dxs&t=0s",
+    "date": "2026-12-31",
+    "level": "基礎日常",
+    "title": "My Morning Routine: English Vocabulary Lesson",
+    "topic": "跟 Vanessa 做早餐：熱鍋、炒蛋、泡茶烤吐司",
+    "channel": "Speak English With Vanessa",
+    "phrases": [
+      {
+        "phrase": "first things first",
+        "example": "First things first, we have to turn on the oven",
+        "meaning": "首先、先做最重要的事"
+      },
+      {
+        "phrase": "preheat",
+        "example": "I have turned on the oven already so that my pan can preheat",
+        "meaning": "預熱（先把鍋或烤箱熱起來）"
+      },
+      {
+        "phrase": "scrambled eggs",
+        "example": "We're going to make some scrambled eggs this morning",
+        "meaning": "炒蛋、美式炒蛋"
+      },
+      {
+        "phrase": "crack an egg",
+        "example": "I'm only going to crack two eggs today",
+        "meaning": "敲開一顆蛋"
+      },
+      {
+        "phrase": "pour in some olive oil",
+        "example": "I'm going to pour in some olive oil",
+        "meaning": "倒一些橄欖油進去"
+      },
+      {
+        "phrase": "a pinch of salt",
+        "example": "Just a pinch of salt",
+        "meaning": "一小撮鹽"
+      },
+      {
+        "phrase": "put the bread in the toaster",
+        "example": "I'm going to put some bread in our toaster",
+        "meaning": "把麵包放進烤麵包機"
+      }
+    ],
+    "segment": "0:00–3:00（從頭聽）",
+    "duration": "約18分鐘",
+    "keyLines": [
+      "First things first, we have to turn on the oven",
+      "We're going to make some scrambled eggs this morning",
+      "I'm only going to crack two eggs today",
+      "I am always excited to drink tea in the morning"
+    ]
+  },
+  {
     "url": "https://www.youtube.com/watch?v=dezkn0_6r1c&t=0s",
     "date": "2026-12-30",
     "level": "基礎日常",
