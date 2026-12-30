@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-31",
+    "note": "",
+    "items": [
+      {
+        "url": "https://linuxupdates.org/article/confusedtcp-fix-reaches-lts-kernels-6-12-6-6-6-1",
+        "why": "上游有修復版不等於發行版套件已到，Debian／Ubuntu 用戶要等套件更新並重開機，修復核心真的跑起來前先留著防火牆緩解規則",
+        "title": "Linux 核心 ConfusedTCP CVE-2026-157840：免登入遠端弄壞雙棧伺服器，LTS 修復版 12/30 釋出",
+        "source": "Linux Updates",
+        "summary": "12/29 公布的 ConfusedTCP 是 IPv4 ICMP 錯誤處理的型別混淆，偽造的 ICMP 錯誤會讓核心把 IPv4 路由存進 IPv6 socket，下次送封包時弄壞核心記憶體，CVSS 9.8；12/30 釋出的 6.12.124、6.6.167 與 6.1.197 補上修復，維護中分支至此全有修復版，5.15 與 5.10 已結束支援、無修復版",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://kyberkit.com/en/articles/qemu-vhost-net-cve-2026-137688-vm-escape",
+        "why": "在 guest 裡 reboot 沒用，同一個 QEMU 程序還跑舊程式碼，必須完全關機再開機或即時遷移才吃到修復",
+        "title": "QEMU VM 逃逸 CVE-2026-137688：guest root 可取得 host root，Debian／Ubuntu 尚無修復套件",
+        "source": "Kyberkit",
+        "summary": "QEMU 5.1.0 起 vhost-net 的 use-after-free（CVSS 8.2）讓 VM 重新啟用已被釋放的網路佇列，發現者在 Proxmox VE 9.2、Debian 13 與 Ubuntu 26.04 都實測逃逸到 host root；12/28 netcup 要求客戶把伺服器完全關機再開機，12/30 時 Proxmox VE 9 已有 pve-qemu-kvm 11.1.3-7 修復，Debian 12／13 與 RHEL 仍無修復、Ubuntu 評估中",
+        "category": "資安／Linux"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "why": "公開 demo 加預設管理員帳號等於把伺服器交出去，自架 Syncope 的人升版後還要確認 CMD connector JAR 已移除並重啟",
+        "title": "Apache Software Foundation 遭入侵：公開 Syncope demo 給管理員帳號，內部系統與備份憑證被碰",
+        "source": "The Hacker News",
+        "summary": "ASF 12/8 發現未授權存取，源頭是公開的 Apache Syncope demo 依設計提供管理員帳號，預設內含的 ConnId CMD connector 又讓管理員能在伺服器執行指令（CVE-2026-149407），入侵碰到部分內部系統、備份與其中憑證，ASF 已輪換憑證並下線 demo，表示不認為專案原始碼或發佈檔受影響；Syncope 修復版 4.1.5 與 4.2.0 已於 12/18 釋出",
+        "category": "開源／資安"
+      },
+      {
+        "url": "https://securityreview.com/news/livewire-4-4-14-fixes-critical-remote-code-execution-flaw-in-paginated-laravel",
+        "why": "分頁元件在 Laravel 應用裡到處都是且無替代緩解法，有 Livewire 4 的站要直接升版，疑似被打過的還要輪換 APP_KEY 與設定裡的憑證",
+        "title": "Laravel Livewire 重大漏洞 GHSA-cj62-77f8-5j8p：免登入可執行 PHP，4.4.14 已修復",
+        "source": "SecurityReview",
+        "summary": "12/29 公布的 critical 漏洞影響 Livewire 4.3.2 到 4.4.13，只要有一個用 WithPagination 的元件連得到，攻擊者就能讓伺服器簽署自備資料、再被信任來決定要建立的 PHP 物件類別，進而執行任意 PHP、讀資料庫與 APP_KEY，開放註冊的站也算連得到；3.x 與 4.0.0 到 4.3.1 不受影響，唯一修復是升 4.4.14",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://patronum.si/blog/glpi-genericobject-code-injection-kev",
+        "why": "自架 GLPI 10 的人要直升 GenericObject 2.14.16 而不是只修這一洞的 2.14.15，升完還要清查有沒有被植入的 PHP 檔",
+        "title": "GLPI 兩個漏洞被 CISA 列入已利用清單：GenericObject CVE-2026-52728 可串成免登入執行程式碼",
+        "source": "Patronum",
+        "summary": "CISA 12/29 把 GLPI GenericObject 外掛的 CVE-2026-52728（CVSS 4.0 為 8.9）與 2020 年的 GLPI 本體漏洞 CVE-2020-15175 列入 Known Exploited Vulnerabilities，聯邦機關須在 2027/1/1 前處理；前者讓能改物件型別的帳號把 PHP 寫進外掛產生的 locale 檔，CISA 表示已被串接授權弱點達成免登入遠端執行，影響 GLPI 10 的 GenericObject 2.12.0 到 2.14.14",
+        "category": "資安／開源"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "note": "",
     "items": [
