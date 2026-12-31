@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-31",
+    "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-31/1.webp",
+        "url": "https://event.moc.gov.tw/search-2883181.html",
+        "title": "《陶澤心靈Ⅱ》江富山陶藝展今日最後一天，台南弎弌和茗園展到19:00",
+        "source": "全國藝文活動資訊系統",
+        "summary": "・展期2026/10/1至12/31，今天最後一天，台南市大同路39號弎弌和茗園（本田三一宅），週三至週日11:00至19:00\n・營業空間不售票，每人最低消費一份飲品，週一、週二店休\n・江富山以茶器與陶作為主，在快節奏時代實踐「慢」的藝術，談歲月淬鍊的溫度與生活美學\n・適合品茶賞陶一起看，錯過今天就收展",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-31/2.webp",
+        "url": "https://event.moc.gov.tw/search-2894054.html",
+        "title": "《輕鬆玩雕塑》生活陶聯展1/15高雄開展，11位創作者免費展到1/26",
+        "source": "全國藝文活動資訊系統",
+        "summary": "・展期2027/1/15至1/26，高雄市文化中心至真堂三館（五福一路67號），不售票\n・週一休館，週二至週四及週日10:30至17:30，週五、週六到20:00\n・張錦郎等11位創作者聯展，集結生活陶與立體雕塑，透過塑形、捏揉與燒製呈現日常觀察與想像\n・高雄市政府文化局指導，順路看文化中心其他展覽可一起排",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "",
+        "url": "https://event.moc.gov.tw/search-2892577.html",
+        "title": "《菊岩砂渲彩陶版畫》蔡正勝、羅培珊師生聯展，台中羿廊免費展到1/22",
+        "source": "全國藝文活動資訊系統",
+        "summary": "・展期2026/11/3至2027/1/22，台中市西區五權一街67號羿廊 Easy Gallery，國立臺灣美術館旁，免費入場\n・蔡正勝與羅培珊師生聯展，主題「初心」，展菊岩砂渲彩陶版畫與多媒材陶作\n・創作談揉捏、抓掐與分離如生命被捶打，窯火淬鍊後釉色不按牌理變化，接受不完美\n・原文頁無可用照片，此則無圖",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-31/4.webp",
+        "url": "https://steepedtravels.com/yixing-teapot/",
+        "title": "中國宜興 Yixing 丁蜀鎮：紫砂壺故鄉，不上釉靠泥料養茶，杭州高鐵35分鐘",
+        "source": "Steeped Travels",
+        "summary": "・江蘇宜興丁蜀鎮是紫砂壺產地，黃龍山紫砂泥最知名，泥色分紫、紅、米黃段泥三系，壺身不上釉\n・宋代已用紫砂，16世紀金沙寺僧人做壺、龔春推廣，傳統壺不用拉坯，是拍泥片圍筒、拍打成形再接壺嘴把手\n・不上釉的胎會吸收茶味礦物，許多人一壺只泡一種茶，適合普洱、紅茶、烏龍與功夫茶\n・參觀先去中國宜興陶瓷博物館（丁山北路150號），再逛蜀山古南街工作室、前墅龍窯與 UCCA Clay，避開週一\n・交通搭寧杭高鐵到宜興站，杭州東約35分鐘、南京南約36分鐘，上海虹橋轉車約2小時，再轉公車或計程車到丁蜀",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-31/5.webp",
+        "url": "https://manisescityofceramics.es/en/identity-and-creativity/",
+        "title": "西班牙 Manises：藍金 lustreware 故鄉，瓦倫西亞地鐵直達陶鎮",
+        "source": "Manises City of Ceramics",
+        "summary": "・瓦倫西亞旁的 Manises 從13世紀做陶，14至15世紀是歐洲金色 lustreware 最重要產地，鈷藍配金色金屬光澤最醒目\n・技法源自伊斯蘭錫釉，銀與銅化合物在還原燒後形成薄金屬膜，1326年文獻稱 opus aureum（金色之作）\n・19世紀末再興盛、女性工匠角色重要，20世紀 Art Nouveau 磁磚裝飾建築立面，整座城像露天陶瓷景觀\n・UNESCO 創意城市，現有46家以上企業與工匠、陶瓷學校與國際陶瓷雙年展，作品藏於約120座博物館\n・交通從瓦倫西亞市中心搭 Metrovalencia 3、5號線直達 Manises 站，同線往機場；陶瓷博物館2026/8起整修閉館，去前先確認，工坊街區仍可逛",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2026-12-31/6.webp",
+        "url": "https://www.sjwhb.com/en/news/2026/123016.html",
+        "title": "北京首都博物館宋元青白瓷大展12/30開展，431件展到2027/4/12",
+        "source": "SJWHB",
+        "summary": "・「唯我青白：景德鎮宋元青白瓷」12/30在北京首都博物館開展，展到2027/4/12\n・中國博物館協會陶瓷專業委員會發起，集結10家以上文博機構431件展品與標本，含近年考古新發現\n・序章加六個單元，追青白瓷起源、對各地窯場影響、海外貿易與景德鎮手工瓷列入世界遺產的歷程\n・展期間另辦專家講座與公教活動，談青白瓷歷史、工藝與海上絲路",
+        "category": "國際新聞"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
     "items": [
