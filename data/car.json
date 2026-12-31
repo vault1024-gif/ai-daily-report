@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-31",
+  "note": "",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-31/1.webp",
+    "url": "https://news.tvbs.com.tw/cars/4072888",
+    "why": "問世 13 年的四門轎跑正式退場，想買 Gran Coupe 只剩停產前接單窗口",
+    "title": "BMW 4 系列 Gran Coupe 確定 2027 年 2 月停產，無後繼、由新 3 系列填補",
+    "source": "TVBS 地球黃金線",
+    "summary": "・現行代號 G26 的 4 系列 Gran Coupe 確定 2027 年 2 月結束生產，無下一代計畫，純電兄弟 i4 已於 2026 年 12 月初先停產\n・四門轎跑定位由新世代 3 系列房車填補，i4 交棒 Neue Klasse 純電架構的新 i3，兩車已在台灣展開預售、預計 2027 年第一季末上市\n・生產基地德國慕尼黑工廠 2026 年 8 月已投入新 i3 量產，2027 年全面轉型純電車廠\n・4 系列雙門跑車、敞篷車與 M4 不受影響繼續生產，2 系列 Gran Coupe 也續售\n・台灣汎德 2026 年 3 月才做 4 系列年式更新，Gran Coupe 在台何時停止接單待總代理確認",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "note": "",
   "items": [
@@ -104,18 +122,6 @@
   "note": "",
   "items": [
    {
-    "img": "",
-    "url": "https://auto.ltn.com.tw/news/33769",
-    "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
-    "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
-    "source": "自由時報汽車頻道",
-    "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
-    "category": "汽車／BMW",
-    "_srcs": [
-     "Duet"
-    ]
-   },
-   {
     "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-23/1.webp",
     "url": "https://cars.tvbs.com.tw/car-news/342856",
     "why": "經典 CB400 四缸以黃牌級距回歸台灣，399c.c. 加電子離合器是同級少見組合",
@@ -137,6 +143,18 @@
     "category": "汽車／Benz",
     "_srcs": [
      "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "https://auto.ltn.com.tw/news/33769",
+    "why": "影響近幾年主力房車，停 P 檔未拉手煞車可能溜車，車主該留意通知",
+    "title": "BMW 5／7／8 Series 傳動軸恐斷開，台灣召回（12/21）",
+    "source": "自由時報汽車頻道",
+    "summary": "2019/11/6 至 2024/4/29 生產的部分 5 Series（G30）、7 Series（G11）、8 Series（G16），傳動軸與後差速器接合處可能過度磨損而斷開、失去動力；原廠掛號通知車主免費檢查，磨損異常就免費更換改良後傳動軸或後差速器，每車約需 8 小時",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Duet"
     ]
    }
   ]
