@@ -1,5 +1,59 @@
 [
   {
+    "url": "https://www.youtube.com/watch?v=9QhCQapgmFk&t=148s",
+    "date": "2027-01-01",
+    "level": "基礎日常",
+    "title": "Listen and Repeat: Speak with me in English",
+    "topic": "聊週末計畫：沒什麼特別安排、放鬆休息怎麼說",
+    "channel": "Speak English With Vanessa",
+    "phrases": [
+      {
+        "phrase": "What are you doing this weekend?",
+        "example": "What are you doing this weekend? Any plans",
+        "meaning": "你這週末要做什麼"
+      },
+      {
+        "phrase": "Not much. What about you?",
+        "example": "Not much. What about you",
+        "meaning": "沒什麼，你呢"
+      },
+      {
+        "phrase": "I've got a pretty full weekend",
+        "example": "I've got a pretty full weekend, so let's meet on Monday",
+        "meaning": "我這週末排得滿滿的"
+      },
+      {
+        "phrase": "Nothing special",
+        "example": "Nothing special. How about you",
+        "meaning": "沒什麼特別的安排"
+      },
+      {
+        "phrase": "I don't have any big plans",
+        "example": "I don't have any big plans for the weekend",
+        "meaning": "我沒有什麼大計畫"
+      },
+      {
+        "phrase": "I'm just taking it easy",
+        "example": "I'm just taking it easy at home this weekend",
+        "meaning": "我就是放鬆休息"
+      },
+      {
+        "phrase": "sleep in",
+        "example": "I plan to sleep in on Sunday",
+        "meaning": "睡晚一點、不用早起"
+      }
+    ],
+    "segment": "2:28–5:11",
+    "duration": "17:12",
+    "keyLines": [
+      "What are you doing this weekend?",
+      "Not much. What about you?",
+      "I've got a pretty full weekend",
+      "Nothing special. How about you?",
+      "I don't have any big plans for the weekend"
+    ]
+  },
+  {
     "url": "https://www.youtube.com/watch?v=N_hNCnh1dxs&t=0s",
     "date": "2026-12-31",
     "level": "基礎日常",
