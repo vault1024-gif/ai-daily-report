@@ -1,5 +1,150 @@
 [
   {
+    "date": "2027-01-01",
+    "radar": [
+      {
+        "title": "Grok 5 Beta 正式開放申請：API 半價，Ultra 先用，正式版日期未定",
+        "what": "SpaceX Super Intelligence 12 月 31 日宣布 Grok 5 Beta，主打程式、工程與知識工作，官方稱 1.8 兆參數迴圈式架構、100 兆 token 訓練，Artificial Analysis 智能指數 60 分、較 Grok 4.7 的 34 分大幅提升，API 定價每百萬 token 輸入 2 美元、輸出 6 美元、快取 0.2 美元，Beta 期間半價",
+        "why": "這是 Grok 從 4.7 直接跳到 5 的一代，價格壓到與中階旗艦同級、Beta 又半價，值得拿自己的程式與工程題實測，但 Tesla 與 SpaceX 工程榜是自家主場、尚無獨立複測，1M 上下文要 Beta 後才有且收 3 倍價，模型卡也還沒出",
+        "availability": "台灣可上 Grok 官網申請 Beta，Ultra 訂閱者（每月 200 美元）已可直接用，企業走客戶團隊，開發者可在 Grok Build 試；申請不保證通過，官方未公布各國開放名單與正式版日期，先別為 Beta 專程訂閱"
+      },
+      {
+        "title": "Agnes 3.1 Pro 與 Flash 開放權重：1M 上下文，Flash 用 Apache 2.0",
+        "what": "新加坡 Sapiens AI 旗下 Agnes AI 12 月 31 日在 Hugging Face 公開 Agnes 3.1 Pro 與 Flash 權重，兩款都吃文字、圖片與影片、支援工具呼叫與約 1M 上下文，Pro 約 147B 參數、每 token 啟動 8.3B，Flash 約 42B、啟動 4.4B，官方自測 DeepSWE 1.1 分別 79.6 與 73.45",
+        "why": "Flash 用 Apache 2.0、可商用，是這波最實在的一款，但分數全是官方自測、對手分數來自不同環境，尚無第三方複現，且需要自訂程式碼、目前沒有 llama.cpp 支援，量化版才剛由社群做出",
+        "availability": "台灣可直接下載權重自架，Flash 商用沒有限制，Pro 用 Qwen 社群授權、做模型即服務等商業用途要另取得授權；硬體門檻高，Flash BF16 約需 84GB 顯存、Pro 約 345GB，一般家用電腦跑不動，要等量化版或用雲端 GPU"
+      },
+      {
+        "title": "Gemini Flash API 今天起漲一倍：3.8 與 3.6 Flash 輸入 1.50 美元",
+        "what": "Google 的 Gemini 3.8 Flash 與 3.6 Flash 付費 API 今天（1 月 1 日）結束上市優惠價，每百萬 token 輸入從 0.75 漲到 1.50 美元、輸出從 3.75 漲到 7.50 美元，Batch、Priority、快取與語音合成 TTS 同步翻倍，Flash-Lite 與 Gemini 4 Carbon 不變",
+        "why": "用量不變、帳單直接變兩倍，而且漲後與 Gemini Helium 同價，快取讀取還比 Helium 貴一倍，原本靠 Flash 便宜跑大量工作的管線要重新比價，Flash-Lite 或 Helium 可能更划算；1 月 12 日 Gemini 4 快取寫入還要再加收",
+        "availability": "台灣開發者用 Gemini API 的付費層今天起就按新價計費，免費層與 Gemini App 訂閱不受影響；有在跑批次或大量呼叫的，先查自己用的是哪個模型名再決定要不要換"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "Grok 5",
+        "url": "https://www.google.com/search?q=Grok%205",
+        "summary": "Beta 開放申請，API 半價與 60 分指數成焦點"
+      },
+      {
+        "keyword": "Agnes 3.1",
+        "url": "https://www.google.com/search?q=Agnes%203.1",
+        "summary": "Pro 與 Flash 開放權重，Flash 可商用"
+      },
+      {
+        "keyword": "Gemini 3.8 Flash",
+        "url": "https://www.google.com/search?q=Gemini%203.8%20Flash",
+        "summary": "API 優惠價結束，今天起價格翻倍"
+      },
+      {
+        "keyword": "MAGI-2",
+        "url": "https://www.google.com/search?q=MAGI-2",
+        "summary": "482B 音畫同出模型開放權重，非商用授權引議"
+      },
+      {
+        "keyword": "MiniCPM-o 5.5",
+        "url": "https://www.google.com/search?q=MiniCPM-o%205.5",
+        "summary": "全雙工影音模型登 Hugging Face 熱門前段"
+      },
+      {
+        "keyword": "Kimi K3.2 Flash",
+        "url": "https://www.google.com/search?q=Kimi%20K3.2%20Flash",
+        "summary": "社群追問 335B 模型會不會開放權重"
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "url": "https://www.google.com/search?q=Claude%20Opus%205.6",
+        "summary": "選型實測與桌面版裝置檢查爭議持續"
+      },
+      {
+        "keyword": "NotebookLM",
+        "url": "https://www.google.com/search?q=NotebookLM",
+        "summary": "12 月更新加 PDF 變漫畫與廣播劇"
+      },
+      {
+        "keyword": "llama.cpp",
+        "url": "https://www.google.com/search?q=llama.cpp",
+        "summary": "v1.3.0 加入多款新模型與 MoE 快取"
+      },
+      {
+        "keyword": "Agent-Reach",
+        "url": "https://www.google.com/search?q=Agent-Reach",
+        "summary": "讓代理讀多平台內容的開源 CLI 仍在衝榜"
+      }
+    ],
+    "community": [
+      {
+        "title": "r/LocalLLaMA 熱議 Agnes 3.1：分數驚人但沒人跑過",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Agnes%203.1%20Pro%20Flash%20LocalLLaMA",
+        "summary": "Pro 與 Flash 貼文兩小時內各累積上百讚，留言焦點在官方自測可信度、32GB 顯卡跑不跑得動與尚無 llama.cpp 支援，沒人回報已成功複現分數"
+      },
+      {
+        "title": "r/LocalLLaMA 追問 Kimi K3.2 Flash 會不會開權重",
+        "source": "r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Kimi%20K3.2%20Flash%20LocalLLaMA%20open%20weights",
+        "summary": "335B 多模態、1M 上下文的討論串破千讚，社群最在意 Moonshot 是只做託管 API 還是會如先前承諾開放權重"
+      },
+      {
+        "title": "Hacker News 熱議 Claude 桌面版 Umber Finch 檢查工具",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=Umber%20Finch%20Claude%20Desktop%20Hacker%20News",
+        "summary": "Anthropic 移除未公開的裝置檢查模組後，社群做的離線檢查腳本在 HN 破千分，用戶更新到乾淨版本並核對本機紀錄成自保做法"
+      },
+      {
+        "title": "shinyobjectz/raea 衝上 GitHub Trending 前段",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=shinyobjectz%20raea%20GitHub",
+        "summary": "用 TypeScript 讓 AI 生成影片、動態圖形、3D 與遊戲的 Render Anything Engine，單日新增約 1,489 星"
+      },
+      {
+        "title": "OpenBMB/MiniCPM-o 持續在 GitHub Trending",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=OpenBMB%20MiniCPM-o%20GitHub",
+        "summary": "能同時看、聽、說與呼叫工具的全雙工模型倉庫單日再增約 208 星，GGUF 量化版讓本地部署門檻下降"
+      }
+    ],
+    "videos": [
+      {
+        "title": "NotebookLM 12 月更新全面實測，快速上手：PDF 變漫畫、變廣播劇、關掉網路搜尋",
+        "url": "https://www.youtube.com/watch?v=IRhEo6Yf_YE",
+        "channel": "Howl 的 AI 報報",
+        "duration": "09:19",
+        "publishDate": "2026-12-31",
+        "keyword": "NotebookLM",
+        "summary": "實測 NotebookLM 十二月三個新功能，含關掉網路搜尋只用來源回答、PDF 變漫畫與沉浸式廣播劇，並提醒年齡與 Beta 限制"
+      },
+      {
+        "title": "我請了三個AI員工幫我做教學影片Gemini＋ChatGPT＋Claude，打造我的一人動態簡報工作室！",
+        "url": "https://www.youtube.com/watch?v=EDnmL2YXt2w",
+        "channel": "許博-輕鬆學",
+        "duration": "06:43",
+        "publishDate": "2026-12-30",
+        "keyword": "Gemini ChatGPT Claude",
+        "summary": "把 Gemini 當情報雷達、ChatGPT 寫腳本、Claude 做 HTML 動態簡報，示範三款工具分工與交棒提示詞的一人工作流"
+      },
+      {
+        "title": "Gemini 從可愛龍變至尊龍！又猛又持久，關機了還在做",
+        "url": "https://www.youtube.com/watch?v=9H8YXc87cKs",
+        "channel": "凱文大叔AI程式設計教室",
+        "duration": "11:31",
+        "publishDate": "2026-12-27",
+        "keyword": "Google Antigravity",
+        "summary": "整理 Gemini 新模型與工具分工，並帶設定 Antigravity 雲端代理，含 Skills 取代 Workflow 與台灣可用範圍提醒"
+      },
+      {
+        "title": "(最新)Claude 5.6 來了！Opus vs Sonnet 怎麼選？6大升級、4大模型比較＋3D建模與報表實測",
+        "url": "https://www.youtube.com/watch?v=5e5dyFN8_X0",
+        "channel": "🎧 憶筆M.S. | 陪你走過 AI 學習之路",
+        "duration": "08:23",
+        "publishDate": "2026-12-23",
+        "keyword": "Claude Opus 5.6",
+        "summary": "比較 Opus 與 Sonnet 5.6 的適用情境，用台灣黑熊手機架 3D 建模與 31 頁政府報告兩題實測，並給可直接複製的提示詞公式"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "radar": [
       {
