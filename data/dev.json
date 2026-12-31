@@ -1,5 +1,35 @@
 [
   {
+    "date": "2027-01-01",
+    "note": "",
+    "items": [
+      {
+        "url": "https://forethreat.com/news/glibc-cve-2026-136270-output-charset-local-root-dec-2026/",
+        "why": "glibc 是幾乎所有 Linux 程式的底層，多人共用或跑不可信帳號的機器要先確認套件已升到修復版，容器也要各自檢查",
+        "title": "glibc 26 年老漏洞 CVE-2026-136270 公開 exploit：本機一般使用者可取得 root，修復套件 12/8 已出",
+        "source": "ForeThreat",
+        "summary": "OUTPUT_CHARSET 未被 glibc 在 AT_SECURE 模式清除，配合已安裝的翻譯檔與 su 等 setuid 程式可造成 format string 問題，CVSS 7.8，影響 glibc 2.2 到 2.44；Wakefield 12/29 公布研究、12/30 釋出公開 exploit，Debian、Ubuntu、RHEL 等修復套件 12/8 已出，Ubuntu 20.04 以下與 RHEL 6／7 仍無修復版",
+        "category": "資安／Linux／C"
+      },
+      {
+        "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
+        "why": "裝最新 npm 版也沒用，有跑過 HTTP 模式的開發機要改 stdio 或停用，並輪換該帳號能讀到的 SSH 金鑰與憑證",
+        "title": "ByteDance UI-TARS 重大漏洞 CVE-2026-81735 已被利用：MCP server 無驗證綁全介面，npm 仍無修復版",
+        "source": "Cyber Security News",
+        "summary": "12/30 報導，CVSS 4.0 為 10.0，UI-TARS 的 command 與 filesystem MCP server 以 HTTP 模式啟動時預設監聽所有網路介面且不驗證，連得到就能以啟動帳號權限執行指令；GitHub 原始碼 7/1 已改綁 127.0.0.1，但 npm 的 mcp-http-server 1.2.4 仍是舊預設，倉庫 11/9 已封存",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://rootpwn.me/news/vim-terminal-editor-vulnerability-cve-2026-160591-enables-arbitrary-command-execution-via-crafted-files",
+        "why": "Vim 常被拿來開第三方程式碼與設定檔，升版前先避免用它開不可信檔案，或先關閉 modeline",
+        "title": "Vim 重大漏洞 CVE-2026-160591：開特製檔案可執行指令，9.2.1608 已修復",
+        "source": "RootPwn",
+        "summary": "12/31 公布，CVSS 8.5，終端版 Vim 9.2.1608 以前 modeline 解析未充分驗證 terminal key-code 選項，可繞過嚴格 modeline 限制，開啟特製文字檔就以開檔者權限執行任意指令，PoC 已公開，gVim 不受影響",
+        "category": "資安／開源／Linux"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "note": "",
     "items": [
