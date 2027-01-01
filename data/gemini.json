@@ -1,5 +1,150 @@
 [
   {
+    "date": "2027-01-02",
+    "radar": [
+      {
+        "title": "River-1-Base 開放權重：2.66T、1M 上下文，4 人約 60 天訓完",
+        "what": "River AI 在 12 月 31 日公開 River-1-Base 完整權重，總參數 2.66T、每 token 啟用 52.8B，原生 1M 上下文，團隊稱 4 人用 2,304 張 GB300 約 60 天訓完，成績為自測、尚無獨立複現",
+        "why": "前沿級規模第一次以可下載權重釋出，任何有叢集的團隊都能驗證與後訓練，但它是基座模型、不是現成助理",
+        "availability": "台灣可自 Hugging Face 免費下載，授權允許商用與微調，發布衍生模型須含 River 名稱；下載 5.32TB、推論約需 1.9TB GPU 記憶體，一般電腦跑不了"
+      },
+      {
+        "title": "Apodex Flash 1.0 上線：專攻科學發現，API 價比照 DeepSeek Flash",
+        "what": "Apodex 1 月 1 日推出 Flash 1.0，200B MoE、每 token 啟用約 7B、1M 上下文，定位文獻回顧、假設測試與資料分析；公布分數來自強化學習前版本，技術報告未出",
+        "why": "模型開始按領域專門化而非只拚通用聊天，低價加長上下文讓研究代理的試錯成本大幅下降",
+        "availability": "僅 API、無權重下載，輸入每百萬 token 0.15 美元、輸出 0.60 美元；官方只說支援地區可用且歐洲經濟區與中國大陸不可用，未明列台灣，註冊前先確認"
+      },
+      {
+        "title": "NVIDIA Dory2.0：4B 小模型靠多跑幾圈換品質，GGUF 已釋出",
+        "what": "Dory2.0 是 4B 循環語言模型，共享層可跑 1 到 4 圈，圈數越多品質越高但越慢，NVIDIA 報 AIME25 由 74.8 升至 94.6，權重有 BF16、NVFP4 與 GGUF",
+        "why": "同一份檔案能依任務調整算力，本地小模型不必為難題換大模型，代價是延遲隨圈數增加",
+        "availability": "台灣可免費下載權重自架，GGUF 適合 llama.cpp 路線；實際工具支援版本不一，安裝前先確認所用版本已支援循環設定"
+      }
+    ],
+    "globalKeywords": [
+      {
+        "keyword": "River-1-Base",
+        "url": "https://www.google.com/search?q=River-1-Base",
+        "summary": "River AI 開放 2.66T 權重，52.8B 啟用、1M 上下文，免費下載但需約 1.9TB GPU 記憶體"
+      },
+      {
+        "keyword": "Apodex Flash 1.0",
+        "url": "https://www.google.com/search?q=Apodex%20Flash%201.0",
+        "summary": "專攻科學發現的 200B MoE 模型上 API，輸入每百萬 token 0.15 美元"
+      },
+      {
+        "keyword": "Grok 5",
+        "url": "https://www.google.com/search?q=Grok%205",
+        "summary": "SpaceXSI 1.8T 循環架構模型 beta 中，獨立指數 60 分、API beta 半價"
+      },
+      {
+        "keyword": "Dory2.0",
+        "url": "https://www.google.com/search?q=Dory2.0",
+        "summary": "NVIDIA 4B 循環語言模型，同一權重跑 1 到 4 圈換推理品質，已有 GGUF"
+      },
+      {
+        "keyword": "NVIDIA ASTER",
+        "url": "https://www.google.com/search?q=NVIDIA%20ASTER",
+        "summary": "NVIDIA Cosmos Lab 8B 影片世界模型開放權重，用運動與相機軌跡預測畫面"
+      },
+      {
+        "keyword": "Ajax-9B",
+        "url": "https://www.google.com/search?q=Ajax-9B",
+        "summary": "PewDiePie 以 Qwen3.5-9B 微調的本地代理模型，Apache 2.0、最小 5.8GB"
+      },
+      {
+        "keyword": "TRELLIS.3",
+        "url": "https://www.google.com/search?q=TRELLIS.3",
+        "summary": "微軟 3.88B 統一 3D 生成模型，代理可逐區編輯，程式開放但權重未釋出"
+      },
+      {
+        "keyword": "wet-pixels",
+        "url": "https://www.google.com/search?q=wet-pixels",
+        "summary": "給 Claude Code 與 Codex 的像素美術 skill，Godot 內有即時光影與天氣"
+      },
+      {
+        "keyword": "bleed",
+        "url": "https://www.google.com/search?q=bleed",
+        "summary": "Anomaly 開源瀏覽器設計工具，版面、修圖、shader 與程式同畫布，代理可經 MCP 加入"
+      },
+      {
+        "keyword": "Xing4.1-Flash",
+        "url": "https://www.google.com/search?q=Xing4.1-Flash",
+        "summary": "中國電信 285B 開放權重模型，17B 啟用、1M 上下文，用華為 Ascend 訓練"
+      }
+    ],
+    "community": [
+      {
+        "title": "Ajax-9B：PewDiePie 的 9B 本地代理模型",
+        "source": "Reddit r/LocalLLaMA",
+        "url": "https://www.google.com/search?q=Ajax-9B%20LocalLLaMA",
+        "summary": "Qwen3.5-9B 微調加 0.8B 工具路由器，Apache 2.0，最小 GGUF 5.8GB，社群熱議自測 GAIA 54.7 與專為 Odysseus 設計的限制"
+      },
+      {
+        "title": "wet-pixels：代理做像素美術的 skill",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=DeadInternetStudios%20wet-pixels",
+        "summary": "MIT 開源，Claude Code 用 /pixel、Codex 用 $pixel 畫 sprite 並匯出圖集，Godot 4.8 內有即時 3D 光影與天氣，仍是 alpha"
+      },
+      {
+        "title": "bleed：人與代理同畫布的設計工具",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=anomalyco%20bleed",
+        "summary": "MIT 開源、免帳號，版面、修圖、shader 與程式碼同畫布，代理經 MCP 以限時權限加入且整輪可復原，桌面版仍是 alpha"
+      },
+      {
+        "title": "TRELLIS.3：代理逐區編輯的 3D 生成模型",
+        "source": "Hacker News",
+        "url": "https://www.google.com/search?q=TRELLIS.3%20Hacker%20News",
+        "summary": "微軟 3.88B 模型以同一權重做生成、細修與局部編輯，HN 熱議其代理迴圈設計，但權重尚未釋出、目前跑不了"
+      },
+      {
+        "title": "SkillEvaluator：agent skill 上 CI 前先驗貨",
+        "source": "GitHub Trending",
+        "url": "https://www.google.com/search?q=NVIDIA%20SkillEvaluator",
+        "summary": "NVIDIA 開源 CLI 分三層查 skill 品質、安全與相容性，還能實跑代理比較有無 skill 的差異，附 GitHub 與 GitLab CI 模板"
+      }
+    ],
+    "videos": [
+      {
+        "title": "2027 免費本地 AI 模型紅黑榜！Qwen4-35B vs DeepSeek V4.1 vs Llama 4 vs Mistral，16GB/32GB 筆電怎麼選才不降智？",
+        "url": "https://www.youtube.com/watch?v=qVtK1ZMkJJ8",
+        "channel": "AI . FREE Team",
+        "duration": "07:23",
+        "publishDate": "2027-01-01",
+        "keyword": "Qwen4-35B-A3B",
+        "summary": "以 16GB 與 32GB 記憶體預算比較四款免費開源模型在台灣繁中的表現，給各級電腦的選型清單與防大陸用語系統提示詞"
+      },
+      {
+        "title": "ChatGPT、Gemini、Muse 哪個好用？同樣 5 題實測，看完就知道該用哪一家",
+        "url": "https://www.youtube.com/watch?v=DmyJN7RM3vo",
+        "channel": "I'm 阿湯",
+        "duration": "09:30",
+        "publishDate": "2027-01-01",
+        "keyword": "ChatGPT Gemini Muse",
+        "summary": "同樣 5 題測三家整理、算帳、做圖與小遊戲，結論是整理找 ChatGPT、趕時間找 Gemini、要精緻成品試 Muse"
+      },
+      {
+        "title": "地端模型能不能自己操作電腦？NVIDIA NOCA搭配4顆模型實測8次",
+        "url": "https://www.youtube.com/watch?v=B4xwJfIZyNI",
+        "channel": "xCloudinfo官方頻道",
+        "duration": "09:00",
+        "publishDate": "2026-12-30",
+        "keyword": "NVIDIA NOCA",
+        "summary": "把開源 NOCA 接上自家機房四顆地端模型，同任務實測 8 次看它看螢幕、動滑鼠與打鍵盤，成功失敗都錄給你看"
+      },
+      {
+        "title": "免費用 Gemini 做簡報，主管一改再改，誰跟得上？「筆記本」和「任務」實測｜野懂特輯",
+        "url": "https://www.youtube.com/watch?v=5U8PMC0womk",
+        "channel": "野懂了",
+        "duration": "09:13",
+        "publishDate": "2026-12-26",
+        "keyword": "Gemini Notebook",
+        "summary": "免費版同資料同指令比較筆記本與任務做五頁簡報，含漏日期、改數字與下載後能否直接改字的實測"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "radar": [
       {
