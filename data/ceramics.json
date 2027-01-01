@@ -1,5 +1,51 @@
 [
   {
+    "date": "2027-01-01",
+    "note": "台灣展覽2則、世界陶瓷地2則、國際新聞1則",
+    "items": [
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2027-01-01/1.webp",
+        "url": "https://www.firenzecx.com/pokemon_taipei/",
+        "title": "《寶可夢 × 工藝展》2/8松山文創開展，20位日本工藝家近100件含陶藝作品",
+        "source": "翡冷翠文創",
+        "summary": "・展期2027/2/8至5/2，台北松山文創園區五號倉庫，每日10:00至18:00，17:00停止入場\n・從人間國寶到新世代共20位日本工藝家，以陶土、金工、染織、木工等技藝創作近100件寶可夢作品，台北站是日本以外亞洲首展\n・陶瓷看點含今井完眞的彩繪陶妙蛙花、桝本佳子從信楽壺中躍出的噴火龍，器物區也有皮卡丘碗等生活陶器\n・預售單人票350元售至2/7，現場一般票450元、學生票390元，採指定日期購票、不指定入場時段",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/ceramics/2027-01-01/2.webp",
+        "url": "https://hakkanews.tw/2026/12/31/319799/",
+        "title": "鶯歌陶博館《新進藏品精選展》11件開創世代作品，展到1/17",
+        "source": "客新聞 HakkaNews",
+        "summary": "・展期至2027/1/17，新北市立鶯歌陶瓷博物館1樓陽光特展室前廳，從2025年新進藏品精選11件\n・聚焦1980至1990年代台灣現代陶藝「開創世代」，一批赴美、日、歐進修歸台的創作者把現代藝術觀念帶進陶藝\n・邱煥堂〈週記〉以陶盤為畫布用釉色記日常，黃佳惠〈嫵媚〉把帶蓋器皿做成擬人造形，陳正勳〈陶與木的系列〉結合陶土與木材\n・票價依陶博館入館規定，展覽本身無另列售票資訊，詳情見陶博館官網",
+        "category": "台灣展覽"
+      },
+      {
+        "img": "",
+        "url": "https://uniquemono.com/en/suzu-ware-exhibition-21-21-design-sight-tokyo.html",
+        "title": "日本珠洲 Suzu：能登半島最北端的中世無釉燒締陶，地震後窯火重燃",
+        "source": "Unique Mono Field Guide",
+        "summary": "・珠洲燒產於能登半島最北端的珠洲市一帶，12至15世紀承襲大陸傳入技法，是日本中世古窯之一\n・最大特色是不施釉、高溫燒締，器表呈灰黑到黑的窯火色澤，每件的火痕就是裝飾，代表器物多為日常壺、甕與缽\n・2024年1月1日能登半島地震重創珠洲，當地陶藝家受災後已重新點窯復作，傳統由珠洲燒陶藝家協會延續\n・先看東京21_21 DESIGN SIGHT Gallery 3的《珠洲のこと》展，展至2027/1/11、免費入場，展出約30件中世名品並放映當代陶藝家影片；去珠洲本身位在半島最遠端，建議排進能登行程專程前往",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "",
+        "url": "https://skanzen.hu/en/knowledge/museum-news/hungarian-pottery-tradition-unesco-list",
+        "title": "匈牙利 Mezőtúr 與陶鎮群：中世民間陶藝列入 UNESCO 非遺，還有數百位陶藝家在做",
+        "source": "Hungarian Open Air Museum Skanzen",
+        "summary": "・匈牙利製陶傳統2026/12/1列入 UNESCO 人類非物質文化遺產代表名錄，是匈牙利第9項非遺\n・南歐流行彩陶、西歐與北歐流行炻器時，匈牙利保留中世與近代早期民間陶的器形與紋樣，廚房器皿與裝飾陶各鎮有自己的地方風格，圖案多以釉彩筆繪\n・昔日陶鎮 Hódmezővásárhely、Tata、Mohács 等靠少數家族延續，Nádudvar、Magyarszombatfa 與東部的 Mezőtúr 至今仍有相當多陶藝家活躍，全國合格陶藝家估計數百人\n・Mezőtúr 的 Túri Pottery Museum 專門收藏傳統民間陶器，在歐洲也屬少見，適合當匈牙利陶藝之旅的起點；技藝靠家族、職業教育與課程營隊傳承",
+        "category": "世界陶瓷地"
+      },
+      {
+        "img": "",
+        "url": "https://bmoreart.com/events/baltimore-clayworks-inaugural-clay-biennial-opening-reception",
+        "title": "Baltimore Clayworks 首屆 Clay Biennial 1/9開展，評審 Ching Yuan Chang 曾參展鶯歌雙年展",
+        "source": "BmoreArt",
+        "summary": "・美國 Baltimore Clayworks 首屆 Clay Biennial 2027/1/9至3/13在 Mt. Washington 校區展出，1/9 16:00至18:00開幕，3/12閉幕活動\n・全國徵件評選39位美國藝術家，涵蓋實用陶、雕塑陶與裝置，呈現當代陶藝在身分、種族與性別議題上的探索\n・評審為陶藝家與教育者 Ching Yuan Chang，曾參加台灣鶯歌陶藝雙年展與韓國利川國際陶藝雙年展\n・展期涵蓋3/10至3/13在 Baltimore 舉行的 NCECA 第61屆年會，陶藝圈人士會齊聚當地",
+        "category": "國際新聞"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "note": "台灣展覽3則、世界陶瓷地2則、國際新聞1則",
     "items": [
