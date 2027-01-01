@@ -1,5 +1,23 @@
 [
  {
+  "date": "2027-01-01",
+  "note": "",
+  "items": [
+   {
+    "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2027-01-01/1.webp",
+    "url": "https://truenews.tw/archives/506151/",
+    "why": "BMW 單一召回近 69 萬輛且涉及起火風險，台灣同年份進口車主需留意總代理是否跟進",
+    "title": "BMW 中國召回 68.8 萬輛防起火，賓士 S-Class 8.4 萬輛查煞車油管",
+    "source": "真新聞 TRUE NEWS MEDIA",
+    "summary": "・中國市場監管總局 2026/12/31 公告，BMW、豐田與賓士在中國合計召回約 91.9 萬輛，台灣是否受影響待各品牌公告\n・BMW 自 2027/6/30 起召回合計 68 萬 7952 輛：中國國產 3 系、5 系、X1 共 49 萬 9555 輛（2011/1–2017/4 生產），進口 3、4、5 系與 X1、X3、X4、X5、X6、Z4 共 18 萬 8397 輛（2011/8–2019/5 生產）\n・BMW 缺陷為 400W 電動冷卻液泵連接器材質與設計問題，殼體長期使用可能脆化開裂、水汽滲入恐短路過熱起火，原廠免費加裝過電流保護裝置並檢查、必要時維修更換\n・賓士自 2027/2/24 起召回 2022/3/24–2024/11/28 生產的進口 S-Class 共 8 萬 4331 輛，前煞車油管耐久性不足恐龜裂滲漏、影響煞車性能，免費更換改善後油管",
+    "category": "汽車／BMW",
+    "_srcs": [
+     "Muse"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "note": "",
   "items": [
@@ -92,18 +110,6 @@
   "note": "",
   "items": [
    {
-    "img": "",
-    "url": "https://speed.ettoday.net/news/3292597",
-    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
-    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
-    "source": "ETtoday 車雲",
-    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
-    "category": "汽車／Benz",
-    "_srcs": [
-     "Duet"
-    ]
-   },
-   {
     "img": "https://afdfjzhfmilglmsxhckf.supabase.co/storage/v1/object/public/images/car/2026-12-24/1.webp",
     "url": "https://c.8891.com.tw/news/bmw/x5/23059",
     "why": "BMW 主力豪華休旅大改款，燃油與純電同步導入，1 月中上市時間已定",
@@ -113,6 +119,18 @@
     "category": "汽車／BMW",
     "_srcs": [
      "Muse"
+    ]
+   },
+   {
+    "img": "",
+    "url": "https://speed.ettoday.net/news/3292597",
+    "why": "賓士在台主力房車改款，海外 8 月發表後半年內就導入，新年換車要留意",
+    "title": "小改款 Mercedes-Benz C-Class 房車與旅行車，台灣 2027/1/13 上市",
+    "source": "ETtoday 車雲",
+    "summary": "W206 小改款預計 2027 年 1 月 13 日在台發表上市，房車 C 200／C 250、旅行車 C 250，全車系 2.0 升渦輪加第二代 48V 輕油電；導入 MB.OS 與第四代 MBUX，售價尚未公布（12/22 報導）",
+    "category": "汽車／Benz",
+    "_srcs": [
+     "Duet"
     ]
    }
   ]
