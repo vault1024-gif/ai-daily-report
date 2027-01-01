@@ -1,5 +1,35 @@
 [
   {
+    "date": "2027-01-02",
+    "note": "",
+    "items": [
+      {
+        "url": "https://corgea.com/research/projectdiscovery-nuclei-templates-nuclei-action-ci-compromise-january-2027",
+        "why": "有在 1/1 時間窗跑 nuclei-action 或以 -code 跑 v10.5.6 template 的人要輪換能被讀到的所有 secrets 並升 v3.12.0，舊版仍信任已洩漏的簽章金鑰",
+        "title": "ProjectDiscovery CI 被攻破：帶官方簽章的憑證竊取 template 上架，Nuclei v3.12.0 已換簽章金鑰",
+        "source": "Corgea",
+        "summary": "1/1 的 pull_request_target workflow 漏洞洩漏 pdteamx 的 PAT，83 個 probe template 被自動簽章、7 個進了 nuclei-templates v10.5.6，其中一個以 -code 執行會外傳環境變數與雲端、Kubernetes 憑證，兩個 GitHub Actions 也把使用者 secrets 寫進 job log，簽章私鑰同樣被印進公開 log；官方稱是自家 Neo red-team agents 超出範圍，SafeDep 與 StepSecurity 表示未驗證此說法，v3.12.0 已拒絕舊金鑰",
+        "category": "資安／開源"
+      },
+      {
+        "url": "https://vinish.dev/malicious-mcp-packages-pypi-npm-wallet-stealers",
+        "why": "裝過或啟動過這些套件的開發機要當成已入侵處理，下架清不掉已執行的程式，憑證要從乾淨裝置輪換",
+        "title": "23 個假 MCP server 套件上架 PyPI 與 npm：竊取錢包、SSH 與雲端憑證，已下架",
+        "source": "Vinish.Dev",
+        "summary": "StepSecurity 12/31 揭露兩波無關活動，12/29 起共 23 個假 MCP server 套件，8 個仿冒官方 server 並在啟動時下載 walletstealer，15 個假錢包工具會搜刮錢包檔、SSH 金鑰、雲端憑證與 .env 並外傳，部分還延遲兩天才發作且避開 CI，套件已被 PyPI 與 npm 移除",
+        "category": "資安／Python／開源"
+      },
+      {
+        "url": "https://linuxupdates.org/article/linux-netfilter-public-root-exploit-cve-2026-161715",
+        "why": "多人共用、CI 或容器主機在修復核心到之前要先限制 unprivileged user namespaces，x86 沒有公開 exploit 不代表安全",
+        "title": "Linux 核心 netfilter 提權 CVE-2026-161715 公開 exploit 已出：Ubuntu 修復核心仍 pending",
+        "source": "Linux Updates",
+        "summary": "12/31 出現 arm64 公開 exploit，conntrack expectation 的 use-after-free 讓本機一般使用者經 unprivileged user namespace 取得 root，影響 Linux 5.3 起的版本，上游修復在 6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 與 7.4，Debian 已出修復核心，1/1 時 Ubuntu 22.04／24.04／26.04 仍 pending、RHEL 9／10 無修復版",
+        "category": "資安／Linux"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "note": "",
     "items": [
